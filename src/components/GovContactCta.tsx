@@ -1,28 +1,17 @@
-import Link from "next/link";
 import { Building2 } from "lucide-react";
+import { wildlifeDsUrl } from "@/lib/company-links";
 
 /**
  * 市町村ページに置く「自治体ご担当者の方へ」の導線。
  *
- * 想定読者は住民ではなく自治体の担当者。「◯◯市 クマ」で検索して着地した担当者が
- * 最初に気にするのは「うちの情報は合っているか」なので、売り込みではなく
- * **掲載内容の訂正の受付**を入口にして /for-gov (法人向けページ) へ渡す。
+ * 想定読者は住民ではなく、「◯◯市 クマ」で検索して着地した自治体の担当者。
+ * 2026-11-30 から、行き先を /for-gov のフォームから会社サイトの
+ * 「野生動物対策のデータサイエンス」に変えた。掲載内容の訂正依頼は実際には来ておらず、
+ * 訂正は /about のお問い合わせ先で受けられるので、ここは相談の案内だけにする。
  *
  * 住民には不要な情報なので、目立たせない (色を敷かず枠線のみ・文字は小さめ)。
- * 公式情報セクションの直後に置くことで、担当者の視線の流れに乗せる。
- *
- * 遷移先に ?from=<県><市町村> を付ける。/for-gov 側の ContactForm がこれを読んで
- * 「自治体名・ご担当部署」欄の初期値にするので、担当者の入力が 1 つ減り、
- * こちらは問い合わせがどの市町村から来たかを把握できる。
  */
-export default function GovContactCta({
-  pref,
-  muni,
-}: {
-  pref: string;
-  muni: string;
-}) {
-  const from = `${pref}${muni}`;
+export default function GovContactCta({ muni }: { pref?: string; muni: string }) {
   return (
     <aside className="not-prose my-6 rounded-xl border border-stone-200 bg-white p-4 sm:p-5">
       <div className="flex items-start gap-3">
@@ -36,15 +25,16 @@ export default function GovContactCta({
             {muni}のご担当者の方へ
           </h2>
           <p className="mt-1.5 mb-0 text-[13px] leading-relaxed text-stone-600">
-            このページは公表されている情報をもとに自動で作成しています。掲載内容の訂正、
-            公式ページの追加のほか、地域のクマ対策のご相談も承ります。
+            地域のクマ・野生動物対策を、データ分析からお手伝いします。
           </p>
-          <Link
-            href={`/for-gov?from=${encodeURIComponent(from)}`}
+          <a
+            href={wildlifeDsUrl("kumawatch", "place")}
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-3 inline-flex items-center gap-1 rounded-full border border-stone-300 px-4 py-1.5 text-[13px] font-semibold text-stone-700 hover:border-emerald-400 hover:bg-emerald-50 hover:text-emerald-800"
           >
-            ご相談・訂正のご依頼 →
-          </Link>
+            野生動物対策のデータサイエンス ↗
+          </a>
         </div>
       </div>
     </aside>

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Globe } from "lucide-react";
 import { isLearnHubReleased } from "@/lib/learn-flag";
+import { wildlifeDsUrl } from "@/lib/company-links";
 
 /**
  * 全ページ共通ヘッダーナビ。探し方を「探す」▼に一本化:
@@ -17,7 +18,13 @@ import { isLearnHubReleased } from "@/lib/learn-flag";
  * モバイルはハンバーガー内で同じグループ見出しを付けて折り返す。
  */
 
-type NavLink = { href: string; label: string; desc?: string };
+type NavLink = {
+  href: string;
+  label: string;
+  desc?: string;
+  /** 外部サイト (新しいタブで開き、ラベルに ↗ を付ける) */
+  external?: boolean;
+};
 
 // 「探す」ドロップダウン = 探し方を1箇所に集約(地図/市町村/観光地/キーワード)。
 // 地図はロゴ(→/)でも1タップで戻れる。末尾に速報ニュースも。
@@ -96,8 +103,9 @@ const LEARN_LINKS: NavLink[] = isLearnHubReleased()
 
 const BUSINESS_LINKS: NavLink[] = [
   {
-    href: "/for-gov",
-    label: "野生動物対策支援",
+    href: wildlifeDsUrl("kumawatch", "header"),
+    label: "野生動物対策のデータサイエンス",
+    external: true,
     desc: "データ分析から対策の実行まで",
   },
   {
@@ -200,10 +208,14 @@ function DesktopDropdown({
             <li key={it.href}>
               <Link
                 href={it.href}
+                {...(it.external
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
                 className="block border-b border-stone-100 px-4 py-3 last:border-b-0 hover:bg-amber-50"
               >
                 <div className="text-sm font-semibold text-stone-900">
                   {it.label}
+                  {it.external && <span aria-hidden> ↗</span>}
                 </div>
                 {it.desc && (
                   <div className="mt-0.5 text-xs text-stone-500">{it.desc}</div>
@@ -408,6 +420,7 @@ export default function HeaderNav({
                         label={it.label}
                         onClick={close}
                         accent
+                        external={it.external}
                       />
                     ))}
                   </MobileGroup>
@@ -460,24 +473,28 @@ function MobileItem({
   label,
   icon,
   accent,
+  external,
   onClick,
 }: {
   href: string;
   label: string;
   icon?: boolean;
   accent?: boolean;
+  external?: boolean;
   onClick: () => void;
 }) {
   return (
     <Link
       href={href}
       onClick={onClick}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className={`flex min-h-11 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[13.5px] font-medium leading-tight hover:bg-amber-50 active:bg-amber-100 ${
         accent ? "text-amber-900" : "text-gray-800"
       }`}
     >
       {icon && <SearchIcon size={16} />}
       {label}
+      {external && <span aria-hidden>↗</span>}
     </Link>
   );
 }

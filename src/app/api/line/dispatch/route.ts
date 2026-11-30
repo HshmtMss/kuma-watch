@@ -225,7 +225,7 @@ export async function POST(req: Request) {
       `/place/${pathSegment(g.pref)}/${pathSegment(g.city)}`,
       top.id,
     );
-    const cta = lineSupportCtaSuffix(base);
+    const cta = lineSupportCtaSuffix();
     const msg = text(`${head}\n${line}\n\n▼ 地図で見る\n${url}${cta}`);
     const { sent, error } = await multicast(userIds, [msg]);
     sentCount += sent;
@@ -263,7 +263,7 @@ export async function POST(req: Request) {
       const top = g.records[0];
       const line = snippet(top, `${top.date ?? ""} ${g.name}周辺`.trim());
       const url = `${base}/spot/${pathSegment(g.slug)}`;
-      const cta = lineSupportCtaSuffix(base);
+      const cta = lineSupportCtaSuffix();
       const msg = text(`${head}\n${line}\n\n▼ 地図で見る\n${url}${cta}`);
       const { sent, error } = await multicast(userIds, [msg]);
       sentCount += sent;
@@ -311,7 +311,7 @@ export async function POST(req: Request) {
     );
     // 登録地点そのものではなく、実際に出た地点(top)にズームして見せる。
     const url = notifyMapUrl(base, top.lat, top.lon, place, "/", top.id);
-    const cta = lineSupportCtaSuffix(base);
+    const cta = lineSupportCtaSuffix();
     const msg = text(`${head}\n${line}\n\n▼ 地図で見る\n${url}${cta}`);
     const { ok, error } = await pushMessage(gsub.userId, [msg]);
     if (ok) sentCount += 1;
