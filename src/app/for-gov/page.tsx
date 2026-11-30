@@ -15,21 +15,21 @@ import {
 import { jstToday } from "@/lib/jst-date";
 
 const SITE_URL = "https://kuma-watch.jp";
-const LAB_URL = "https://restructure.rc-website.pages.dev/animal";
+const LAB_URL = "https://www.research-coordinate.co.jp/animal#wildlife";
 const COMPANY_URL = "https://www.research-coordinate.co.jp";
 const META_DESC =
   "クマ・野生動物のお困りごとを、まずはご相談ください。獣医師と、データ分析・システム開発のチームが、出没傾向の分析から仕組みづくり、対策の実行まで伴走します。自治体・企業・団体の方へ。";
 
-// 展示会などで配るリーフレットの表面 (野生動物対策支援)。裏面 (広告掲載) は
+// 展示会などで配るリーフレットの表面 (野生動物対策のデータサイエンス)。裏面 (広告掲載) は
 // /for-vendors/leaflet.pdf。文言・数字を変えたらページとリーフレットの両方を直す。
 const LEAFLET_PDF = "/for-gov/leaflet.pdf";
 
 export const metadata: Metadata = {
-  title: "野生動物対策支援｜法人・自治体の方へ",
+  title: "野生動物対策のデータサイエンス｜法人・自治体の方へ",
   description: META_DESC,
   alternates: { canonical: `${SITE_URL}/for-gov` },
   openGraph: {
-    title: "野生動物対策支援｜くまウォッチ",
+    title: "野生動物対策のデータサイエンス｜くまウォッチ",
     description: META_DESC,
     url: `${SITE_URL}/for-gov`,
     type: "website",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "野生動物対策支援｜くまウォッチ",
+    title: "野生動物対策のデータサイエンス｜くまウォッチ",
     description: META_DESC,
     images: [`${SITE_URL}/lp/og.jpg`],
   },
@@ -179,7 +179,7 @@ export default function ForGovPage() {
   return (
     <div className="fg" lang="ja">
       {/* 一般向けの共通ヘッダーは使わず、このページ専用のバーにする。
-          名乗りを「野生動物対策支援」1 つにして、くまウォッチの名乗りと重ねないため。 */}
+          名乗りを「野生動物対策のデータサイエンス」1 つにして、くまウォッチの名乗りと重ねないため。 */}
       <header className="bar">
         <div className="wrap">
           {/* くまウォッチから来た人がすぐ戻れるよう、パンくずの形で左上に置く。 */}
@@ -192,7 +192,7 @@ export default function ForGovPage() {
               /
             </span>
             <a className="name" href="#top">
-              野生動物対策支援
+              野生動物対策のデータサイエンス
             </a>
           </div>
           <nav aria-label="ページ内">

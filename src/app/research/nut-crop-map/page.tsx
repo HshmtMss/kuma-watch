@@ -40,12 +40,12 @@ const SCHEMA = {
   author: {
     "@type": "Organization",
     name: "獣医工学ラボ",
-    url: "https://restructure.rc-website.pages.dev/animal",
+    url: "https://www.research-coordinate.co.jp/animal",
   },
   publisher: {
     "@type": "Organization",
     name: "獣医工学ラボ",
-    url: "https://restructure.rc-website.pages.dev/animal",
+    url: "https://www.research-coordinate.co.jp/animal",
   },
   mainEntityOfPage: `${SITE_URL}/research/${SLUG}`,
 };

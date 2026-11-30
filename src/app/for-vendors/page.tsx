@@ -86,7 +86,7 @@ const SAMPLE_FEATURED: Product = {
   ctaLabel: "公式サイトで詳しく見る",
 };
 
-const LAB_URL = "https://restructure.rc-website.pages.dev/animal";
+const LAB_URL = "https://www.research-coordinate.co.jp/animal";
 const COMPANY_URL = "https://www.research-coordinate.co.jp";
 
 // 掲載できる 3 分野 (リーフレット裏面と同じ)。
@@ -131,7 +131,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
     a: (
       <>
         自治体・企業・団体の方には{" "}
-        <Link href="/for-gov">野生動物対策支援</Link>
+        <Link href="/for-gov">野生動物対策のデータサイエンス</Link>
         をご用意しています。
       </>
     ),

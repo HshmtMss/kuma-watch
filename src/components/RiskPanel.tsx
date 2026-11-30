@@ -1121,7 +1121,7 @@ function RiskDetails({
           <span>
             運営:{" "}
             <a
-              href="https://restructure.rc-website.pages.dev/animal"
+              href="https://www.research-coordinate.co.jp/animal"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-gray-600 hover:underline"

@@ -1,4 +1,4 @@
-/* 法人・自治体ページ (野生動物対策支援) 専用のデザイン。すべて .fg 配下にスコープし、
+/* 法人・自治体ページ (野生動物対策のデータサイエンス) 専用のデザイン。すべて .fg 配下にスコープし、
    サイトの他の部分 (一般向けの stone/amber) に影響を与えない。
    夜の出没地図で始まり、昼の紙面で上から順に読ませる。見出しも中身も 1 本の列に
    そろえ、左右の幅を全節で一致させる。 */
@@ -64,9 +64,11 @@
 .fg .bar .home { display: inline-flex; align-items: center; gap: 2px; min-height: 44px; font-size: 14px; color: var(--night-muted); text-decoration: none; white-space: nowrap; }
 .fg .bar .home:hover { color: var(--night-ink); }
 .fg .bar .sep { color: var(--night-line); }
-.fg .bar .name { font-family: var(--f-display); font-weight: 800; font-size: 17px; letter-spacing: .04em; text-decoration: none; color: inherit; }
+.fg .bar .name { font-family: var(--f-display); font-weight: 800; font-size: 17px; letter-spacing: .04em; text-decoration: none; color: inherit; white-space: nowrap; }
 .fg .bar nav { display: flex; align-items: center; gap: 22px; font-size: 14px; }
-.fg .bar nav a.t { color: var(--night-muted); text-decoration: none; }
+.fg .bar nav a.t { color: var(--night-muted); text-decoration: none; white-space: nowrap; }
+/* 名乗りが長いので、中くらいの幅ではページ内リンクを畳み、名乗りと「相談する」だけにする。 */
+@media (max-width: 1000px) { .fg .bar nav a.t { display: none; } }
 .fg .bar nav a.t:hover { color: var(--night-ink); }
 
 /* ── 最初の画面 ── */
