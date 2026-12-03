@@ -110,8 +110,8 @@ export default function Page() {
           <strong>1 頭</strong>は柵の下を掘って入ろうとしましたが、入れませんでした。
         </li>
         <li>
-          一方、柵から <strong>13〜120 m</strong> 離れた、柵で囲っていない畑では
-          <strong>8 件</strong>の被害がありました。
+          この 23 回には、柵から <strong>13〜120 m</strong> 離れた、柵で囲っていない畑での
+          <strong>8 件</strong>の被害も含まれます。
         </li>
       </ul>
       <p>
@@ -174,7 +174,7 @@ export default function Page() {
       </p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：クマスプレーの使い方と防御姿勢の説明を環境省の資料に合わせ、裏付けの取れない記述を弱めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：クマスプレーの使い方と防御姿勢の説明を環境省の資料に合わせ、被害 8 件が柵の近くで確認された 23 回に含まれることを明記し、裏付けの取れない記述を弱めました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
