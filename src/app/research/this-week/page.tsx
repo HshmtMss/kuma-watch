@@ -336,10 +336,10 @@ export default async function ThisWeekPage() {
           本ページは <strong>6 時間ごと</strong>に自動更新されます。
         </li>
         <li>
-          データソースは全国 70 以上の自治体公開ページ、警察庁 110 番通報統計、環境省、地方紙報道（Google News RSS）の集約です。
+          データソースは全国 70 以上の自治体・都道府県の公開情報（一部は県警察の公開情報を含む）と、地方紙などの報道（Google News RSS）の集約です。
         </li>
         <li>
-          報道事案（メディア掲載）は <strong>1 時間ごと</strong>に Google News から取り込まれ、重複は自動排除されます。
+          報道事案（メディア掲載）は Google News から<strong>定期的に</strong>取り込まれ、重複は自動排除されます。
         </li>
         <li>
           市町村別の詳細・地区別マップ・月次推移は{" "}
@@ -359,6 +359,10 @@ export default async function ThisWeekPage() {
 
       <p className="text-sm text-stone-500">
         ※ 自治体ごとに公開フォーマット・更新頻度に差があり、当日中の事案が翌日以降に反映されることがあります。最新かつ正確な情報は各自治体・警察の公式発表をご確認ください。
+      </p>
+
+      <p className="text-sm text-stone-500">
+        2026 年 12 月 3 日 改訂：データソースの説明から、実際には使っていない統計（警察庁・環境省）の記載を外し、報道の取り込み間隔の表現を実態に合わせました。
       </p>
     </PageShell>
   );
