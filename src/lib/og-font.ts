@@ -21,11 +21,10 @@ export async function loadJaFont(
   if (cached) return cached;
   try {
     const cssUrl = `https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@${weight}&text=${encodeURIComponent(unique)}`;
+    // User-Agent は付けない。Google Fonts は UA で配信形式を変え、2026-12 から
+    // Safari の UA には woff2 を返すようになった。Satori は woff2 を読めず
+    // 「Unsupported OpenType signature wOF2」でビルドごと落ちる。UA 無しなら TTF。
     const cssRes = await fetch(cssUrl, {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
-      },
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     });
     if (!cssRes.ok) return null;
@@ -37,11 +36,22 @@ export async function loadJaFont(
     });
     if (!fontRes.ok) return null;
     const buf = await fontRes.arrayBuffer();
+    // Satori が読めるのは TTF / OTF だけ。woff / woff2 が来たら使わない
+    // (フォント無しで描く方が、ビルドや OG 画像が落ちるよりまし)。
+    if (!isSatoriReadable(buf)) return null;
     fontCache.set(key, buf);
     return buf;
   } catch {
     return null;
   }
+}
+
+function isSatoriReadable(buf: ArrayBuffer): boolean {
+  if (buf.byteLength < 4) return false;
+  const b = new Uint8Array(buf, 0, 4);
+  const sig = String.fromCharCode(b[0], b[1], b[2], b[3]);
+  // TrueType (00 01 00 00) / "true" / OpenType CFF ("OTTO")
+  return (b[0] === 0 && b[1] === 1 && b[2] === 0 && b[3] === 0) || sig === "true" || sig === "OTTO";
 }
 
 export type OgFont = {
