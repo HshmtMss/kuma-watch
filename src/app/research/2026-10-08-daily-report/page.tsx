@@ -488,23 +488,24 @@ export default function ResearchPage() {
           </thead>
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">16件</td><td className="px-3 py-2 text-xs">根室市、富良野市、様似町</td><td className="px-3 py-2 text-xs">学校近隣での目撃報道（※7）、痕跡確認（※10・11）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">11件</td><td className="px-3 py-2 text-xs">岩国市、萩市</td><td className="px-3 py-2 text-xs">有害鳥獣捕獲の実施（※2）、集落周辺での出没・痕跡（※67・70）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">11件</td><td className="px-3 py-2 text-xs">岩国市、萩市</td><td className="px-3 py-2 text-xs">有害鳥獣捕獲の実施（※2）、出没・痕跡（※67・70）</td></tr>
             <tr><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">8件</td><td className="px-3 py-2 text-xs">気仙沼市、富谷市</td><td className="px-3 py-2 text-xs">市街地中心部周辺での連続出没（※3・4・5・6）</td></tr>
             <tr><td className="px-3 py-2 text-xs">京都府</td><td className="px-3 py-2 text-xs">8件</td><td className="px-3 py-2 text-xs">京丹後市、京都市、福知山市</td><td className="px-3 py-2 text-xs">池周辺での目撃報道（※49）、北部地域での出没・痕跡（※50・52）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">福井県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">小浜市、南越前町、若狭町</td><td className="px-3 py-2 text-xs">成獣1頭・幼獣2頭の複数目撃（※29）、集落付近出没（※30）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">福井県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">小浜市、南越前町、若狭町</td><td className="px-3 py-2 text-xs">成獣1頭・幼獣2頭の複数目撃（※29）、幼獣の目撃（※30）</td></tr>
             <tr><td className="px-3 py-2 text-xs">兵庫県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">豊岡市、丹波市、香美町</td><td className="px-3 py-2 text-xs">但馬・丹波地域での出没および痕跡確認（※54・55・58）</td></tr>
             <tr><td className="px-3 py-2 text-xs">新潟県</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">魚沼市、胎内市、長岡市</td><td className="px-3 py-2 text-xs">公園での目撃（※34・35）、国道横断（※36）、道路沿い足跡（※38）</td></tr>
             <tr><td className="px-3 py-2 text-xs">島根県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">益田市、出雲市</td><td className="px-3 py-2 text-xs">交差点付近での3頭目撃（※72）、自治会館近隣（※74）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">奈良県</td><td className="px-3 py-2 text-xs">3件以上</td><td className="px-3 py-2 text-xs">曽爾村、十津川村、川上村</td><td className="px-3 py-2 text-xs">小中学校の臨時休校（※1）、時間帯別目撃（※59・60・61）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">奈良県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">曽爾村、十津川村、川上村</td><td className="px-3 py-2 text-xs">小中学校の臨時休校（※1）、時間帯別目撃（※59・60・61）</td></tr>
           </tbody>
         </table>
       </div>
       <h2>リスク評価</h2>
-      <p>10月上旬という季節要因を考慮すると、秋季の活動期に伴う移動範囲の拡大が顕著に現れている。記録からは道路沿いや車道横断中の目撃が新潟県胎内市（※36・37）、青森県十和田市（※17）、栃木県佐野市（※22）、島根県益田市（※72・73）などで確認されており、交通インフラと個体行動圏の重複が日常的に発生している。</p>
-      <p>餌資源の探索行動を示唆する事例として、鳥取県三朝町で動物が何かを摂食している姿が目撃された記録（※78）や、青森県十和田市で道路脇の何かを探す様子の目撃（※17）が挙げられる。これらは採食行動に伴い警戒心が低下した個体が人目に触れやすくなっている状況を示している。</p>
-      <p>人口圏への接近度に関しては極めて高いリスクが示されている。奈良県曽爾村での教育機関の休校措置（※1）や北海道様似町の中学校近隣での目撃（※7）、島根県出雲市の自治会館近く（※74）、三重県大台町や紀北町における集落際での目視（※46・47・48）、宮城県気仙沼市中心部での連続出没（※3）など、生活空間の深部にまで入り込む事案が目立つ。また福井県小浜市（※29）や島根県益田市（※72）、栃木県佐野市（※22）のように母子とみられる複数頭での行動も確認されており、市街地や通学路、集落周辺での遭遇事故に対する厳重な警戒が求められる。</p>
+      <p>10月上旬の当日は、各地で移動中とみられる個体が確認されている。記録からは道路沿いや車道横断中の目撃が新潟県胎内市（※36・37）、青森県十和田市（※17）、栃木県佐野市（※22）、島根県益田市（※72・73）などで確認されており、交通インフラと個体の行動圏の重複がうかがえる。</p>
+      <p>餌資源の探索行動を示唆する事例として、鳥取県三朝町で動物が何かを摂食している姿が目撃された記録（※78）や、青森県十和田市で道路脇の何かを探す様子の目撃（※17）が挙げられる。いずれも採食や探索の途中で人目に触れた可能性がある事例である。</p>
+      <p>人口圏への接近度に関しては極めて高いリスクが示されている。奈良県曽爾村での教育機関の休校措置（※1）や北海道様似町の中学校近隣での目撃（※7）、島根県出雲市の自治会館近く（※74）、三重県大台町や紀北町における集落際での目視（※46・47・48）、宮城県気仙沼市中心部での連続出没（※3）など、生活空間の深部にまで入り込む事案が目立つ。また福井県小浜市（※29）のように母子とみられる複数頭での行動や、島根県益田市（※72）、栃木県佐野市（※22）での複数頭の目撃も確認されており、市街地や通学路、集落周辺での遭遇事故に対する厳重な警戒が求められる。</p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：奈良県の件数を集計に合わせ、記録にない「集落」などの説明や、母子・生態についての断定を直しました。</p>
 
       {REFERENCES.length > 0 && (
         <>

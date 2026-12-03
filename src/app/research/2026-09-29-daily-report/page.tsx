@@ -396,7 +396,7 @@ export default function ResearchPage() {
       <p>栃木県では、佐野市戸室町の公民館から南へ約300メートルの道路上で目撃された事案（※32）や西浦町での出没（※33）があり、同市内で体長約1メートルのクマが目撃されたとも報じられている（※34）。さらに那須塩原市中塩原での出没（※35）や足利市鹿島町での目撃情報（※36）も記録された。群馬県ではみどり市大間々町桐原での出没（※37）や同市内での目撃報道（※38）、大間々老人憩の家での記録（※9）が確認されている。神奈川県では相模原市緑区小渕（※39）および清川村煤ケ谷（※40）で出没の可能性が記録されている。</p>
       <h3>中部地方</h3>
       <p>中部地方では富山県で2件のほか、新潟県、長野県、山梨県、静岡県、愛知県、岐阜県、石川県で記録が確認されている。富山県では氷見市戸津宮での出没（※41）のほか、富山市中田一丁目でクマらしきものが2頭目撃された（※42）。長野県では軽井沢町長倉（※43）および中野市金井（※44）で出没が記録されている。新潟県では村上市中継（※45）、山梨県では北杜市下条ため池の北約300メートル地点（※46）、静岡県では富士宮市上柚野（※47）で出没が確認された。</p>
-      <p>愛知県では豊田市沢田町千人塚（※48）および押山町ススベ（※49）で記録がある。岐阜県では揖斐川町の林道（※50）、恵那市明智町の道路上（※51）において午前7時から8時台に事案が発生している。石川県では七尾市黒崎町で出没の可能性が報じられたほか（※52）、黒崎町での記録が存在する（※53）。</p>
+      <p>愛知県では豊田市沢田町千人塚（※48）および押山町ススベ（※49）で記録がある。岐阜県では揖斐川町の林道（※50）、恵那市明智町の道路上（※51）において午前7時から8時頃の記録がある。石川県では七尾市黒崎町で出没の可能性が報じられたほか（※52）、黒崎町での記録が存在する（※53）。</p>
       <h3>近畿・中国・四国・九州地方</h3>
       <p>兵庫県では豊岡市出石町寺町での出没（※54）、神河町山田での出没（※55）、高砂市阿弥陀町魚橋での出没の可能性（※56）が記録され、県内合計3件となった。京都府では京丹後市峰山町矢田で出没が確認されている（※57）。和歌山県では有田川町でクマ1頭の捕獲が報じられた（※4）。</p>
       <p>中国地方では山口県で4件が集計されており、山口市阿東地福下での錯誤捕獲（※5）のほか、周南市高瀬での出没（※58）や運転中の道路上での目撃（※59）、岩国市美和町百合谷での痕跡確認（※60）が記録された。鳥取県では米子市で野生のクマ目撃が報じられ（※61）、西伯郡伯耆町須村での記録（※62）もある。広島県では三次市三良坂町灰塚で出没が確認された（※63）。なお、四国地方および九州地方に関する個別の出没記録は本日のデータには含まれていない。</p>
@@ -413,14 +413,14 @@ export default function ResearchPage() {
           </thead>
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">16件</td><td className="px-3 py-2 text-xs">厚沢部町、津別町最上地区、根室市など</td><td className="px-3 py-2 text-xs">捕獲、出没、並走目撃報道など</td></tr>
-            <tr><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">7件</td><td className="px-3 py-2 text-xs">仙台市泉区、富谷市、大崎市、大郷町</td><td className="px-3 py-2 text-xs">住宅街・農地近傍での出没、目撃報道</td></tr>
+            <tr><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">7件</td><td className="px-3 py-2 text-xs">仙台市泉区、富谷市、大崎市、大郷町</td><td className="px-3 py-2 text-xs">出没、畑での目撃報道</td></tr>
             <tr><td className="px-3 py-2 text-xs">青森県</td><td className="px-3 py-2 text-xs">7件</td><td className="px-3 py-2 text-xs">南部町、青森市、東通村</td><td className="px-3 py-2 text-xs">国道4号線や県道27号線での目撃、出没</td></tr>
             <tr><td className="px-3 py-2 text-xs">栃木県</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">佐野市、那須塩原市、足利市</td><td className="px-3 py-2 text-xs">道路上目撃、出没、体長約1mの目撃報道</td></tr>
-            <tr><td className="px-3 py-2 text-xs">東京都</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">八王子市、あきる野市、檜原村</td><td className="px-3 py-2 text-xs">1頭駆除報道、道路・山林付近での目撃</td></tr>
+            <tr><td className="px-3 py-2 text-xs">東京都</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">八王子市、あきる野市、檜原村</td><td className="px-3 py-2 text-xs">1頭駆除報道、山林などでの目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">山口市、周南市、岩国市</td><td className="px-3 py-2 text-xs">イノシシ用箱わな錯誤捕獲、道路上目撃、痕跡</td></tr>
-            <tr><td className="px-3 py-2 text-xs">群馬県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">みどり市</td><td className="px-3 py-2 text-xs">集落・老人憩の家周辺での出没・目撃</td></tr>
-            <tr><td className="px-3 py-2 text-xs">兵庫県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">豊岡市、高砂市、神河町</td><td className="px-3 py-2 text-xs">集落周辺出没、出没の可能性報道</td></tr>
-            <tr><td className="px-3 py-2 text-xs">岩手県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">花巻市、盛岡市</td><td className="px-3 py-2 text-xs">住宅地近傍出没、茶畑での目撃報道</td></tr>
+            <tr><td className="px-3 py-2 text-xs">群馬県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">みどり市</td><td className="px-3 py-2 text-xs">老人憩の家周辺などでの出没・目撃</td></tr>
+            <tr><td className="px-3 py-2 text-xs">兵庫県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">豊岡市、高砂市、神河町</td><td className="px-3 py-2 text-xs">出没、出没の可能性報道</td></tr>
+            <tr><td className="px-3 py-2 text-xs">岩手県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">花巻市、盛岡市</td><td className="px-3 py-2 text-xs">出没、盛岡市茶畑での目撃報道</td></tr>
             <tr><td className="px-3 py-2 text-xs">富山県</td><td className="px-3 py-2 text-xs">2件</td><td className="px-3 py-2 text-xs">富山市、氷見市</td><td className="px-3 py-2 text-xs">出没、クマらしきもの2頭目撃</td></tr>
           </tbody>
         </table>
@@ -429,12 +429,13 @@ export default function ResearchPage() {
       <p>本日の集計データからみられるリスク要因は以下のとおり整理される。</p>
       <ul>
         <li>人口圏・公共空間への接近度: 学校周辺（山形県酒田市）、公園（秋田県秋田市）、老人憩の家周辺（群馬県みどり市）、公民館近隣道路（栃木県佐野市）など、地域住民の日常的な動線上への出没が複数確認されている。市街地や住宅密集地における偶発的な接近リスクが認められる。</li>
-        <li>交通インフラにおける遭遇事案: 国道4号線（青森県南部町）や県道27号線（青森県青森市）のほか、周南市や根室市での車載走行中の目撃・並走記録が示すように、車両交通量の多い道路上をクマが横断・移動する事例が相次いでいる。運転中の視認遅れに伴う衝突リスクが存在する。</li>
+        <li>交通インフラにおける遭遇事案: 国道4号線（青森県南部町）や県道27号線（青森県青森市）のほか、周南市や根室市での車載走行中の目撃・並走記録が示すように、道路上をクマが横断・移動する事例が相次いでいる。運転中の視認遅れに伴う衝突リスクが存在する。</li>
         <li>餌資源環境と農地利用: 福島県須賀川市の田んぼや、宮城県大崎市の畑など、農耕地環境での目撃が記録されている。収穫期や秋季における食糧探索行動が推測される痕跡および目撃状況となっている。</li>
         <li>捕獲および駆除等の管理事案: 東京都八王子市での駆除、北海道各所や和歌山県での捕獲に加え、山口県山口市ではイノシシ用箱わなへの錯誤捕獲が発生している。誘引罠に対する個体の接近や、捕獲個体の処理・対応体制の維持が求められる。</li>
       </ul>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：表から記録にない「住宅街」「集落」などの説明を外し、時間帯や道路についての表現を記録に合わせました。</p>
 
       {REFERENCES.length > 0 && (
         <>

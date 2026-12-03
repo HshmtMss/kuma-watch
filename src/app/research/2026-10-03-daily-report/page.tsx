@@ -384,8 +384,8 @@ export default function ResearchPage() {
       />
 
       <h2>主要事案の分析（人身被害・捕獲・生活圏接近）</h2>
-      <p>当日報じられた事案の中で特筆すべきは、和歌山県伊都郡域の登山道周辺における人身被害である。九度山町においてクマに襲われ男性が負傷した事案（※1）、同町の登山道で観光客が軽傷を負い高野山へと続く登山道に通行止め看板が設置され関係者から複数人での登山やクマ鈴携行の呼びかけがなされた事案（※2）が報じられた。さらに高野町の登山道においても、男性自らが右腕を噛まれたとして一一〇番通報を行い自力で下山した事案が報じられている（※3）。これらはいずれも報道日現在の情報であり発生日そのものは断定されていないものの、歩道や登山道といった人間活動空間での接触事故が生じていることが示されている。</p>
-      <p>個体の排除事例としては、北海道勇払郡安平町追分旭において捕獲が一件記録された（※4）。また建造物への極めて近接した出没として、愛知県豊田市において住宅にツキノワグマが出現し、近隣でクマ棚が確認された事案が報じられた（※5）。居住空間への侵入とともに、樹上を利用した採食活動が行われている実態が確認されている。</p>
+      <p>当日報じられた事案の中で特筆すべきは、和歌山県伊都郡域の登山道周辺における人身被害の報道である。九度山町でクマに襲われ男性がけがをしたとする報道（※1）、同町の高野山へと続く登山道で観光客が軽傷を負い、登山道に通行止めの看板が設置され、複数人での登山やクマ鈴の携行が呼びかけられたとする報道（※2）、高野町の登山道で男性が右腕をかまれたとして自ら110番通報し、自力で下山したとする報道（※3）があった。これらはいずれも報道日の記録で発生日は不明であり、同じ出来事を別々に報じたものである可能性が高い。歩道や登山道といった人間活動空間での接触事故が生じていることが示されている。</p>
+      <p>個体の排除事例としては、北海道勇払郡安平町追分旭において捕獲が一件記録された（※4）。また建造物への極めて近接した出没として、愛知県豊田市において住宅にツキノワグマが出現し、近隣でクマ棚が確認された事案が報じられた（※5）。住宅への出現とともに、周辺で樹上の採食痕跡が確認されている。</p>
       <h2>地域別出没状況の分析</h2>
       <h3>北海道</h3>
       <p>北海道では総計9件が記録され、都道府県別で最多の事案数となった。安平町での捕獲（※4）に加え、歌志内市上歌における出没の可能性（※6）、弟子屈町屈斜路での出没（※7）、根室市初田牛での出没（※8）、千歳市上長都での出没（※9）が確認されている。道東、道央、空知地域など広範な地域で事案が分散して生じている。</p>
@@ -414,23 +414,24 @@ export default function ResearchPage() {
           </thead>
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">9件</td><td className="px-3 py-2 text-xs">安平町、歌志内市、弟子屈町、根室市、千歳市</td><td className="px-3 py-2 text-xs">捕獲事案、出没、目撃</td></tr>
-            <tr><td className="px-3 py-2 text-xs">和歌山県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">九度山町、高野町、日高川町、広川町</td><td className="px-3 py-2 text-xs">登山道での人身被害報道、集落周辺での出没</td></tr>
+            <tr><td className="px-3 py-2 text-xs">和歌山県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">九度山町、高野町、日高川町、広川町</td><td className="px-3 py-2 text-xs">登山道での人身被害報道、出没</td></tr>
             <tr><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">下松市、岩国市</td><td className="px-3 py-2 text-xs">足跡等の痕跡確認、県道での目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">福島県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">大玉村</td><td className="px-3 py-2 text-xs">道路や土手での目撃、体長約一メートルの個体確認</td></tr>
             <tr><td className="px-3 py-2 text-xs">三重県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">熊野市、松阪市</td><td className="px-3 py-2 text-xs">林道での目撃、集落際での爪痕確認</td></tr>
-            <tr><td className="px-3 py-2 text-xs">山形県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">山形市、尾花沢市</td><td className="px-3 py-2 text-xs">市街地近郊・集落周辺での出没および目撃</td></tr>
+            <tr><td className="px-3 py-2 text-xs">山形県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">山形市、尾花沢市</td><td className="px-3 py-2 text-xs">出没および目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">栗原市</td><td className="px-3 py-2 text-xs">市内複数地点での出没集中</td></tr>
             <tr><td className="px-3 py-2 text-xs">愛知県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">豊田市</td><td className="px-3 py-2 text-xs">住宅への出現、クマ棚の確認</td></tr>
             <tr><td className="px-3 py-2 text-xs">京都府</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">南丹市、京丹後市</td><td className="px-3 py-2 text-xs">地域内各地での出没</td></tr>
-            <tr><td className="px-3 py-2 text-xs">兵庫県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">養父市、香美町</td><td className="px-3 py-2 text-xs">山間部集落周辺での出没</td></tr>
+            <tr><td className="px-3 py-2 text-xs">兵庫県</td><td className="px-3 py-2 text-xs">3件</td><td className="px-3 py-2 text-xs">養父市、香美町</td><td className="px-3 py-2 text-xs">出没</td></tr>
           </tbody>
         </table>
       </div>
       <h2>リスク評価</h2>
-      <p>季節要因として、十月初旬の当日は全国の広範囲にわたり活発な行動が確認され、総件数は69件に達した。餌資源の利用状況を示す痕跡として、愛知県豊田市において近隣でクマ棚が確認された事例が挙げられ（※5）、樹上における活発な採食活動が示唆されている。</p>
+      <p>季節要因として、十月初旬の当日は全国の広範囲にわたり活発な行動が確認され、総件数は69件に達した。餌資源の利用状況を示す痕跡として、愛知県豊田市において近隣でクマ棚が確認された事例が挙げられ（※5）、樹上での採食活動が示唆されている。</p>
       <p>人口圏への接近度については、極めて高い警戒を要する状況が示されている。愛知県豊田市のように住宅そのものへ出現した事例（※5）や、三重県松阪市での集落際における爪痕確認（※35）に加え、道路・県道・河川・踏切・バス停といった交通インフラや生活空間近傍での目撃・痕跡確認が多数報告されている（※11・12・61・62・44・25・27・45）。さらに登山道において人身被害が生じた事案（※1・2・3）も確認されており、山林内のみならず人間活動圏との境界部や生活環境内部における遭遇リスクに十分留意する必要がある。</p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：和歌山県の人身被害を、同じ出来事を別々に報じた可能性が高い報道として整理し、表から記録にない説明を外しました。</p>
 
       {REFERENCES.length > 0 && (
         <>
