@@ -371,7 +371,7 @@ export default function ResearchPage() {
       />
 
       <h2>主要事案の概要と分析</h2>
-      <p>本報告の対象日において確認された重要度の高い事案として、人身被害事案および捕獲事案、生活圏への近接事案が挙げられる。人身被害に関しては、秋田県北秋田市において登山中の男性がクマに襲われけがを負った事案が記録されている（※1）。また同市森吉山においても登山中の男性がクマに襲われ負傷したと報じられている（※2）。山岳地域における活動者への直接的な接触被害が発生している点が注視される。</p>
+      <p>本報告の対象日において確認された重要度の高い事案として、人身被害事案および捕獲事案、生活圏への近接事案が挙げられる。人身被害に関しては、秋田県北秋田市の森吉山で、登山中の男性がクマに襲われけがを負ったと報じられている（※1・2）。山岳地域における活動者への直接的な接触被害が発生している点が注視される。</p>
       <p>個体の捕獲事案としては、北海道津別町上里地区において1頭の捕獲が実施された（※3）。また山口県周南市須々万奥では、サル用箱わなにクマが錯誤捕獲された事案が報告されている（※4）。</p>
       <p>さらに、市街地や住宅地など日常生活圏への接近も確認された。岩手県釜石市では市街地でのクマ目撃が報告されている（※5）。北海道札幌市西区では住宅の庭でクマの痕跡が確認されたと報じられ（※6）、同区西野９条８丁目でもクマ出没痕跡が記録されている（※7）。福島県福島市では散歩中の女性が市道でクマを目撃したと報じられている（※8）。</p>
       <div className="not-prose my-4 overflow-x-auto rounded-xl border border-gray-200">
@@ -386,8 +386,7 @@ export default function ResearchPage() {
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-100 text-gray-800">
-            <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">秋田県</td><td className="px-3 py-2 text-xs">北秋田市</td><td className="px-3 py-2 text-xs">人身被害</td><td className="px-3 py-2 text-xs">登山中の男性がクマに襲われけが（※1）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">秋田県</td><td className="px-3 py-2 text-xs">北秋田市森吉山</td><td className="px-3 py-2 text-xs">人身被害（報道）</td><td className="px-3 py-2 text-xs">登山中の男性がクマに襲われ負傷と報道（※2）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">秋田県</td><td className="px-3 py-2 text-xs">北秋田市森吉山</td><td className="px-3 py-2 text-xs">人身被害</td><td className="px-3 py-2 text-xs">森吉山で登山中の男性がクマに襲われけが（※1・2）</td></tr>
             <tr><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">津別町上里地区</td><td className="px-3 py-2 text-xs">捕獲</td><td className="px-3 py-2 text-xs">1頭を捕獲（※3）</td></tr>
             <tr><td className="px-3 py-2 text-xs">中国</td><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">周南市須々万奥</td><td className="px-3 py-2 text-xs">錯誤捕獲</td><td className="px-3 py-2 text-xs">サル用箱わなに錯誤捕獲（※4）</td></tr>
             <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">岩手県</td><td className="px-3 py-2 text-xs">釜石市市街地</td><td className="px-3 py-2 text-xs">市街地出没</td><td className="px-3 py-2 text-xs">市街地における目撃（※5）</td></tr>
@@ -417,10 +416,11 @@ export default function ResearchPage() {
         <li>人口圏・生活空間への接近度: 釜石市市街地での目撃（※5）、札幌市西区住宅庭での痕跡報道（※6）、富谷市墓地（※9）、福島市市道での散歩中目撃報道（※8）、益田市バス停付近（※57・56）、周南市での道路横断（※52）、本巣市での国・県・市道出没（※41）など、居住地・交通インフラへの近接事例が多数確認されており、日常空間における遭遇リスクが高い。</li>
         <li>山岳・森林環境での接触リスク: 北秋田市森吉山周辺における登山中男性の人身被害事案（※2・1）や、小鹿野町での登山客による目撃（※37）が示すように、登山道および山岳環境での活動者に対する直接的危害事案が発生している。</li>
         <li>土地利用・農業環境との関連: 土岐市鶴里町柿野の農地での出没（※40）や周南市須々万奥におけるサル用箱わなへの錯誤捕獲（※4）から、農地や鳥獣捕獲施設周辺での活動が確認される。</li>
-        <li>繁殖個体群の活動: 青森県横浜町字吹越で目撃された親子連れツキノワグマ2頭（※18）や、福井県越前町血ケ平における幼獣1頭の目撃（※42）、福島市松川町杉内における体長約0.5メートルの熊1頭の目撃（※30）など、幼獣を伴う個体群や若齢個体の活動が記録されている。</li>
+        <li>親子・幼獣の活動: 青森県横浜町字吹越で目撃された親子連れツキノワグマ2頭（※18）や、福井県越前町血ケ平における幼獣1頭の目撃（※42）、福島市松川町杉内における体長約0.5メートルの熊1頭の目撃（※30）など、親子連れや幼獣、小さな個体の目撃が記録されている。</li>
       </ul>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：秋田県北秋田市の登山中の人身被害を2件の別々の事案のように書いていた点を、1件の事案としてまとめました。</p>
 
       {REFERENCES.length > 0 && (
         <>
