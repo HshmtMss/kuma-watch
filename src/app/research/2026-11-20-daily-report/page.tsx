@@ -180,7 +180,7 @@ export default function ResearchPage() {
 
       <h2>概要および主要事案の分析</h2>
       <p>本報告期間中において、対象データに基づくクマ関連事案の総件数は20件であった。上位都道府県としては埼玉県、北海道、山口県、東京都、山梨県、群馬県、京都府が各2件、静岡県、福井県、兵庫県が各1件となっている。なお、本データ内において人身被害や緊急銃猟に関する直接的な記録は確認されていない。</p>
-      <p>生活圏・都市環境への近接事案として特筆すべきものとして、北海道枝幸町において住宅街で3頭のクマが並走していた事案が報じられた（※1）。また静岡県富士宮市下条では上野小学校南側300メートルの地点で目撃が発生しており、児童・生徒の利用空間に近い場所での事案となった（※2）。群馬県前橋市東片貝町・桃ノ木川沿いでの目撃事案が報じられたほか（※3）、同市内で親グマの目撃も記録されている（※4）。市街地や住宅密集地、河川敷周辺での事案は突発的な遭遇危険度を高める要因となる。</p>
+      <p>生活圏・都市環境への近接事案として特筆すべきものとして、北海道枝幸町において住宅街で3頭のクマが並走していた事案が報じられた（※1）。また静岡県富士宮市下条では上野小学校南側300メートルの地点で目撃が発生しており、児童・生徒の利用空間に近い場所での事案となった（※2）。群馬県前橋市東片貝町・桃ノ木川沿いでの目撃事案が報じられたほか（※3）、同市内で親グマの目撃も記録されている（※4）。市街地や住宅密集地、河川敷周辺での事案は突発的な遭遇危険度を高める要因となる。なお、枝幸町（※1）、前橋市東片貝町（※3）、秩父市（※7）、富士河口湖町（※13）、光市（※19）の報道は発生日が不明で、報道された日として記録されている。枝幸町の3頭の件は、11月18日夜の同町の事案と同じものとみられる。</p>
       <div className="not-prose my-4 overflow-x-auto rounded-xl border border-gray-200">
         <table className="w-full text-left text-sm">
           <thead className="bg-stone-50 text-xs text-stone-700">
@@ -194,7 +194,7 @@ export default function ResearchPage() {
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">2件</td><td className="px-3 py-2 text-xs">住宅街での3頭並走、市街・住宅近接地での夜間目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">青森県</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">温泉施設付近での目撃報道</td></tr>
-            <tr><td className="px-3 py-2 text-xs">関東</td><td className="px-3 py-2 text-xs">埼玉県・東京都・群馬県・神奈川県</td><td className="px-3 py-2 text-xs">7件</td><td className="px-3 py-2 text-xs">河川沿い、親グマ・2頭目撃、小学校近接や出没可能性</td></tr>
+            <tr><td className="px-3 py-2 text-xs">関東</td><td className="px-3 py-2 text-xs">埼玉県・東京都・群馬県・神奈川県</td><td className="px-3 py-2 text-xs">7件</td><td className="px-3 py-2 text-xs">河川沿い、親グマ・2頭目撃、出没可能性</td></tr>
             <tr><td className="px-3 py-2 text-xs">中部</td><td className="px-3 py-2 text-xs">静岡県・山梨県・福井県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">学校付近、畑での親子痕跡、夜間の成獣目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">関西</td><td className="px-3 py-2 text-xs">兵庫県・京都府・和歌山県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">町域での出没、出没の可能性の報告</td></tr>
             <tr><td className="px-3 py-2 text-xs">中国</td><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">2件</td><td className="px-3 py-2 text-xs">車道至近での目撃、動物目撃情報</td></tr>
@@ -218,10 +218,12 @@ export default function ResearchPage() {
       <p>四国地方および九州地方においては、対象期間中のデータとして該当する事案の記録は存在しない。</p>
       <h2>リスク評価</h2>
       <ul>
-        <li>季節要因と活動性: 11月下旬という時期において、若狭町での19時30分（※14）や千歳市での20時00分（※5）など夜間時間帯の活動、ならびに枝幸町での3頭並走（※1）や富士河口湖町での親子痕跡（※13）、前橋市での親グマ目撃（※4）など、成獣や家族群を含めた多様な個体の活動が依然として維持されている。</li>
-        <li>餌資源と空間利用: 富士河口湖町の畑で爪痕やフンといった痕跡が確認されているように（※13）、農地など人間の生産活動領域への採食依存や痕跡残置が見られ、食料資源を求めた空間侵入が継続していることが示唆される。</li>
+        <li>季節要因と活動性: 11月中旬という時期において、若狭町での19時30分（※14）や千歳市での20時00分（※5）など夜間時間帯の活動、ならびに枝幸町での3頭並走（※1）や富士河口湖町での親子痕跡（※13）、前橋市での親グマ目撃（※4）など、成獣や親子とみられる個体を含む記録がある。</li>
+        <li>餌資源と空間利用: 富士河口湖町の畑で爪痕やフンといった痕跡が確認されているように（※13）、農地など人間の生産活動の場でも痕跡が記録されている。</li>
         <li>人口圏接近度: 枝幸町の住宅街（※1）、富士宮市の上野小学校南側300メートル（※2）、前橋市の河川・町域周辺（※3）、千歳市の番地指定エリア（※5）など、人間生活の中心域や通学路周辺への接近が複数確認されている。また山口県光市では車の前方15メートルという至近距離での目撃があり（※19）、交通インフラや市街地縁辺部における不意の遭遇リスクが存在している。</li>
       </ul>
+
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：発生日が分からない報道をその旨がわかるようにし、表の誤り（関東に小学校付近の事案があるとした点）と記録から言えない推測を直しました。</p>
 
       {REFERENCES.length > 0 && (
         <>
