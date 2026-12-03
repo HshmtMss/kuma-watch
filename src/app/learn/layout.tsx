@@ -17,7 +17,7 @@ export default function LearnLayout({ children }: { children: ReactNode }) {
         <HeaderNav />
       </header>
 
-      <main className="lrn flex-1">{children}</main>
+      <main className="lrn flex-1 pb-14">{children}</main>
 
       <footer className="border-t border-stone-200 bg-white px-5 py-6 text-sm text-stone-700">
         <div className="mx-auto max-w-3xl">
