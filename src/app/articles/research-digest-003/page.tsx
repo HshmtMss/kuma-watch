@@ -88,7 +88,7 @@ export default function Page() {
 
       <h2 id="method">どこで・何を・どう調べたか</h2>
       <p>
-        著者らは、カナダのビクトリア大学と非営利の BearID Project などのメンバーです。
+        著者らは、カナダのビクトリア大学、BearID Project、レインコースト自然保護財団（Raincoast Conservation Foundation）のメンバーです。
         写真はカナダ・ブリティッシュコロンビア州の <strong>ナイトインレット（Knight Inlet）</strong>と、
         米国アラスカ州カトマイ国立公園の <strong>ブルックス川（Brooks River）</strong>の 2 か所で、
         2009〜2017 年の 5〜10 月に撮られました。
@@ -178,6 +178,7 @@ export default function Page() {
       </p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：著者の所属の説明を、論文に記載された所属どおりに直しました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
