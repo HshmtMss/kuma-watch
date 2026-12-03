@@ -146,7 +146,7 @@ export default function Page() {
         死体をあさるだけだったクマや、食べた形跡がなかったクマは体重を減らしていました。
       </p>
       <p>
-        9 頭のうち半数を超えるクマ（USGS などの発表によれば 5 頭）が体重を減らし、
+        9 頭のうち半数を超えるクマ（研究チームの一員であるカリフォルニア大学サンタクルーズ校の発表によれば 5 頭）が体重を減らし、
         <strong>4 頭は 8〜11 日間で体重の 10% 以上</strong>を失っていました。
         この 4 頭の減り方は平均で 1 日あたり体重の約 1%（約 1.95 kg）で、陸上で絶食しているホッキョクグマについて報告された値の約 4 倍（割合で比較）でした。
       </p>
@@ -198,12 +198,11 @@ export default function Page() {
           <strong>走らない・背を向けない</strong>。クマを見ながら、<strong>ゆっくりその場を離れます</strong>。
         </li>
         <li>
-          突進してきたら、クマスプレーを使います。目安は <strong>5〜10m</strong> まで近づいたところで、クマの<strong>顔に向けて 1〜2 秒ずつ</strong>噴射します。
+          突進してきたら、クマスプレーを使います。目安は <strong>5〜10m 程度</strong>の距離で、クマの<strong>顔（目や鼻）に向けて 1〜3 秒程度ずつ</strong>噴射します。
           環境省はスプレーの目安として、噴射距離 7.5m 程度以上・噴射時間 6 秒程度以上・カプサイシン類（CRC）1〜2% 程度を挙げています。
         </li>
         <li>
-          防衛的な攻撃で接触が避けられないときは、<strong>うつ伏せになり首の後ろを手で守る</strong>防御姿勢をとります。
-          執拗に襲ってくる、捕食しようとするような攻撃のときは反撃します。
+          襲われそうになったときの最終手段として、<strong>うつ伏せになり、両手の指を組んで後頭部と首の後ろを守る</strong>防御姿勢をとります。
         </li>
       </ul>
       <p>
@@ -213,6 +212,7 @@ export default function Page() {
       </p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：体重を減らした頭数の出典を正しく示し、クマスプレーの噴射時間と襲われたときの防御姿勢を国の公表資料に合わせて直しました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
@@ -229,6 +229,30 @@ export default function Page() {
             citation: <>U.S. Geological Survey, Alaska Science Center.</>,
             href: "https://www.usgs.gov/publications/high-energy-high-fat-lifestyle-challenges-arctic-apex-predator-polar-bear",
             linkText: "USGS →",
+          },
+          {
+            title: "Polar bears finding it harder to catch enough seals to meet energy demands（研究チームの発表）",
+            citation: <>Stephens, T. University of California, Santa Cruz, News (2018 年 2 月 2 日).</>,
+            href: "https://news.ucsc.edu/2018/02/polar-bears/",
+            linkText: "UC Santa Cruz →",
+          },
+          {
+            title: "クマ撃退スプレーの備え方－事前の確認・準備が必須です－",
+            citation: <>独立行政法人国民生活センター（2026 年 8 月 25 日）.</>,
+            href: "https://www.kokusen.go.jp/news/data/n-20260825_1.html",
+            linkText: "国民生活センター →",
+          },
+          {
+            title: "クマ撃退スプレーの性能に係る推奨要件（令和 8 年 8 月）",
+            citation: <>環境省自然環境局.</>,
+            href: "https://www.env.go.jp/nature/choju/effort/effort12/kuma-oshirase-r080825.html",
+            linkText: "環境省 →",
+          },
+          {
+            title: "クマに出会わないために。知っておきたい対策",
+            citation: <>政府広報オンライン（2026 年 9 月）.</>,
+            href: "https://www.gov-online.go.jp/article/202609/entry-11625.html",
+            linkText: "政府広報オンライン →",
           },
         ]}
       />
