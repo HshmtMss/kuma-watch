@@ -31,7 +31,7 @@ export default function Page() {
   return (
     <ArticleShell meta={meta}>
       <p className="lead">
-        <strong>結論</strong>: 通学路でのクマ遭遇は、<strong>家庭・学校・地域</strong>の三方向の連携で大きく減らせます。
+        <strong>結論</strong>: 通学路でのクマ遭遇は、<strong>家庭・学校・地域</strong>の三方向の連携で減らせます。
         集団登下校、装備の携帯、目撃情報の即時共有、緩衝帯の整備 — 子供を守るための具体的な行動を整理します。
       </p>
 
@@ -39,7 +39,7 @@ export default function Page() {
         label="3行でわかる"
         items={[
           <>
-            通学路の遭遇は<strong>家庭・学校・地域の三方連携</strong>で大きく減らせる。
+            通学路の遭遇は<strong>家庭・学校・地域の三方連携</strong>で減らせる。
           </>,
           <>
             柱は<strong>集団登下校・装備携帯・目撃情報の即時共有・緩衝帯の整備</strong>。
@@ -68,10 +68,10 @@ export default function Page() {
         2023 年以降、通学路・住宅地でのクマ目撃と児童・高校生の遭遇事例が報告されています。
       </p>
       <ul>
-        <li>登校時間帯 (7〜8 時) の住宅地での目撃</li>
-        <li>下校時 (15〜17 時) の通学路での遭遇</li>
+        <li>登校時間帯の住宅地での目撃</li>
+        <li>下校時の通学路での遭遇</li>
         <li>校庭・公園周辺での出没</li>
-        <li>商業施設の駐車場・駐輪場でのクマ出現</li>
+        <li>商業施設やその駐車場でのクマ出現</li>
       </ul>
       <p>
         都市部・郊外でも安心できない時代になっています。背景は <Link href="/articles/why-increasing">なぜ出没が増えているのか</Link> で詳述。
@@ -115,12 +115,12 @@ export default function Page() {
         <li>校舎周辺のセンサーライト・警報装置</li>
         <li>クマ遭遇時の避難訓練 (定期的に)</li>
         <li>地域・警察・自治体との連絡体制の整備</li>
-        <li>子供向けクマ教育の年 1 回実施</li>
+        <li>子供向けクマ教育の定期的な実施</li>
       </ul>
 
       <h2 id="community">地域・自治会にできる対策</h2>
       <ul>
-        <li>緩衝帯 (集落と山の境界の藪刈り) の年 1〜2 回実施</li>
+        <li>緩衝帯 (集落と山の境界の藪刈り) の定期的な実施</li>
         <li>放任果樹の伐採運動</li>
         <li>生ゴミ収集ルールの統一 (収集日の朝に出す)</li>
         <li>電気柵設置への補助金活用</li>
@@ -137,8 +137,8 @@ export default function Page() {
         <li><strong>大声で叫ばない</strong>: 近距離では刺激になる</li>
         <li><strong>クマの方を見たまま、ゆっくり後ろに下がる</strong></li>
         <li><strong>近くの建物・お店・大人のいる場所に避難</strong></li>
-        <li><strong>大人 (家族・学校) に知らせ、110 番する</strong>: 市街地や通学路でクマを見たら、距離にかかわらず 110 番</li>
-        <li><strong>襲われそうになったら防御姿勢</strong>: うつ伏せになり、両手で首の後ろを守る (ランドセルは背負ったまま)</li>
+        <li><strong>安全な場所に移ってから、大人 (家族・学校) に知らせ、警察 (110 番) や市町村に通報する</strong></li>
+        <li><strong>襲われそうになったら防御姿勢</strong>: うつ伏せになり、両手を首の後ろで組んで顔・頭を守る</li>
       </ol>
       <p>
         詳細な距離別対処は <Link href="/articles/encounter">クマに遭遇したらどうする</Link> を参照してください。
@@ -191,6 +191,7 @@ export default function Page() {
       />
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：遭遇時の通報と防御姿勢の説明を環境省・自治体の指針に合わせ、根拠を確認できなかった時間帯・実施回数などの記述を改めました。</p>
     </ArticleShell>
   );
 }
