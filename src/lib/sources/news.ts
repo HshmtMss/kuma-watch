@@ -422,6 +422,17 @@ ${articles}
 === end ===`;
 }
 
+/**
+ * 直近の Gemini 呼び出しが「設定・課金の問題」で失敗したか。
+ * 402 (前払いクレジット切れ) / 401・403 (キー無効) は待っても直らないので、
+ * 取り込みスクリプトはこれを見てワークフローを失敗させ、メール通知を出す。
+ * 2026-11-29〜12-03、402 が「新着なし」扱いで成功のまま 5 日間取り込みが止まった。
+ */
+let lastGeminiFatalStatus: number | null = null;
+export function newsGeminiFatalStatus(): number | null {
+  return lastGeminiFatalStatus;
+}
+
 async function callGeminiBatch(
   apiKey: string,
   items: RssItem[],
@@ -442,8 +453,10 @@ async function callGeminiBatch(
     });
     if (!r.ok) {
       console.error(`[news] gemini ${r.status}`);
+      if ([401, 402, 403].includes(r.status)) lastGeminiFatalStatus = r.status;
       return null;
     }
+    lastGeminiFatalStatus = null;
     const data = await r.json();
     const { text, reason } = geminiText(data);
     if (reason) console.error(`[news] gemini no text (${reason})`);

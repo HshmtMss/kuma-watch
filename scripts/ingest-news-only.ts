@@ -14,7 +14,10 @@
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { fetchNewsSightings } from "../src/lib/sources/news";
+import {
+  fetchNewsSightings,
+  newsGeminiFatalStatus,
+} from "../src/lib/sources/news";
 import type { UnifiedSighting } from "../src/lib/sources/types";
 import { incidentKey } from "../src/lib/incident-key";
 
@@ -83,6 +86,15 @@ async function main(): Promise<void> {
 
   // 最新ニュースを取得 (既処理 URL を除外して Gemini 呼び出しコストを最小化)
   const freshRaw = await fetchNewsSightings(existingNewsUrls);
+
+  const fatal = newsGeminiFatalStatus();
+  if (fatal !== null) {
+    console.error(
+      `[ingest-news] Gemini が ${fatal} を返した (402=クレジット切れ / 401・403=キー無効)。` +
+        "待っても直らないため失敗として終了する",
+    );
+    process.exit(1);
+  }
 
   if (freshRaw.length === 0) {
     console.log("[ingest-news] no new items — skipping write");
