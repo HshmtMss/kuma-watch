@@ -36,7 +36,7 @@ export default function Page() {
       </p>
       <p>
         今号は、この問いについて当時の研究をまとめた総説（レビュー論文）を読みます。
-        新しく野外で測定した研究ではなく、ヒグマ・アメリカクロクマ・ホッキョクグマについて
+        主に、ヒグマ・アメリカクロクマ・ホッキョクグマについて
         それまでに報告された観察や研究を集めて整理したものです。
       </p>
 
@@ -46,7 +46,7 @@ export default function Page() {
         citation={
           <>
             Linnell, J. D. C., Swenson, J. E., Andersen, R., &amp; Barnes, B. (2000).{" "}
-            <em className="not-italic">Wildlife Society Bulletin</em> 28(2): 400–413.
+            <em className="not-italic">Wildlife Society Bulletin</em> 28: 400–413.
           </>
         }
         href="https://www.jstor.org/stable/3783698"
@@ -82,7 +82,7 @@ export default function Page() {
 
       <h2 id="why">なぜ巣穴の時期が問題になるのか</h2>
       <p>
-        多くの大型の肉食動物は、人が近づいても、少し移動するだけで避けることができます。
+        多くの動物は、人が近づいても、少し移動するだけで避けることができます。
         移動にかかるエネルギーは大きくありません。
       </p>
       <p>
@@ -100,7 +100,7 @@ export default function Page() {
 
       <h2 id="overview">研究の概要</h2>
       <p>
-        著者らはノルウェーとスウェーデンの研究者で、筆頭著者の Linnell はノルウェー自然研究所（NINA）に所属しています。
+        筆頭著者の Linnell はノルウェー自然研究所（NINA）に所属しています。
         この論文は、ヒグマ・アメリカクロクマ・ホッキョクグマについて、巣ごもりの生態と、
         人の活動に対する反応を報告した文献を集めて整理した <strong>総説</strong>です。
       </p>
@@ -145,14 +145,14 @@ export default function Page() {
       <p>
         もとになった NINA の報告書では、管理上の提言として、
         <strong>分かっている巣穴から 1 km 以内では人の活動を避ける</strong>ことが挙げられています。
-        あわせて、巣穴の多い場所を地図にまとめること、巣穴に向いた自然の地形がある場所を守ること、
+        あわせて、巣穴の多い場所を地図にまとめること、巣穴に使える自然の洞穴が多い場所を守ること、
         決まったルートを外れた予測しにくい活動は影響が大きいことにも触れています。
       </p>
 
       <h2 id="limits">限界と注意点</h2>
       <ul>
         <li>
-          この論文は総説で、新しい測定データを示したものではありません。
+          この論文は総説で、主に既存の報告をまとめたものです。
           もとになった個々の報告は、種・地域・調査方法がばらばらです。
         </li>
         <li>
@@ -186,13 +186,13 @@ export default function Page() {
         </li>
         <li>
           <strong>クマに出会ったら、走らない・背を向けない・ゆっくり離れる</strong> —
-          突進してきたらクマスプレーを使います。環境省が推奨する目安は、噴射距離 7.5 m 程度以上、
-          噴射時間 6 秒程度以上、カプサイシン類（CRC）1〜2% 程度のもので、
-          5〜10 m まで近づいたら顔に向けて 1〜2 秒ずつ噴射します。
+          突進してきたらクマスプレーを使います。環境省が示す製品の目安は、噴射距離 7.5 m 程度以上、
+          噴射時間 6 秒程度以上、カプサイシン類（CRC）1.0〜2.0% 程度のものです。
+          使うときは、十分に引きつけてから、クマの顔（目や鼻）に向けて噴射します。
         </li>
         <li>
-          <strong>防衛的な攻撃で接触が避けられないとき</strong>は、うつ伏せになって首の後ろを手で守る防御姿勢をとります。
-          執拗にくり返す攻撃や、人を獲物として狙うような攻撃であれば反撃します。
+          <strong>攻撃を受けて接触が避けられないとき</strong>は、両腕で顔や頭を覆い、すぐにうつ伏せになって、
+          大きなけがを最小限にとどめます。
         </li>
       </ol>
       <p>
@@ -201,6 +201,9 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">
         2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。
+      </p>
+      <p className="text-sm text-stone-500">
+        2026 年 12 月 3 日 改訂：著者の所属国についての誤った説明を削り、クマスプレーの使い方と襲われたときの姿勢を環境省の資料に合わせて改めました。
       </p>
 
       <h2 id="references">参考文献</h2>
@@ -211,7 +214,7 @@ export default function Page() {
             citation: (
               <>
                 Linnell, J. D. C., Swenson, J. E., Andersen, R., &amp; Barnes, B. (2000).{" "}
-                <em className="not-italic">Wildlife Society Bulletin</em> 28(2): 400–413.
+                <em className="not-italic">Wildlife Society Bulletin</em> 28: 400–413.
               </>
             ),
             href: "https://www.jstor.org/stable/3783698",
