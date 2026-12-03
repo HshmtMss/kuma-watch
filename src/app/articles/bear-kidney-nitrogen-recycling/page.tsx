@@ -139,7 +139,7 @@ export default function Page() {
       <ul>
         <li>
           アメリカクロクマの研究では、巣穴で約 110 日過ごした後の筋力の低下は約 29% で、
-          同じ期間寝たきりになった人で予想される低下のおよそ半分だった（Lohuis ら 2007, <em>Physiological and Biochemical Zoology</em>）
+          寝たきりの人で報告されている低下（90 日で約 54%）のおよそ半分だった（Lohuis ら 2007, <em>Physiological and Biochemical Zoology</em>）
         </li>
         <li>
           同じグループの別の研究では、冬眠中の筋肉のタンパク質の合成と分解はどちらも夏より下がったが、
@@ -167,7 +167,7 @@ export default function Page() {
           <strong>クマでの腸内細菌の役割</strong>: 地リスでは確かめられたが、クマで同じ仕組みがどの程度働いているかは未確認
         </li>
         <li>
-          <strong>春に腎臓の働きが戻る仕組み</strong>: 冬眠明けに腎機能がどう回復するのかは、くわしくわかっていない
+          <strong>春に腎臓の働きが戻る仕組み</strong>: ここで紹介した Stenvinkel ら（2013）は冬と夏を比べた研究で、冬眠明けに腎機能がどう回復していくかは扱っていない
         </li>
         <li>
           <strong>ツキノワグマのデータ</strong>: ここで紹介した研究は主にヒグマとアメリカクロクマ。
@@ -196,6 +196,7 @@ export default function Page() {
       />
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：クマと寝たきりの人の筋力低下の比較を論文の数字どおりに改め、冬眠明けの腎機能について出典で確かめられる範囲の書き方にしました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
