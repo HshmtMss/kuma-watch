@@ -158,7 +158,7 @@ export default function Page() {
         NPS は、クマが<strong>「ウォッ」と鼻を鳴らす、うなる、あごをカチッと鳴らす、耳を後ろに倒す</strong>といった様子を、
         身を守ろうとする反応として挙げています。こうした様子は、クマが緊張し、落ち着かない状態にあるサインと考えられます。
         一方、<strong>後ろ足で立ち上がる</strong>のは、多くの場合よく見たりにおいをかいだりするためで、威嚇とは限らないとしています。
-        また、クマは突進してきても直前で向きを変える<strong>「はったり」の突進</strong>をすることも多いとされています。
+        また、クマは突進してきても直前で向きを変える<strong>「はったり」の突進</strong>をすることもあるとしています。
       </p>
       <p>
         ただし、声や仕草から「この後どうなるか」を確実に読み取ることはできません。
@@ -169,12 +169,12 @@ export default function Page() {
           <strong>落ち着いて、走らない・背を向けない</strong>で、クマを見ながら<strong>ゆっくり離れます</strong>。クマの声をまねするのはやめましょう。
         </li>
         <li>
-          クマスプレーはすぐ使えるように準備しておきます。突進してきたら、<strong>5〜10m</strong> まで近づいたところで、クマの<strong>顔に向けて 1〜2 秒ずつ</strong>噴射します。
+          クマスプレーはすぐ使えるように準備しておきます。突進してきたら、<strong>5〜10m</strong> まで近づいたところで、クマの<strong>顔（目・鼻）に向けて 1〜3 秒程度ずつ</strong>噴射します。
           環境省はスプレーの目安として、噴射距離 7.5m 程度以上・噴射時間 6 秒程度以上・カプサイシン類（CRC）1〜2% 程度を挙げています。
         </li>
         <li>
           防衛的な攻撃で接触が避けられないときは、<strong>うつ伏せになり首の後ろを手で守る</strong>防御姿勢をとります。
-          執拗に襲ってくる、捕食しようとするような攻撃のときは反撃します。
+          それでも攻撃がしつこく続くときは反撃します。
         </li>
       </ul>
       <p>
@@ -187,6 +187,9 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">
         2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。
+      </p>
+      <p className="text-sm text-stone-500">
+        2026 年 12 月 3 日 改訂：クマスプレーの1回の噴射時間を消費者庁などの注意喚起に合わせて「1〜3 秒程度」に直し、はったりの突進や反撃についての書き方を出典に合わせました。
       </p>
 
       <h2 id="references">参考文献</h2>
@@ -214,6 +217,12 @@ export default function Page() {
             citation: "U.S. National Park Service（米国国立公園局）",
             href: "https://www.nps.gov/subjects/bears/safety.htm",
             linkText: "nps.gov →",
+          },
+          {
+            title: "クマ撃退スプレーの備え方",
+            citation: "消費者庁・環境省・国民生活センター（2026）",
+            href: "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_087/",
+            linkText: "caa.go.jp →",
           },
         ]}
       />
