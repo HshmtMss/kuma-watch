@@ -523,7 +523,7 @@ export default function ResearchPage() {
             <tr><td className="px-3 py-2 text-xs">4</td><td className="px-3 py-2 text-xs">群馬県</td><td className="px-3 py-2 text-xs">13件</td><td className="px-3 py-2 text-xs">中之条町、みなかみ町、安中市など山沿い集落</td></tr>
             <tr><td className="px-3 py-2 text-xs">5</td><td className="px-3 py-2 text-xs">岩手県</td><td className="px-3 py-2 text-xs">10件</td><td className="px-3 py-2 text-xs">八幡平市小学校付近、盛岡市ほ場痕跡、宮古市など</td></tr>
             <tr><td className="px-3 py-2 text-xs">5</td><td className="px-3 py-2 text-xs">青森県</td><td className="px-3 py-2 text-xs">10件</td><td className="px-3 py-2 text-xs">平川市、中泊町十三湖周辺、弘前市など</td></tr>
-            <tr><td className="px-3 py-2 text-xs">7</td><td className="px-3 py-2 text-xs">福島県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">西会津町蔵内侵入、郡山市高原での農作物食害</td></tr>
+            <tr><td className="px-3 py-2 text-xs">7</td><td className="px-3 py-2 text-xs">福島県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">西会津町蔵内侵入、郡山市高原でのヒマワリ畑の食害</td></tr>
             <tr><td className="px-3 py-2 text-xs">7</td><td className="px-3 py-2 text-xs">山形県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">鶴岡市、酒田市中野曽根など</td></tr>
             <tr><td className="px-3 py-2 text-xs">7</td><td className="px-3 py-2 text-xs">山梨県</td><td className="px-3 py-2 text-xs">6件</td><td className="px-3 py-2 text-xs">富士吉田市、北杜市庭先侵入、身延町など</td></tr>
             <tr><td className="px-3 py-2 text-xs">10</td><td className="px-3 py-2 text-xs">栃木県</td><td className="px-3 py-2 text-xs">5件</td><td className="px-3 py-2 text-xs">那須町、日光市など</td></tr>
@@ -547,13 +547,14 @@ export default function ResearchPage() {
       <p>四国地方および九州地方における出没事案の報告は本データ内には存在しない。</p>
       <h2>リスク評価</h2>
       <h3>季節要因と活動特性</h3>
-      <p>夏季における採食行動の活発化がうかがわれ、早朝や夜間帯の道路周辺での目撃（※66・68）や、日中の活発な移動が見られる。子グマ単独または親子連れと推測される目撃（※2・22・87）も含まれており、個体の分散や移動が活発に行われている。</p>
+      <p>夏季における採食行動の活発化がうかがわれ、早朝や夜間帯の道路周辺での目撃（※66・68）や、日中の活発な移動が見られる。子グマ単独または親子連れと推測される目撃（※2・22・87）も含まれている。</p>
       <h3>餌資源への誘引と農業被害</h3>
-      <p>農作物への依存が顕著に現れている。鳥取県鳥取市における梨約200個の大規模な食害（※80・81・82）、北海道旭川市でのビートの食害（※8）、福島県郡山市でのヒマワリ畑への食害（※25）など、結実期を迎えた農産物や園芸植物が強い誘引物となっている。盛岡市でもほ場周辺での痕跡確認が報告されている（※15）。</p>
+      <p>農作物などへの食害が目立つ。鳥取県鳥取市における梨約200個の食害（※80・81・82）、北海道旭川市でのビートの食害（※8）、福島県郡山市でのヒマワリ畑への食害（※25）など、農産物や園芸植物が誘引物となっている可能性がある。盛岡市でもほ場周辺での痕跡確認が報告されている（※15）。</p>
       <h3>人口圏接近度と侵入リスク</h3>
-      <p>居住地への接近度が極めて高まっている。住宅街の路上や庭先を徘徊する事例（※1・2・56）に加え、小学校至近への出没（※4・3）、蔵という屋内空間への直接的な侵入事案（※5・6・7）が発生している。一方で、埼玉県小鹿野町のように電気柵の設置によって個体の山林帰還を促した事例も記録されており（※45）、物理的防護策の維持管理と警戒が求められる。</p>
+      <p>居住地に近い場所での出没が目立つ。住宅街の路上や庭先を徘徊する事例（※1・2・56）に加え、小学校至近への出没（※4・3）、蔵という屋内空間への直接的な侵入事案（※5・6・7）が発生している。一方で、埼玉県小鹿野町のように電気柵に触れた個体が山へ戻った事例も記録されており（※45）、物理的防護策の維持管理と警戒が求められる。</p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：記録にない因果関係や断定的な表現を弱め、郡山市の事例をヒマワリ畑の食害と正確に記しました。</p>
 
       {REFERENCES.length > 0 && (
         <>
