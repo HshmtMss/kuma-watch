@@ -98,7 +98,7 @@ export default function Page() {
         </li>
         <li>
           <strong>水分の自給</strong>:
-          脂肪分解で生成される代謝水と、尿素再吸収で水分・窒素を維持。
+          脂肪の分解で生じる代謝水で水分をまかない、尿素を再利用して窒素を保つ。
         </li>
       </ul>
 
@@ -112,8 +112,8 @@ export default function Page() {
           大きな木の幹の空洞。
         </li>
         <li>
-          <strong>岩穴・洞窟</strong>:
-          崖の裂け目や岩の隙間。
+          <strong>岩穴</strong>:
+          岩の隙間。
         </li>
         <li>
           <strong>地中穴</strong>:
