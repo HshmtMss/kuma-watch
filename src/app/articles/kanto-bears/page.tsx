@@ -137,7 +137,7 @@ export default function Page() {
         </li>
         <li>
           <strong>尾瀬</strong>:
-          木道沿いでも目撃があり、入山口などで注意が呼びかけられている。
+          木道沿いでも目撃があり、尾瀬保護財団が目撃情報を公開して注意を呼びかけている。
         </li>
         <li>
           <strong>日光</strong>:
@@ -245,7 +245,7 @@ export default function Page() {
       />
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：丹沢のクマの推定生息数を神奈川県の最新の案内 (約 80 頭) に合わせ、高尾山の注意点や使用期限など出典で確かめられない書き方を改めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：丹沢のクマの推定生息数を神奈川県の案内 (約 80 頭) に合わせ、高尾山の注意点や使用期限など出典で確かめられない書き方を改めました。</p>
     </ArticleShell>
   );
 }
