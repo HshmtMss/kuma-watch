@@ -102,7 +102,7 @@ export default function Page() {
         <li>
           <strong>事故シーン</strong>:
           山林内での山菜・きのこ採りだけでなく、近年は農作業・ゴミ出し・散歩など日常生活の中での被害が目立ちます。
-          2025 年度は 59 件中 54 件が「里」で発生しました (秋田県)。
+          2025 年度は 59 件中 56 件が「里」で発生しました (秋田県)。
         </li>
         <li>
           <strong>象徴的な過去事故</strong>:
@@ -111,8 +111,8 @@ export default function Page() {
         </li>
         <li>
           <strong>地域の取り組み</strong>:
-          <Link href="/articles/electric-fence">電気柵</Link>の設置推進、
-          市町村と猟友会による捕獲、出没情報アプリ「クマダス」などでの情報共有。
+          鹿角市・秋田市の一部では市街地への侵入ルートに<Link href="/articles/electric-fence">電気柵</Link>や電気マットを設置。
+          出没情報システム「クマダス」(Web・アプリ) で目撃情報を共有・通知している。
         </li>
       </ul>
 
@@ -157,7 +157,7 @@ export default function Page() {
         </li>
         <li>
           <strong>農作物被害</strong>: 2023 年度の被害額は約 4,161 万円で 2014 年度以降で最多。
-          被害が発生・予見される農地には電気柵の設置が進められている (青森県ツキノワグマ管理計画)。
+          県の管理計画では、被害が発生・予見される農地に電気柵を設置するなどして侵入を防ぐ方針です。
         </li>
       </ul>
 
@@ -175,7 +175,7 @@ export default function Page() {
         <li>
           <strong>登山リスク</strong>:
           朝日連峰・飯豊連峰などの奥深い山域に入るときは、
-          スプレーと
+          スプレーを携行し、
           <Link href="/articles/encounter">遭遇時の対処</Link>を身につけておきましょう。
         </li>
         <li>
