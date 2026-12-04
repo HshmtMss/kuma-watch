@@ -676,6 +676,11 @@ const REFERENCES: { title: string; url: string; site?: string }[] = [
     {
       "title": "2026年8月9日 岡山県津山市 加茂原口の出没情報",
       "url": ""
+    },
+    {
+      "title": "岐阜県におけるツキノワグマ人身事故の発生（岐阜県 2026年8月7日発表）",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/509923.pdf",
+      "site": "岐阜県"
     }
   ];
 
@@ -736,7 +741,7 @@ export default function ResearchPage() {
       </div>
       <h2>主要トピック</h2>
       <h3>1. 人身被害の発生状況</h3>
-      <p>当期中、人身被害事案が福島県および岐阜県で発生した。福島県会津美里町では、2026年8月3日に80代女性がクマに襲われて負傷する人的被害が確認された（※1・2）。また岐阜県高山市においては、ランニング中だった男性がクマに襲われ、腕を噛まれるなどして負傷したことが8月7日および8日に報じられた（※3・4・5・6・7）。屋外での運動中などに突発的に遭遇し、受傷に至った事案である。</p>
+      <p>当期中、人身被害事案が福島県および岐阜県で発生した。福島県会津美里町では、2026年8月3日に80代女性がクマに襲われて負傷する人的被害が確認された（※1・2）。また岐阜県高山市丹生川町では、8月7日午後6時ごろ、ランニング中だった50代男性がクマに襲われ、右腕と右足を噛まれて負傷した（※3・4・5・6・7・134）。屋外での運動中などに突発的に遭遇し、受傷に至った事案である。</p>
       <h3>2. 教育施設および公共空間周辺への出没</h3>
       <p>児童生徒や一般市民が利用する学校敷地や公園周辺での目撃が各地で相次いだ。岩手県盛岡市では、8月3日に公園の野球場内を子グマが徘徊したほか（※8）、8月5日には小学校に隣接する公園で親子のクマが目撃された（※9）。盛岡市内ではさらに、松園中央公園で2頭のクマが目撃された件や小中学校周辺の公園での目撃が8月6日に報じられ（※10・11）、8月8日にも山岸小学校北側の道路上で成獣1頭の目撃が報じられている（※12）。</p>
       <p>また、北海道函館市では小学校のグラウンドでヒグマのフンと爪痕が発見されたと8月5日に報じられた（※13・14・15）。新潟県村上市では8月4日に村上小学校のすぐ近くでクマが目撃された（※16・17）。青森県八戸市でも8月3日に第二養護学校の西および八戸公園第二駐車場の南東で目撃があり（※18・19）、8月5日には八戸第一養護学校の近くで1頭の目撃が確認されている（※20・21）。群馬県桐生市でも小学校北の市街地でクマが目撃されたと8月6日に報じられた（※22）。秋田県秋田市浜田では8月3日に小学校や桂浜海水浴場付近で目撃が相次ぎ（※23）、海の家近くへの出没も報じられた（※24）。</p>
@@ -777,7 +782,7 @@ export default function ResearchPage() {
             <tr><td className="px-3 py-2 text-xs">8月5日</td><td className="px-3 py-2 text-xs">北海道</td><td className="px-3 py-2 text-xs">函館市</td><td className="px-3 py-2 text-xs">小学校グラウンドでヒグマのフンと爪痕を発見と報道</td><td className="px-3 py-2 text-xs">（※13・14・15）</td></tr>
             <tr><td className="px-3 py-2 text-xs">8月5日</td><td className="px-3 py-2 text-xs">長野県</td><td className="px-3 py-2 text-xs">松本市</td><td className="px-3 py-2 text-xs">安曇地区の住宅台所でクマ1頭を目撃と報道</td><td className="px-3 py-2 text-xs">（※25）</td></tr>
             <tr><td className="px-3 py-2 text-xs">8月6日</td><td className="px-3 py-2 text-xs">鳥取県</td><td className="px-3 py-2 text-xs">鳥取市</td><td className="px-3 py-2 text-xs">佐治町において梨の食害地点でクマ1頭を捕獲・駆除</td><td className="px-3 py-2 text-xs">（※37・38）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">8月7日（報道）</td><td className="px-3 py-2 text-xs">岐阜県</td><td className="px-3 py-2 text-xs">高山市</td><td className="px-3 py-2 text-xs">ランニング中の男性が襲われ腕を噛まれて負傷</td><td className="px-3 py-2 text-xs">（※3・4・5・6・7）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">8月7日</td><td className="px-3 py-2 text-xs">岐阜県</td><td className="px-3 py-2 text-xs">高山市</td><td className="px-3 py-2 text-xs">ランニング中の男性が襲われ右腕と右足を噛まれて負傷</td><td className="px-3 py-2 text-xs">（※3・4・5・6・7・134）</td></tr>
             <tr><td className="px-3 py-2 text-xs">8月7日</td><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">岩国市</td><td className="px-3 py-2 text-xs">美和町生見において有害鳥獣捕獲許可による捕獲を実施</td><td className="px-3 py-2 text-xs">（※44）</td></tr>
             <tr><td className="px-3 py-2 text-xs">8月8日</td><td className="px-3 py-2 text-xs">青森県</td><td className="px-3 py-2 text-xs">六戸町</td><td className="px-3 py-2 text-xs">住宅の擁壁をよじ登り敷地内に侵入した事案を確認</td><td className="px-3 py-2 text-xs">（※26）</td></tr>
             <tr><td className="px-3 py-2 text-xs">8月8日</td><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">周南市</td><td className="px-3 py-2 text-xs">大字鹿野上においてイノシシ用箱わなに錯誤捕獲</td><td className="px-3 py-2 text-xs">（※43）</td></tr>
@@ -791,7 +796,7 @@ export default function ResearchPage() {
       <p>次週に向けた警戒ポイントとして、第一に小中学校や通学路、市街地に隣接する緑地・河川敷での動線警戒が挙げられる。第二に、周南市で発生したようにアナグマ用くくりわなからの逃走事案が起きており、錯誤捕獲を含めたわな管理と逃走個体の追跡・安全確保措置が重要である。第三に、鳥取市で報告された果樹食害や宇治田原町でのハチ巣箱付近の撮影に見られる誘引物への対策とともに、屋外でのランニングや作業中における突発的遭遇を回避するため、早朝・夕暮れ時の単独行動の抑制や見通しの悪い茂み周辺での注意喚起が必要とされる。</p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：出没記録で確認できない地区名・個体の描写を削り、「常態化」などの断定的な評価を記録に沿った表現に改めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：出没記録で確認できない地区名・個体の描写を削り、「常態化」などの断定的な評価を記録に沿った表現に改めました。岐阜県高山市の人身被害は県の発表資料に合わせて発生日時と負傷部位を補いました。</p>
 
       {REFERENCES.length > 0 && (
         <>
