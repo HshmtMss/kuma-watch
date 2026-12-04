@@ -202,7 +202,7 @@ export default function Page() {
           環境省はスプレーの目安として、噴射距離 7.5m 程度以上・噴射時間 6 秒程度以上・カプサイシン類（CRC）1〜2% 程度を挙げています。
         </li>
         <li>
-          襲われそうになったときの最終手段として、<strong>うつ伏せになり、両手の指を組んで後頭部と首の後ろを守る</strong>防御姿勢をとります。
+          攻撃を受けたら、<strong>両腕で顔や頭を覆ってすぐにうつ伏せになり</strong>、重いけがをできるだけ小さくとどめます（攻撃を完全に避ける方法はありません）。
         </li>
       </ul>
       <p>
@@ -212,7 +212,7 @@ export default function Page() {
       </p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：原典と照らし合わせ、論文の内容と異なっていた記述を全面的に書き直しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：体重を減らした頭数の出典を正しく示し、クマスプレーの噴射時間と襲われたときの防御姿勢を国の公表資料に合わせて直しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：体重を減らした頭数の出典を正しく示し、クマスプレーの噴射時間と攻撃を受けたときの姿勢を国の公表資料に合わせ、根拠の確認できない反撃の記述を削除しました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
@@ -249,10 +249,10 @@ export default function Page() {
             linkText: "環境省 →",
           },
           {
-            title: "クマに出会わないために。知っておきたい対策",
-            citation: <>政府広報オンライン（2026 年 9 月）.</>,
-            href: "https://www.gov-online.go.jp/article/202609/entry-11625.html",
-            linkText: "政府広報オンライン →",
+            title: "クマ類の出没対応マニュアル－改定版－ III クマ類に遭遇した際にとるべき行動",
+            citation: <>環境省自然環境局（2021）.</>,
+            href: "https://www.env.go.jp/nature/choju/docs/docs5-4a/pdfs/chpt3.pdf",
+            linkText: "環境省 →",
           },
         ]}
       />
