@@ -86,7 +86,7 @@ export default function Page() {
         </li>
         <li>
           <strong>収穫期に毎日落柿を回収</strong>:
-          落ちた果実をその日のうちに処分。発酵させない
+          落ちた果実を放置せず、こまめに拾って処分する
         </li>
         <li>
           <strong>果樹園は電気柵で囲う</strong>:
