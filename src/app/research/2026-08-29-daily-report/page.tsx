@@ -316,6 +316,7 @@ export default function ResearchPage() {
       </ul>
 
       <p className="text-sm text-stone-500">2026 年 10 月 31 日 改訂：同じ出没の重複を束ね、その後に集まった記録も含めて、本文を作り直しました。件数は公開時と異なることがあります。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：8時台の記録を「早朝」としていた表記を「朝」に直しました。</p>
 
       {REFERENCES.length > 0 && (
         <>
