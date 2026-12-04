@@ -104,7 +104,7 @@ export default function Page() {
         <li><strong>遭遇時の対処を家庭で繰り返し教える</strong>: 詳細は <Link href="/articles/encounter">クマに遭遇したら</Link></li>
         <li><strong>家の周りの餌場を排除</strong>: <Link href="/articles/home-protection">自宅・果樹園のクマ対策</Link></li>
         <li><strong>近所との情報共有</strong>: 目撃情報を即 SNS・LINE で共有</li>
-        <li><strong>子供のクマ装備 (鈴・ホイッスル) の点検</strong>: 月 1 回くらいの頻度で</li>
+        <li><strong>子供のクマ装備 (鈴・ホイッスル) の点検</strong>: 鳴るか・外れていないかを定期的に確認</li>
       </ul>
 
       <h2 id="school">学校にできる対策</h2>
