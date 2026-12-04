@@ -421,7 +421,7 @@ export default function ResearchPage() {
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">秋田県</td><td className="px-3 py-2 text-xs">21件</td><td className="px-3 py-2 text-xs">国道歩道、学校前交差点、道路横断、藪</td><td className="px-3 py-2 text-xs">体長約1メートルから1.5メートル、道路出没</td></tr>
             <tr><td className="px-3 py-2 text-xs">山口県</td><td className="px-3 py-2 text-xs">10件</td><td className="px-3 py-2 text-xs">国道、県道、市道、山中</td><td className="px-3 py-2 text-xs">車両走行中の横断目撃、下山中の遭遇</td></tr>
-            <tr><td className="px-3 py-2 text-xs">岐阜県</td><td className="px-3 py-2 text-xs">10件</td><td className="px-3 py-2 text-xs">住宅地、山林、農地、幹線道路</td><td className="px-3 py-2 text-xs">日中から夕方にかけての出没、道路上での目撃</td></tr>
+            <tr><td className="px-3 py-2 text-xs">岐阜県</td><td className="px-3 py-2 text-xs">10件</td><td className="px-3 py-2 text-xs">住宅地、山林、農地、幹線道路</td><td className="px-3 py-2 text-xs">朝から夕方にかけての出没、道路上での目撃</td></tr>
             <tr><td className="px-3 py-2 text-xs">青森県</td><td className="px-3 py-2 text-xs">9件</td><td className="px-3 py-2 text-xs">国道、大豆畑、山林、市街地方面</td><td className="px-3 py-2 text-xs">体長0.8メートルから1.5メートル、大豆畑から山林への移動</td></tr>
             <tr><td className="px-3 py-2 text-xs">福島県</td><td className="px-3 py-2 text-xs">8件</td><td className="px-3 py-2 text-xs">道路、農道、山林内遊歩道、藪</td><td className="px-3 py-2 text-xs">体長約0.6メートルから1メートルの個体、複数頭</td></tr>
             <tr><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">8件</td><td className="px-3 py-2 text-xs">蔵王町、登米市、仙台市泉区など</td><td className="px-3 py-2 text-xs">複数市町での出没確認</td></tr>
