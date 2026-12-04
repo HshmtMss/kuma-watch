@@ -156,7 +156,7 @@ export default function ResearchPage() {
           <tbody className="divide-y divide-gray-100 text-gray-800">
             <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">宮城県</td><td className="px-3 py-2 text-xs">4件</td><td className="px-3 py-2 text-xs">商業施設周辺目撃（富谷市）、成獣目撃（大崎市）、市域記録（仙台市太白区、富谷市）</td></tr>
             <tr><td className="px-3 py-2 text-xs">東北</td><td className="px-3 py-2 text-xs">福島県</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">目撃（須賀川市木之崎）</td></tr>
-            <tr><td className="px-3 py-2 text-xs">関東</td><td className="px-3 py-2 text-xs">栃木県</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">出没記録（那須塩原市千本松）</td></tr>
+            <tr><td className="px-3 py-2 text-xs">関東</td><td className="px-3 py-2 text-xs">栃木県</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">痕跡（那須塩原市千本松）</td></tr>
             <tr><td className="px-3 py-2 text-xs">中部</td><td className="px-3 py-2 text-xs">福井県</td><td className="px-3 py-2 text-xs">2件</td><td className="px-3 py-2 text-xs">成獣1頭・幼獣2頭目撃（若狭町日笠）、痕跡確認（福井市小当見町）</td></tr>
             <tr><td className="px-3 py-2 text-xs">中部</td><td className="px-3 py-2 text-xs">富山県</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">子グマ1頭目撃（富山市亀谷）</td></tr>
             <tr><td className="px-3 py-2 text-xs">関西</td><td className="px-3 py-2 text-xs">京都府</td><td className="px-3 py-2 text-xs">1件</td><td className="px-3 py-2 text-xs">人身被害（京丹後市、帰宅途中男性軽傷と報道）</td></tr>
@@ -174,7 +174,7 @@ export default function ResearchPage() {
       <p>宮城県においては、前述の富谷市におけるイオンモール富谷周辺での目撃事案（※2）のほか、同じく富谷市において1件の事案が記録されている（※4）。また、大崎市において成獣1頭が目撃された事案（※5）や、仙台市太白区における記録（※6）が存在する。宮城県内の事案は特定の一自治体にとどまらず、仙台市太白区や富谷市といった都市機能が集積する地域から大崎市に至るまで広範囲にわたっており、出没事案の空間的な広がりがみられる。</p>
       <p>福島県では、須賀川市木之崎においてクマ1頭の目撃が報告されている（※7）。東北地方の南部においても平地や集落に近い地点での目撃が続いており、依然としてクマの行動圏が人間活動圏に接している状況が把握される。</p>
       <h3>関東地域</h3>
-      <p>関東地域では栃木県において1件が記録されている。那須塩原市千本松地内においてクマの出没が記録されている（※8）。</p>
+      <p>関東地域では栃木県において1件が記録されている。那須塩原市千本松地内においてクマ1頭の痕跡が記録されている（※8）。</p>
       <h3>中部地域</h3>
       <p>中部地域では福井県で2件、富山県で1件の計3件が記録された。</p>
       <p>福井県若狭町日笠においては、午前6時25分に成獣1頭および幼獣2頭の計3頭の親子グマが目撃された（※9）。早朝の時間帯における親子個体の出没は、母グマによる防衛行動が誘発されやすいことから、人的接触が発生した場合のリスクが極めて高い形態である。さらに福井県内では福井市小当見町において午前9時45分に頭数不明のクマの痕跡が確認されている（※10）。</p>
