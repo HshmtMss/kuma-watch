@@ -83,7 +83,7 @@ export default function Page() {
       <ul>
         <li><strong>整地された区画内</strong>: 場外・林の縁は避ける</li>
         <li><strong>炊事場から少し離す</strong>: 食料の匂いがテントに残るリスクを下げる</li>
-        <li><strong>水場・沢から離す</strong>: 沢沿いは水音で、クマが人の気配に気付きにくい</li>
+        <li><strong>水場・沢から離す</strong>: 沢沿いはクマが人の立てる音に気付きにくい</li>
         <li><strong>果樹のある場所は避ける</strong>: 落果がクマを誘引</li>
         <li><strong>夜間に明るい場所</strong>: トイレ・管理棟近くだと警戒できる</li>
       </ul>
