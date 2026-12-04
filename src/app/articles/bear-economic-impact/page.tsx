@@ -97,7 +97,7 @@ export default function Page() {
           <strong>養蜂</strong>: 蜜のたまった巣箱が狙われ、壊される。
         </li>
         <li>
-          <strong>畜産</strong>: 北海道東部では、2019〜2022 年にヒグマ 1 頭が放牧牛を次々に襲った例もある。
+          <strong>畜産</strong>: 北海道東部では、2019〜2023 年にヒグマ 1 頭が放牧牛を次々に襲った例もある。
         </li>
       </ul>
       <p>
