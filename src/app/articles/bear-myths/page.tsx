@@ -41,10 +41,10 @@ export default function Page() {
         label="3行でわかる"
         items={[
           <>
-            <strong>「唐辛子」「髪の毛」「牛糞で結界」</strong>など俗信の多くは科学的根拠が薄い。
+            <strong>「唐辛子」「髪の毛」「牛糞で結界」</strong>など俗信の多くは、効果を確かめた根拠が見当たらない。
           </>,
           <>
-            条件付きで効くものもあるが<strong>過信は禁物</strong>。
+            俗信に頼って基本対策をおろそかにするのは<strong>禁物</strong>。
           </>,
           <>
             本当に効くのは<strong>「食料を残さない・複数人で動く・スプレー」</strong>の基本対策。
@@ -148,7 +148,7 @@ export default function Page() {
         </li>
         <li>
           <strong>クマよけスプレー</strong>:
-          アラスカの事例調査では、使われた例の 92% でクマの攻撃的な行動を止めた
+          アラスカでの約 20 年分の使用事例の調査では、92% でクマの攻撃や食べ物あさりなどの行動を止めた
           (<Link href="/articles/bear-spray">クマよけスプレーの使い方</Link>)。
         </li>
         <li>
