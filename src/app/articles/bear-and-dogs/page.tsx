@@ -231,7 +231,7 @@ export default function Page() {
               <td className="px-3 py-2 font-semibold">家屋の早期警報</td>
               <td className="px-3 py-2 text-green-700">○ 推奨</td>
               <td className="px-3 py-2 text-stone-600">
-                屋外飼育の中型犬は人間より早く察知。窓・玄関周りの安全確保に役立つ
+                屋外飼育の中型犬は人間より早く気づくことがある。ただし犬の警報だけを当てにしない
               </td>
             </tr>
             <tr className="bg-stone-50/40">
