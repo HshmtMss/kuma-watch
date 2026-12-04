@@ -93,8 +93,8 @@ export default function Page() {
 
       <h2 id="dentition">歯列 — 雑食性に合った歯</h2>
       <p>
-        クマの永久歯は <strong>42 本</strong>で、歯式（片側の上/下）は
-        切歯 3/3、犬歯 1/1、前臼歯 4/4、後臼歯 2/3 です。
+        クマの永久歯はそろっていれば <strong>42 本</strong>で、歯式（片側の上/下）は
+        切歯 3/3、犬歯 1/1、前臼歯 4/4、後臼歯 2/3 です（前臼歯が欠けて少ない個体もいます）。
       </p>
       <ul>
         <li>
@@ -104,7 +104,7 @@ export default function Page() {
           <strong>犬歯</strong>: 大きく発達している
         </li>
         <li>
-          <strong>前臼歯</strong>: 小さい
+          <strong>前臼歯</strong>: 前のほうの 3 本は小さく、あまり発達していない
         </li>
         <li>
           <strong>後臼歯 (大臼歯)</strong>: 表面が広く平たい。植物をすりつぶすのに向く
@@ -197,7 +197,7 @@ export default function Page() {
       />
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：噛む力の推定方法、歯と筋肉の説明、スプレーの噴射時間の目安を、原論文と環境省資料に合わせて修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：噛む力の推定方法、歯（本数・前歯・前臼歯）と筋肉の説明、スプレーの噴射時間の目安を、原論文と環境省資料に合わせて修正しました。</p>
 
       <h2 id="references">参考文献</h2>
       <References
