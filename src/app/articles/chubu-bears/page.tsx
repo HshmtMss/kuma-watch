@@ -99,7 +99,7 @@ export default function Page() {
       <ul>
         <li>
           <strong>飛騨山地</strong>:
-          高山市・飛騨市では山林だけでなく集落周辺でも出没や人身被害が起きている。
+          高山市・飛騨市では近年もクマによる人身被害が起きている。
         </li>
         <li>
           <strong>乗鞍</strong>:
