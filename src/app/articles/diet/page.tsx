@@ -57,7 +57,7 @@ export default function Page() {
           { id: "spring-food", title: "春: 若芽・山菜・タケノコ" },
           { id: "summer-food", title: "夏: 昆虫・果実・蜂の巣" },
           { id: "autumn-food", title: "秋: ブナの実・ドングリ・栗・柿" },
-          { id: "winter", title: "冬: 冬眠 (餌は食べない)" },
+          { id: "winter", title: "冬: 冬眠 (ほとんど食べない)" },
           { id: "human-food", title: "人里の食料に慣れる怖さ" },
           { id: "predicting", title: "食性から出没予測へ" },
           { id: "faq", title: "よくある質問" },
@@ -107,10 +107,10 @@ export default function Page() {
         <Link href="/articles/why-increasing">出没増加の原因</Link> を参照。
       </p>
 
-      <h2 id="winter">冬: 冬眠 (餌は食べない)</h2>
+      <h2 id="winter">冬: 冬眠 (ほとんど食べない)</h2>
       <p>
         冬はおおむね 11 月下旬〜12 月ごろから 3〜5 月ごろまで冬眠します (時期は地域や年で変わります)。木の根元の穴、岩の隙間、樹洞などで代謝を下げて過ごし、その間はほとんど何も食べません。
-        ただし冬から春先にかけて、冬眠穴の周辺で人がクマに襲われる事故も起きています。
+        ただし冬から春先にかけて、冬眠穴の周辺で人がクマに襲われる事故も起きています。クマが冬眠に使いそうな場所には近づかず、穴を不用意にのぞかないようにしましょう。
       </p>
 
       <h2 id="human-food">人里の食料に慣れる怖さ</h2>
@@ -135,7 +135,7 @@ export default function Page() {
       </p>
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：夏の果実の例（サルナシ・ヤマブドウは秋に熟す）や冬眠の時期、蜂の巣・サケに関する説明を環境省の資料に合わせて改め、出典で確かめられない記述を削りました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：夏の果実の例や冬眠の時期、蜂の巣・サケに関する説明を環境省の資料に合わせて改め、出典で確かめられない記述を削りました。</p>
 
       <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
