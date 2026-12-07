@@ -81,3 +81,7 @@ data/pref-contacts.json
 data/pref-contacts-cache.json
 # 手作業で補った連絡先。再生成できないので消さないこと (バックアップは各自で)
 data/muni-contacts-manual.json
+
+# 自治体 DM の宛名リスト (scripts/export-dm-mailing-list.py で再生成)
+data/dm-address-overrides.json
+data/dm-mailing-list.xlsx
