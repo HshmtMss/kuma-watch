@@ -4,7 +4,8 @@
 // 「近隣で出没している市町村」算出用のアンカーになる。
 // 取得元: https://github.com/geolonia/japanese-addresses (CC BY 4.0)
 //
-// 件数: 1894 entries (2026-05 時点 / 都道府県+市区町村ユニーク)
+// 件数: 1896 entries (2026-05 時点 / 都道府県+市区町村ユニーク)
+// 2026-12-07: 元データに無かった 利島村(13362)・湯前町(43506) を手で補完 (重心は役場付近の概算)
 
 export type JapanMunicipality = {
   prefCode: string;   // 例 "01"
@@ -724,6 +725,7 @@ export const JAPAN_MUNICIPALITIES: JapanMunicipality[] = [
   { prefCode: "13", cityCode: "13307", prefName: "東京都", cityName: "西多摩郡檜原村", lat: 35.73345, lon: 139.11496 },
   { prefCode: "13", cityCode: "13308", prefName: "東京都", cityName: "西多摩郡奥多摩町", lat: 35.80625, lon: 139.09213 },
   { prefCode: "13", cityCode: "13361", prefName: "東京都", cityName: "大島町", lat: 34.76183, lon: 139.37771 },
+  { prefCode: "13", cityCode: "13362", prefName: "東京都", cityName: "利島村", lat: 34.52250, lon: 139.28140 },
   { prefCode: "13", cityCode: "13363", prefName: "東京都", cityName: "新島村", lat: 34.37364, lon: 139.25513 },
   { prefCode: "13", cityCode: "13364", prefName: "東京都", cityName: "神津島村", lat: 34.21026, lon: 139.14374 },
   { prefCode: "13", cityCode: "13381", prefName: "東京都", cityName: "三宅村", lat: 34.08800, lon: 139.51914 },
@@ -1775,6 +1777,7 @@ export const JAPAN_MUNICIPALITIES: JapanMunicipality[] = [
   { prefCode: "43", cityCode: "43484", prefName: "熊本県", cityName: "葦北郡津奈木町", lat: 32.23992, lon: 130.45953 },
   { prefCode: "43", cityCode: "43501", prefName: "熊本県", cityName: "球磨郡錦町", lat: 32.21155, lon: 130.84038 },
   { prefCode: "43", cityCode: "43505", prefName: "熊本県", cityName: "球磨郡多良木町", lat: 32.25868, lon: 130.96784 },
+  { prefCode: "43", cityCode: "43506", prefName: "熊本県", cityName: "球磨郡湯前町", lat: 32.29000, lon: 130.99000 },
   { prefCode: "43", cityCode: "43507", prefName: "熊本県", cityName: "球磨郡水上村", lat: 32.35351, lon: 131.01804 },
   { prefCode: "43", cityCode: "43510", prefName: "熊本県", cityName: "球磨郡相良村", lat: 32.27401, lon: 130.82098 },
   { prefCode: "43", cityCode: "43511", prefName: "熊本県", cityName: "球磨郡五木村", lat: 32.42147, lon: 130.82201 },
