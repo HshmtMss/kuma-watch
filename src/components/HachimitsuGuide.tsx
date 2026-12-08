@@ -7,8 +7,14 @@ import {
   Users,
   Bell,
   ChevronRight,
+  Gamepad2,
   type LucideIcon,
 } from "lucide-react";
+import {
+  hachimitsuGameUrl,
+  type HachimitsuGameFrom,
+} from "@/lib/hachimitsu-game";
+import { trackEvent } from "@/lib/analytics";
 
 /**
  * クマ対策の合言葉「はちみつ」を、地図(トップ)の「対策」ボタンからワンタップで開ける
@@ -53,14 +59,34 @@ const ITEMS: {
 export default function HachimitsuGuide() {
   const [open, setOpen] = useState(false);
   const [showGuide, setShowGuide] = useState(false);
+  // ゲーム(別サイト)を全画面で開く。null=閉じている。値は来た元(?from=)。
+  const [gameFrom, setGameFrom] = useState<HachimitsuGameFrom | null>(null);
   // 「対策」ボタンはトップ(地図)の KumaClient コントロール列だけに置く。他ページには
   // 出さない。ここは共通ポップアップ本体のみを持ち、open-hachimitsu イベントで開く。
 
   useEffect(() => {
     const openHandler = () => setOpen(true);
+    const gameHandler = (e: Event) => {
+      const from = (e as CustomEvent<HachimitsuGameFrom>).detail;
+      trackEvent("hachimitsu_game_open", { from });
+      setGameFrom(from);
+    };
     window.addEventListener("open-hachimitsu", openHandler);
-    return () => window.removeEventListener("open-hachimitsu", openHandler);
+    window.addEventListener("open-hachimitsu-game", gameHandler);
+    return () => {
+      window.removeEventListener("open-hachimitsu", openHandler);
+      window.removeEventListener("open-hachimitsu-game", gameHandler);
+    };
   }, []);
+
+  // ゲーム表示中は下のページがスクロールしないように。
+  useEffect(() => {
+    if (!gameFrom) return;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [gameFrom]);
 
   useEffect(() => {
     if (!open) return;
@@ -161,6 +187,21 @@ export default function HachimitsuGuide() {
             </div>
 
 
+            {/* 合言葉を体験で覚えるゲーム。総合ガイドと同じく全画面で重ねて開き、
+                閉じるとこのポップアップに戻る。 */}
+            <button
+              type="button"
+              onClick={() => {
+                trackEvent("hachimitsu_game_open", { from: "kumawatch-popup" });
+                setGameFrom("kumawatch-popup");
+              }}
+              className="mt-3 flex w-full items-center justify-center gap-2 rounded-full bg-amber-500 px-4 py-3 text-base font-bold text-white shadow-sm hover:bg-amber-600"
+            >
+              <Gamepad2 size={20} strokeWidth={2} aria-hidden />
+              5分のゲームで覚える
+              <ChevronRight size={18} strokeWidth={2} aria-hidden />
+            </button>
+
             {/* ページ遷移せずアプリ内モーダル(iframe)で開く。PWA(standalone)でも
                 target=_blank が同一画面化して戻れない問題を避け、閉じるとこのまま
                 ポップアップに戻れる。PWA・モバイル・PCで同じ挙動。 */}
@@ -194,6 +235,29 @@ export default function HachimitsuGuide() {
           <iframe
             src="/measures"
             title="クマ対策の総合ガイド"
+            className="min-h-0 w-full flex-1 border-0"
+          />
+        </div>
+      )}
+
+      {gameFrom && (
+        <div className="fixed inset-0 z-[1600] flex flex-col bg-white">
+          <div className="flex shrink-0 items-center justify-between border-b border-stone-200 px-4 py-3">
+            <div className="text-base font-bold text-stone-900">
+              5分でできる、クマ対策ゲーム
+            </div>
+            <button
+              type="button"
+              onClick={() => setGameFrom(null)}
+              className="h-10 rounded-full px-4 text-base font-semibold text-amber-700 hover:bg-amber-50"
+            >
+              閉じる
+            </button>
+          </div>
+          <iframe
+            src={hachimitsuGameUrl(gameFrom)}
+            title="5分でできる、クマ対策ゲーム"
+            allow="autoplay; fullscreen"
             className="min-h-0 w-full flex-1 border-0"
           />
         </div>

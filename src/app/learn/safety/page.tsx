@@ -18,6 +18,7 @@ import {
   ShoppingBag,
 } from "lucide-react";
 import HoneyButton from "../HoneyButton";
+import GameButton from "../GameButton";
 import { isLearnHubReleased } from "@/lib/learn-flag";
 
 const SITE_URL = "https://kuma-watch.jp";
@@ -87,6 +88,7 @@ export default function SafetyPage() {
 
       <div className="wrap">
         <HoneyButton label="まず覚える・合言葉" />
+        <GameButton />
 
         {/* もしも遭遇したら */}
         <section className="sec">
