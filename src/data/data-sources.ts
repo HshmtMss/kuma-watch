@@ -1447,6 +1447,9 @@ export const DATA_SOURCES: DataSourceEntry[] = [
     regionLabel: "大阪府 市街地周辺における野生動物の出没情報",
     bearStatus: "present",
     urls: [
+      // 年度ごとに別ページになる。今年度分を先頭に置く (llm-html は上限字数で
+      // 後ろを切り詰めるため)。r8 を登録し忘れて 2026-11-30 から 0 件になっていた。
+      { url: "https://www.pref.osaka.lg.jp/o120140/doubutu/yaseidoubutu/shutsubotsu_r8.html", role: "list", hint: "令和8年度 出没情報（表形式）" },
       { url: "https://www.pref.osaka.lg.jp/o120140/doubutu/yaseidoubutu/tsukinowa.html", role: "list", hint: "府公式 ツキノワグマの出没に注意" },
       { url: "https://www.pref.osaka.lg.jp/o120140/doubutu/yaseidoubutu/shutsubotsu_r7.html", role: "list", hint: "令和7年度 出没情報（表形式）" },
       { url: "https://www.pref.osaka.lg.jp/o120140/doubutu/yaseidoubutu/shutsubotsu_r6.html", role: "list", hint: "令和6年度 出没情報" },
