@@ -25,11 +25,12 @@ export default function ProductCard({ product }: Props) {
   // 「情報・専門(非アフィリ)=控えめな枠線リンク=公式サイト/詳細」。
   const store = isAffiliate ? storeLabel(linkHref) : "";
   // アフィリンクは「キーワード検索」なので "探す" と明示する(特定SKU直リンクではない=
-  // 「見る」だと違う商品名が出て違和感になるため)。非アフィリは公式/詳細。
+  // 「見る」だと違う商品名が出て違和感になるため)。非アフィリのリンク先は
+  // メーカー公式に限らず販売店・発表記事のこともあるので「公式サイト」とは書かない。
   const ctaLabel = isAffiliate
     ? `${store ? `${store}で探す` : "探す"}（PR）`
     : ext
-      ? "公式サイト"
+      ? "詳しく見る"
       : "詳細を見る";
 
   return (
