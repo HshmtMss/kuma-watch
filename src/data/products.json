@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T21:41:24.439Z",
-  "total": 130,
-  "visibleTotal": 115,
+  "generatedAt": "2026-12-14T23:18:56.344Z",
+  "total": 129,
+  "visibleTotal": 114,
   "products": [
     {
       "id": "repel-001",
@@ -2161,29 +2161,6 @@
       "audience": "個人",
       "affiliateUrl": "",
       "scene": "nora,trail,camp",
-      "imageUrl": "",
-      "featured": false,
-      "ctaLabel": ""
-    },
-    {
-      "id": "capture-012",
-      "category": "捕獲駆除",
-      "subcategory": "個体処理",
-      "name": "バイオ式微生物分解装置 シンクピア GJシリーズ",
-      "vendor": "SINKPIA・JAPAN株式会社",
-      "url": "https://sinkpia-j.co.jp/gj_type/",
-      "price": "要問い合わせ",
-      "purpose": "捕獲・駆除したクマやシカ・イノシシの死骸を焼却せず微生物で分解・減容化して処理する装置",
-      "features": "微生物で分解し概ね24時間で処理(生ごみの場合)、GJ-20BS〜GJ-500で最大処理量20〜500kg/日、分解水は排水設備へ放流し原則残渣取り出し不要、高熱処理方式でなく省エネ",
-      "targetUse": "自治体・猟友会・ジビエ処理施設の駆除個体処理",
-      "caveats": "メーカー公式は業務用生ごみ処理機として案内。鳥獣個体処理への適用可否・価格は要問い合わせ",
-      "relatedArticle": "",
-      "priority": "低",
-      "source": "添付",
-      "notes": "業務用生ごみ処理機を鳥獣個体処理に応用。出典:sinkpia-j.co.jp",
-      "audience": "自治体",
-      "affiliateUrl": "",
-      "scene": "",
       "imageUrl": "",
       "featured": false,
       "ctaLabel": ""
