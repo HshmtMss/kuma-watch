@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Heart, ArrowRight } from "lucide-react";
 import { resolveDonationTarget } from "@/data/donation-targets";
 import { isOenReleased } from "@/lib/oen-flag";
+import { jstToday } from "@/lib/jst-date";
 
 /**
  * 「この地域を応援」カード。市町村ページ・観光地ページに置き、その出没市町村の
@@ -27,6 +28,10 @@ export default function OenCard({
   if (city) params.set("city", city);
   const q = params.toString();
   const href = q ? `/oen/go?${q}` : "/oen/go";
+  // 12月だけ、年内の締め切り(その年の控除は12/31までの寄付分)を添える。
+  // 市町村ページは静的生成なので、ビルド時点の JST の月で判定する
+  // (データ更新のコミットで毎日再ビルドされるため、1月に入れば消える)。
+  const isYearEnd = jstToday().slice(5, 7) === "12";
 
   return (
     <section
@@ -47,6 +52,12 @@ export default function OenCard({
           </li>
         ))}
       </ol>
+
+      {isYearEnd && (
+        <p className="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-sm leading-snug text-amber-900">
+          今年の控除に入るのは、12月31日までの寄付です。
+        </p>
+      )}
 
       <a
         href={href}
