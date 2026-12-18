@@ -8,10 +8,12 @@ import ProviderCredit from "@/components/ProviderCredit";
 type Props = {
   title: string;
   lead?: string;
+  /** h1 の上に置く要素(パンくずなど)。 */
+  eyebrow?: ReactNode;
   children: ReactNode;
 };
 
-export default function PageShell({ title, lead, children }: Props) {
+export default function PageShell({ title, lead, eyebrow, children }: Props) {
   return (
     <div className="flex min-h-screen flex-col bg-stone-50">
       <header className="flex items-center justify-between gap-2 border-b border-stone-200 bg-white px-3 py-2.5 shadow-sm sm:px-5 sm:py-3">
@@ -19,6 +21,7 @@ export default function PageShell({ title, lead, children }: Props) {
         <HeaderNav />
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-5 py-8 sm:py-10">
+        {eyebrow}
         <h1 className="mb-3 text-2xl font-extrabold leading-tight text-stone-900 sm:text-3xl">
           {title}
         </h1>

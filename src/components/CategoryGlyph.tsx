@@ -9,6 +9,8 @@ import {
   ChartColumn,
   FlaskConical,
   LayoutGrid,
+  Fence,
+  HeartHandshake,
   type LucideIcon,
 } from "lucide-react";
 
@@ -27,6 +29,8 @@ export const CATEGORY_ICONS: Record<string, LucideIcon> = {
   region: MapPin,
   background: ChartColumn,
   science: FlaskConical,
+  "wildlife-damage": Fence,
+  conservation: HeartHandshake,
 };
 
 export function categoryIcon(slug: string | undefined): LucideIcon {

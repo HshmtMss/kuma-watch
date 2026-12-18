@@ -24,33 +24,38 @@ type Tone = "amber" | "emerald" | "blue" | "stone" | "red";
 
 const TONE: Record<
   Tone,
-  { wrap: string; label: string; dot: string; icon: LucideIcon }
+  { wrap: string; label: string; dot: string; icon: LucideIcon; value: string }
 > = {
   amber: {
+    value: "text-amber-700",
     wrap: "border-amber-200 bg-amber-50",
     label: "text-amber-800",
     dot: "bg-amber-400",
     icon: Zap,
   },
   emerald: {
+    value: "text-emerald-700",
     wrap: "border-emerald-200 bg-emerald-50",
     label: "text-emerald-700",
     dot: "bg-emerald-400",
     icon: Sparkles,
   },
   blue: {
+    value: "text-blue-700",
     wrap: "border-blue-200 bg-blue-50",
     label: "text-blue-700",
     dot: "bg-blue-400",
     icon: FileText,
   },
   stone: {
+    value: "text-stone-800",
     wrap: "border-stone-200 bg-white",
     label: "text-stone-500",
     dot: "bg-stone-400",
     icon: ClipboardList,
   },
   red: {
+    value: "text-red-700",
     wrap: "border-red-200 bg-red-50",
     label: "text-red-800",
     dot: "bg-red-400",
@@ -237,7 +242,7 @@ export function StatCallout({
       className={`not-prose my-6 rounded-2xl border p-5 text-center sm:p-6 ${t.wrap}`}
     >
       <div className={`text-[13px] font-bold ${t.label}`}>{label}</div>
-      <div className="mt-2 text-4xl font-extrabold tabular-nums text-red-700 sm:text-5xl">
+      <div className={`mt-2 text-4xl font-extrabold tabular-nums sm:text-5xl ${t.value}`}>
         {value}
       </div>
       {note && (

@@ -1,18 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import ArticlePrevNext from "@/components/ArticlePrevNext";
 import ArticleProgressBar from "@/components/ArticleProgressBar";
-import ArticleShare from "@/components/ArticleShare";
+import { ArticleFab, ArticleShareRow } from "@/components/ArticleShare";
 import PageShell from "@/components/PageShell";
 import RelatedProducts from "@/components/RelatedProducts";
 import BearGearAffiliate from "@/components/BearGearAffiliate";
+import WildlifeDsNote from "@/components/WildlifeDsNote";
 import {
   getCategory,
   getReadingTime,
   getRelatedArticles,
   isUnderReview,
   tagToSlug,
+  WILDLIFE_CATEGORIES,
   type ArticleMeta,
 } from "@/lib/articles-meta";
 
@@ -59,9 +60,11 @@ export default function ArticleShell({ meta, children }: Props) {
   }
 
   const url = `${SITE_URL}/articles/${meta.slug}`;
-  const related = getRelatedArticles(meta.slug, 3);
+  const related = getRelatedArticles(meta.slug, 4);
   const category = getCategory(meta.category);
   const readingMinutes = getReadingTime(meta.slug);
+  // クマ以外の野生動物の記事。クマ用グッズ欄は出さず、運営の取り組みの案内を置く。
+  const isWildlife = WILDLIFE_CATEGORIES.includes(meta.category);
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -127,10 +130,46 @@ export default function ArticleShell({ meta, children }: Props) {
     itemListElement: breadcrumbItems,
   };
 
+  const categoryHref = category
+    ? `/articles/category/${category.slug}`
+    : "/articles";
+
+  /*
+   * 記事ページの並び(2026-12 整理):
+   *   パンくず → タイトル → リード → 日付・読む時間 → ヒーロー画像 → 本文
+   *   → 共有 → (クマ: 対策グッズ / 野生動物: 運営の取り組み) → 関連記事 → 一覧へ戻る → タグ・注記
+   * 以前は前後記事ナビと関連記事が重複し、区切り線・タグ・戻るボタンが積み重なっていたので、
+   * 関連記事 4 本(同じカテゴリ優先)に一本化し、末尾の箱を減らした。
+   */
   return (
-    <PageShell title={meta.title} lead={meta.lead}>
+    <PageShell
+      title={meta.title}
+      lead={meta.lead}
+      eyebrow={
+        <nav
+          aria-label="パンくずリスト"
+          className="not-prose mb-3 flex flex-wrap items-center gap-1 text-[13px] text-stone-500"
+        >
+          <Link href="/" className="hover:text-stone-900 hover:underline">
+            ホーム
+          </Link>
+          <span aria-hidden>›</span>
+          <Link href="/articles" className="hover:text-stone-900 hover:underline">
+            記事一覧
+          </Link>
+          {category && (
+            <>
+              <span aria-hidden>›</span>
+              <Link href={categoryHref} className="hover:text-stone-900 hover:underline">
+                {category.name}
+              </Link>
+            </>
+          )}
+        </nav>
+      }
+    >
       <ArticleProgressBar />
-      <ArticleShare title={meta.title} url={url} />
+      <ArticleFab backHref={categoryHref} />
 
       <script
         type="application/ld+json"
@@ -140,6 +179,14 @@ export default function ArticleShell({ meta, children }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+
+      <p className="not-prose -mt-4 mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-stone-500">
+        <span>公開 {formatDate(meta.publishedAt)}</span>
+        {meta.publishedAt !== meta.updatedAt && (
+          <span>更新 {formatDate(meta.updatedAt)}</span>
+        )}
+        <span>読む時間 約{readingMinutes}分</span>
+      </p>
 
       {meta.heroImage && (
         <figure className="not-prose -mx-5 mb-8 sm:mx-0">
@@ -172,68 +219,34 @@ export default function ArticleShell({ meta, children }: Props) {
         </figure>
       )}
 
-      <nav
-        aria-label="パンくず"
-        className="not-prose mb-2 text-xs text-stone-500"
-      >
-        <Link href="/" className="hover:text-stone-900 hover:underline">
-          ホーム
-        </Link>
-        <span className="mx-1">/</span>
-        <Link href="/articles" className="hover:text-stone-900 hover:underline">
-          記事一覧
-        </Link>
-        {category && (
-          <>
-            <span className="mx-1">/</span>
-            <Link
-              href={`/articles/category/${category.slug}`}
-              className="hover:text-stone-900 hover:underline"
-            >
-              {category.name}
-            </Link>
-          </>
-        )}
-      </nav>
-
-      <p className="not-prose mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500">
-        <span>公開: {formatDate(meta.publishedAt)}</span>
-        {meta.publishedAt !== meta.updatedAt && (
-          <span>更新: {formatDate(meta.updatedAt)}</span>
-        )}
-        <span className="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2 py-0.5 text-stone-700">
-          <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
-            <circle cx="12" cy="12" r="9" />
-            <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v5l3 2" />
-          </svg>
-          約 {readingMinutes} 分
-        </span>
-      </p>
-
       {children}
 
-      <RelatedProducts slug={meta.slug} />
+      <ArticleShareRow title={meta.title} url={url} />
 
-      {/* 定番の対策グッズ（Amazon検索リンク・アフィリエイト、フラグ裏）。全記事末尾 */}
-      <BearGearAffiliate className="not-prose mt-6" />
+      {isWildlife ? (
+        <WildlifeDsNote slug={meta.slug} />
+      ) : (
+        <>
+          <RelatedProducts slug={meta.slug} />
 
-      <ArticlePrevNext current={meta} />
+          {/* 定番の対策グッズ（Amazon検索リンク・アフィリエイト、フラグ裏）。クマの記事の末尾 */}
+          <BearGearAffiliate className="not-prose mt-6" />
+        </>
+      )}
 
-      <hr className="my-8" />
-
-      <h2>関連記事</h2>
+      <h2>あわせて読みたい</h2>
       <ul className="not-prose grid grid-cols-1 gap-3 sm:grid-cols-2">
         {related.map((r) => (
           <li key={r.slug}>
             <Link
               href={`/articles/${r.slug}`}
-              className="flex h-full overflow-hidden rounded-xl border border-gray-200 bg-white hover:border-amber-400 hover:bg-amber-50"
+              className="flex h-full overflow-hidden rounded-xl border border-stone-200 bg-white hover:border-amber-400 hover:bg-amber-50"
             >
               {r.heroImage && (
                 <div className="relative h-auto w-24 shrink-0 sm:w-28">
                   <Image
                     src={r.heroImage}
-                    alt={`${r.title} — 関連記事サムネイル`}
+                    alt=""
                     fill
                     sizes="112px"
                     className="object-cover"
@@ -241,11 +254,8 @@ export default function ArticleShell({ meta, children }: Props) {
                 </div>
               )}
               <div className="flex-1 p-3">
-                <div className="text-sm font-semibold leading-snug text-gray-900">
+                <div className="text-[15px] font-semibold leading-snug text-stone-900">
                   {r.title}
-                </div>
-                <div className="mt-1 line-clamp-2 text-xs text-gray-500">
-                  {r.lead}
                 </div>
               </div>
             </Link>
@@ -253,44 +263,36 @@ export default function ArticleShell({ meta, children }: Props) {
         ))}
       </ul>
 
-      {/* 戻り導線 — 記事末尾で「記事一覧に戻る」を見失わないよう、
-          パンくずの小文字リンクとは別に目立つピル状ボタンを置く。 */}
       <div className="not-prose mt-6">
         <Link
-          href="/articles"
-          className="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-4 py-2.5 text-sm font-semibold text-stone-800 shadow-sm hover:border-amber-400 hover:bg-amber-50"
+          href={categoryHref}
+          className="inline-flex items-center gap-2 rounded-full border border-stone-300 bg-white px-4 py-2.5 text-[14px] font-semibold text-stone-800 shadow-sm hover:border-amber-400 hover:bg-amber-50"
         >
           <span aria-hidden>←</span>
-          記事一覧に戻る
+          {category ? `${category.name}の記事一覧へ` : "記事一覧へ"}
         </Link>
       </div>
 
-      {meta.tags.length > 0 && (
-        <>
-          <hr className="my-8" />
-          <h2 className="not-prose mb-2 text-sm font-semibold text-stone-700">
-            関連タグ
-          </h2>
-          <ul className="not-prose flex flex-wrap gap-2 text-sm">
+      <div className="not-prose mt-10 space-y-3 border-t border-stone-200 pt-6 text-[12px] leading-relaxed text-stone-500">
+        {meta.tags.length > 0 && (
+          <p className="m-0 flex flex-wrap gap-x-2 gap-y-1">
             {meta.tags.map((t) => (
-              <li key={t}>
-                <Link
-                  href={`/articles/tag/${encodeURIComponent(tagToSlug(t))}`}
-                  className="inline-flex items-center rounded-full border border-stone-200 bg-white px-3 py-1 text-stone-700 hover:border-amber-400 hover:bg-amber-50"
-                >
-                  #{t}
-                </Link>
-              </li>
+              <Link
+                key={t}
+                href={`/articles/tag/${encodeURIComponent(tagToSlug(t))}`}
+                className="hover:text-amber-700 hover:underline"
+              >
+                #{t}
+              </Link>
             ))}
-          </ul>
-        </>
-      )}
-
-      <hr className="my-8" />
-
-      <p className="not-prose text-xs text-gray-500">
-        この記事はくまウォッチ編集部が執筆しました。実際のクマ対策にあたっては、各自治体の最新情報・専門家の指示・現地ガイドの判断にも従ってください。
-      </p>
+          </p>
+        )}
+        <p className="m-0">
+          {isWildlife
+            ? "この記事はくまウォッチ編集部が執筆しました。実際の対策や保護にあたっては、お住まいの自治体の最新情報や専門家の指示にも従ってください。"
+            : "この記事はくまウォッチ編集部が執筆しました。実際のクマ対策にあたっては、各自治体の最新情報・専門家の指示・現地ガイドの判断にも従ってください。"}
+        </p>
+      </div>
     </PageShell>
   );
 }

@@ -9,7 +9,9 @@ export type CategoryId =
   | "scene"
   | "region"
   | "background"
-  | "science";
+  | "science"
+  | "damage"
+  | "conservation";
 
 export type CategoryMeta = {
   id: CategoryId;
@@ -108,7 +110,81 @@ export const CATEGORIES: CategoryMeta[] = [
     order: 8,
     emoji: "🔬",
   },
+  {
+    id: "damage",
+    slug: "wildlife-damage",
+    name: "獣害対策",
+    lead: "シカ・イノシシ・サル・アライグマ・ハクビシン — クマ以外の野生動物による被害と、暮らしと畑を守る方法。",
+    description:
+      "シカ・イノシシ・サル・アライグマ・ハクビシンなど、クマ以外の野生動物による農作物・家屋・生活の被害と対策を解説。柵の選び方、追い払い、捕獲の許可、集落ぐるみの取り組み、感染症への備えまで、公的な手引きに基づいて整理します。",
+    order: 9,
+    emoji: "🌾",
+  },
+  {
+    id: "conservation",
+    slug: "conservation",
+    name: "野生動物の保護",
+    lead: "けがをした動物やヒナを見つけたら。餌付け・外来種・ロードキル・希少種 — 野生動物と共に生きるための知識。",
+    description:
+      "けがをした野生動物やヒナを見つけたときの正しい対応、餌付けの問題、外来種、ロードキル、鉛中毒、絶滅危惧種の保護など、野生動物を守るために一人ひとりができることを、獣医師の視点と公的な資料に基づいて解説します。",
+    order: 10,
+    emoji: "🕊️",
+  },
 ];
+
+/** クマ以外も含む野生動物全般の記事カテゴリ。末尾の案内やグッズ欄の出し分けに使う。 */
+export const WILDLIFE_CATEGORIES: CategoryId[] = ["damage", "conservation"];
+
+/**
+ * 記事一覧の入口となる 3 つの軸。カテゴリはどれか 1 つの軸に属する。
+ * クマの軸だけ下位カテゴリ(遭遇・装備…)を持ち、獣害対策・保護は 1 カテゴリ = 1 軸。
+ */
+export type ArticleAxis = {
+  id: "bear" | "damage" | "conservation";
+  name: string;
+  /** 入口タイルの一言説明。 */
+  blurb: string;
+  categories: CategoryId[];
+  /** 入口タイルのリンク先。 */
+  href: string;
+};
+
+export const ARTICLE_AXES: ArticleAxis[] = [
+  {
+    id: "bear",
+    name: "クマ対策",
+    blurb: "出会ったとき・装備・季節・生態・研究",
+    categories: [
+      "encounter",
+      "gear",
+      "season",
+      "ecology",
+      "scene",
+      "region",
+      "background",
+      "science",
+    ],
+    href: "/articles?cat=bear",
+  },
+  {
+    id: "damage",
+    name: "獣害対策",
+    blurb: "シカ・イノシシ・サルなどから畑と暮らしを守る",
+    categories: ["damage"],
+    href: "/articles/category/wildlife-damage",
+  },
+  {
+    id: "conservation",
+    name: "野生動物の保護",
+    blurb: "けがをした動物・ヒナ・外来種・餌やり",
+    categories: ["conservation"],
+    href: "/articles/category/conservation",
+  },
+];
+
+export function getAxisOfCategory(id: CategoryId): ArticleAxis {
+  return ARTICLE_AXES.find((x) => x.categories.includes(id)) ?? ARTICLE_AXES[0];
+}
 
 export type ArticleMeta = {
   slug: string;
@@ -1783,6 +1859,231 @@ const ALL_ARTICLES: ArticleMeta[] = [
     heroCredit: "Photo by Paxson Woelber on Unsplash",
     heroCreditUrl: "https://unsplash.com/photos/8IuAYIIzFMI",
   },
+  // --- 2026-12-18 公開: 野生動物全般 (獣害対策・野生動物の保護) ---
+  {
+    slug: "wild-boar",
+    title: "イノシシの被害と対策 — 柵の張り方、出会ったとき、豚熱の注意",
+    description:
+      "イノシシは跳び越えるより「くぐる・鼻で持ち上げる・掘る」動物です。ワイヤーメッシュ柵と電気柵の設置のポイント、集落での取り組み、出会ったときの対処、市街地への出没、豚熱（CSF）と死んだイノシシを見つけたときの連絡を、農林水産省などの公的資料をもとに解説します。",
+    lead: "イノシシ対策は柵の地際が勝負です。出会ったら走らずにゆっくり離れ、死んだイノシシは触らずに自治体へ。暮らしと田畑を守る基本をまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["イノシシ", "獣害対策", "ワイヤーメッシュ柵", "電気柵", "豚熱", "CSF", "市街地出没", "農作物被害"],
+    heroImage: "/articles/wild-boar.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "japanese-macaque",
+    title: "ニホンザルの被害と対策 — 群れで考える追い払い・柵・エサの管理",
+    description:
+      "ニホンザルは群れで動き、よく学ぶ動物です。集落ぐるみの組織的な追い払い、登る・つかむ動きに対応した電気柵「おじろ用心棒」、エサを残さない環境づくり、出会ったときの注意、群れの「加害レベル」による管理を、環境省と農林水産省の資料をもとに解説します。",
+    lead: "サル対策は一人で追うより集落みんなで。エサになる物を残さず、出会ったら目を見ずに静かに離れる。群れで考える対策の基本をまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["ニホンザル", "獣害対策", "追い払い", "電気柵", "加害レベル", "餌付け禁止", "ハナレザル", "Bウイルス"],
+    heroImage: "/articles/japanese-macaque.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "wildlife-damage-basics",
+    title: "獣害対策の基本 — 「寄せ付けない・入らせない・増やしすぎない」を集落ぐるみで",
+    description:
+      "獣害対策は、柵だけ・捕獲だけでは長続きしません。農林水産省のマニュアルが示す3本柱（餌場と隠れ場をなくす・柵で防ぐ・捕獲する）の進め方、令和7年度の被害額と動物ごとの内訳、集落で取り組むコツ、困ったときの相談先まで、獣医師がやさしく解説します。",
+    lead: "農作物の被害は全国で約183億円。餌場をなくす・柵・捕獲の3本柱を組み合わせ、集落ぐるみで続けることが被害を減らす鍵です。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["獣害対策", "農業", "シカ", "イノシシ", "電気柵", "鳥獣保護管理法", "集落", "共存"],
+    heroImage: "/articles/wildlife-damage-basics.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "sika-deer",
+    title: "ニホンジカの被害と対策 — 柵の高さ・すき間・森への影響",
+    description:
+      "ニホンジカは農作物被害額が最も大きい野生動物で、森の下草を食べ尽くし、土の流出を招くこともあります。柵は高さ2m目安に加えて「下のすき間」をふさぐことが要。点検のコツ、捕獲の考え方、秋の夕方から夜に増える交通事故の注意点まで、公的資料をもとに解説します。",
+    lead: "シカの柵は高さだけでなく、地面とのすき間が肝心です。子ジカは地面から20cmのすき間でも、脚を曲げてくぐり抜けてしまいます。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["シカ", "ニホンジカ", "獣害対策", "防護柵", "森林被害", "生態系", "交通事故", "指定管理鳥獣"],
+    heroImage: "/articles/sika-deer.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "invasive-species",
+    title: "外来種問題とは？「入れない・捨てない・拡げない」と奄美のマングース根絶",
+    description:
+      "外来種の問題は、人が持ち込んだり捨てたりしたことから始まります。環境省の三原則「入れない・捨てない・拡げない」の意味、ミドリガメ（アカミミガメ）とアメリカザリガニの規制、アライグマの被害、奄美大島のマングース根絶までを、環境省の資料をもとにわかりやすく解説します。",
+    lead: "外来種の問題は人の行動から始まります。ペットは最後まで飼い、野外の生き物は捕まえた場所以外に放さないことが、いちばん確実な対策です。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "conservation",
+    tags: ["外来種", "特定外来生物", "外来生物法", "アライグマ", "アカミミガメ", "アメリカザリガニ", "マングース", "奄美大島", "生物多様性", "ペット"],
+    heroImage: "/articles/invasive-species.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "lead-poisoning",
+    title: "ワシの鉛中毒とは？鉛弾が原因になるしくみとハンター・市民にできること",
+    description:
+      "オオワシやオジロワシが、猟で撃たれたシカの肉に残った鉛弾の破片を飲み込み、鉛中毒になる問題を解説します。北海道の2000年からの規制、2030年度に鉛中毒ゼロを目指す国の方針、治療が難しい理由、ハンターと市民にできることを環境省などの資料をもとにまとめました。",
+    lead: "ワシの鉛中毒は、治すより防ぐしかない中毒です。非鉛弾を選ぶことと、捕獲した動物を山野に残さないことが予防の二本の柱です。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "winter",
+    category: "conservation",
+    tags: ["鉛中毒", "鉛弾", "非鉛弾", "オオワシ", "オジロワシ", "猛禽類", "北海道", "狩猟", "鳥獣保護管理法", "指定猟法禁止区域"],
+    heroImage: "/articles/lead-poisoning.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "endangered-species-japan",
+    title: "日本の絶滅危惧種と保護の取り組み — レッドリストの読み方とトキ・ライチョウの今",
+    description:
+      "環境省レッドリストのランクの読み方、2026年3月公表の鳥類・爬虫類・両生類の見直し、種の保存法の国内希少野生動植物種（458種）、トキ・ライチョウ・ツシマヤマネコ・ヤンバルクイナの保護の実例と、今日からできることを公的資料をもとに解説します。",
+    lead: "トキやタンチョウは、長い保護活動で数が戻ってきました。減った理由と守る仕組み、暮らしの中でできることを、環境省の資料をもとに整理します。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "conservation",
+    tags: ["絶滅危惧種", "レッドリスト", "種の保存法", "トキ", "ライチョウ", "ツシマヤマネコ", "ヤンバルクイナ", "外来種", "野生動物保護"],
+    heroImage: "/articles/endangered-species-japan.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "wildlife-data-science",
+    title: "データで野生動物を守り、被害を減らす — カメラ・GPS首輪・個体数推定のしくみ",
+    description:
+      "センサーカメラ、GPS首輪、ヘアトラップ、階層ベイズモデルによる個体数推定、出没・被害の地図化、AI画像判定、市民の目撃情報の価値と限界を平易に解説。推定値の幅の読み方や、データで対策の何が変わるかも環境省・農水省の資料をもとに紹介します。",
+    lead: "姿の見えない野生動物の数と動きを、データでどう推し量るのか。カメラや首輪のしくみと、推定値や目撃情報を読むときの注意をまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "conservation",
+    tags: ["データサイエンス", "センサーカメラ", "GPS首輪", "個体数推定", "AI", "目撃情報", "獣害対策", "野生動物保護"],
+    heroImage: "/articles/wildlife-data-science.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "injured-wildlife",
+    title: "けがをした野生動物を見つけたら — 触らず観察、拾う前に県へ相談",
+    description:
+      "けがをした野鳥やけものを見つけたときの対応を、環境省と都道府県の案内をもとに解説。素手で触らない、拾う前に県の窓口へ相談、段ボール箱で暗く静かに運ぶ、エサや水は与えない、法律上の扱い、鳥インフルエンザ流行期の野鳥の死体の扱いまでまとめました。",
+    lead: "助けたい気持ちを、動物のためになる行動に。見つけてから最初の数分でやること、県への連絡、運び方、法律と鳥インフルエンザの注意点をまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "conservation",
+    tags: ["傷病鳥獣", "野鳥", "救護", "鳥獣保護管理法", "鳥インフルエンザ", "人獣共通感染症", "野生動物の保護"],
+    heroImage: "/articles/injured-wildlife.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "fledgling-birds",
+    title: "ヒナを拾わないで — 地面の巣立ちビナは親鳥が見守っている",
+    description:
+      "春から夏に地面で見かける野鳥のヒナの多くは、親鳥が近くで世話をしている巣立ちビナです。拾うと親子を引き離す「誘拐」になる理由、見分け方、危ない場所での移し方、拾ってしまったときの戻し方、法律、「ヒナを拾わないで!!」キャンペーンまで解説します。",
+    lead: "地面のヒナは迷子ではなく、飛ぶ練習の途中です。見分け方と、拾わずに見守るための具体的な手順を、県や野鳥団体の案内をもとにまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "spring",
+    category: "conservation",
+    tags: ["巣立ちビナ", "ヒナを拾わないで", "野鳥", "子育て", "誘拐", "鳥獣保護管理法", "野生動物の保護"],
+    heroImage: "/articles/fledgling-birds.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "sfts-ticks",
+    title: "マダニとSFTS — 野生動物・ペットとの関係と予防法",
+    description:
+      "SFTSは主にマダニに刺されてうつる感染症で、2025年に発病した届出は192例と過去最多でした。シカなど野生動物とマダニの関係、ネコ・イヌからの感染、服装・虫よけ・帰宅後のチェック、刺されたときの対応を、厚生労働省などの公的資料をもとに解説します。",
+    lead: "マダニが運ぶSFTSの基本と、野生動物・ペットとの関係、今日からできる予防と刺されたときの対応。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "spring",
+    category: "damage",
+    tags: ["マダニ", "SFTS", "感染症", "ズーノーシス", "日本紅斑熱", "つつが虫病", "ペット", "獣医学"],
+    heroImage: "/articles/sfts-ticks.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "gibier",
+    title: "ジビエを安全に食べるには — 捕獲されたシカ・イノシシのゆくえ",
+    description:
+      "農作物被害を防ぐために捕獲されたシカ・イノシシのうち、ジビエとして利用されるのは全国平均1割程度です。利用が進まない理由、E型肝炎や寄生虫のリスク、中心部75℃・1分以上の加熱、国産ジビエ認証、命を無駄にしない考え方を、国の資料をもとに解説します。",
+    lead: "捕獲されたシカ・イノシシのゆくえと、ジビエを安全に食べるための加熱・衛生の基本。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "winter",
+    category: "damage",
+    tags: ["ジビエ", "シカ", "イノシシ", "捕獲", "食品衛生", "E型肝炎", "国産ジビエ認証", "命の活用"],
+    heroImage: "/articles/gibier.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "wildlife-feeding",
+    title: "野生動物にエサをあげないで — 餌付けが招く人慣れ・病気・地域トラブル",
+    description:
+      "善意のエサやりが、なぜ野生動物と人を困らせるのか。環境省の指針やマニュアルをもとに、サルやクマの人慣れ、鳥インフルエンザの広がり、国立公園の規制や自治体の餌やり禁止条例、生ごみ・果樹・ペットフードによる「意図しない餌付け」の防ぎ方までをやさしく解説します。",
+    lead: "かわいそうで与えたエサが、動物の命も地域の暮らしも危うくすることがあります。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "conservation",
+    tags: ["餌付け", "人慣れ", "ニホンザル", "鳥インフルエンザ", "生ごみ", "条例"],
+    heroImage: "/articles/wildlife-feeding.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "roadkill",
+    title: "ロードキルを減らすには — 動物との事故を防ぐ運転と、ひいた・見つけた時の対応",
+    description:
+      "国が管理する国道だけで年に約7万件起きている動物の交通事故（ロードキル）。ツシマヤマネコやアマミノクロウサギなど希少種への影響、事故が多い時期と時間帯、運転のコツ、ひいた時の警察への届け出、死体を見つけた時の#9910への通報を国の資料で解説します。",
+    lead: "夜と早朝、標識のある道では減速を。ひいた・見つけた時の連絡先も整理します。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "autumn",
+    category: "conservation",
+    tags: ["ロードキル", "交通事故", "ツシマヤマネコ", "アマミノクロウサギ", "#9910", "運転"],
+    heroImage: "/articles/roadkill.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "raccoon-masked-palm-civet",
+    title: "屋根裏にアライグマ・ハクビシン? 見分け方・侵入口のふさぎ方・捕獲の許可",
+    description:
+      "天井裏の足音やシミは、アライグマやハクビシンのしわざかもしれません。タヌキ・アナグマとの見分け方、侵入口のふさぎ方、糞尿の片づけと感染症の注意点、捕獲に必要な許可、自治体の箱わな事業まで、環境省と農林水産省の資料をもとにわかりやすく解説します。",
+    lead: "天井裏の足音やシミに気づいたら、捕まえる前にまず動物を見分け、いない間に侵入口をふさぐ。法律上の許可と相談先もまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["アライグマ", "ハクビシン", "タヌキ", "アナグマ", "屋根裏", "家屋侵入", "侵入口", "外来生物法", "鳥獣保護管理法", "感染症", "箱わな"],
+    heroImage: "/articles/raccoon-masked-palm-civet.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
+  {
+    slug: "nuisance-wildlife-capture",
+    title: "庭の動物は自分で捕まえていい? 鳥獣保護管理法と捕獲許可の基本",
+    description:
+      "庭や畑の野生動物は、自分の土地でも勝手に捕まえてはいけません。鳥獣保護管理法の基本、有害鳥獣捕獲の許可、わな猟免許、市町村への相談の流れ、わなにクマがかかったときの対応、捕獲後の動物福祉まで、誤解されやすい点を法令と国の指針をもとに整理しました。",
+    lead: "自分の庭や畑でも、野生の鳥や哺乳類は勝手に捕まえられません。許可・免許・相談の流れと、わなにクマがかかったときの対応をまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    season: "all",
+    category: "damage",
+    tags: ["鳥獣保護管理法", "有害鳥獣捕獲", "捕獲許可", "狩猟免許", "わな猟", "錯誤捕獲", "箱わな", "動物福祉", "動物愛護管理法", "外来生物法"],
+    heroImage: "/articles/nuisance-wildlife-capture.jpg",
+    heroCredit: "AI 生成画像 (Google Gemini)",
+  },
 ];
 
 /**
@@ -1898,6 +2199,22 @@ export function getArticlesByTag(tag: string): ArticleMeta[] {
 /** 各記事の所要時間 (分)。`scripts/...` で page.tsx の日本語字数を 600字/分で割って算出。
  *  記事を追加したら手動でここにも 1 行追加する。未登録は 5 分にフォールバック。 */
 const READING_TIMES: Record<string, number> = {
+  "wild-boar": 10,
+  "japanese-macaque": 11,
+  "wildlife-damage-basics": 10,
+  "sika-deer": 9,
+  "invasive-species": 10,
+  "lead-poisoning": 9,
+  "endangered-species-japan": 9,
+  "wildlife-data-science": 10,
+  "injured-wildlife": 10,
+  "fledgling-birds": 8,
+  "sfts-ticks": 9,
+  "gibier": 9,
+  "wildlife-feeding": 9,
+  "roadkill": 9,
+  "raccoon-masked-palm-civet": 10,
+  "nuisance-wildlife-capture": 11,
   "research-digest-031": 6,
   "research-digest-032": 6,
   "research-digest-033": 6,

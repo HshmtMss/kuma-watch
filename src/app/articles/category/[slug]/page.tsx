@@ -3,13 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
 import ArticleCard from "@/components/ArticleCard";
-import CategoryTiles, {
-  type CategoryTileItem,
-} from "@/components/CategoryTiles";
+import ArticleAxisNav from "@/components/ArticleAxisNav";
 import {
-  ARTICLES,
   CATEGORIES,
+  WILDLIFE_CATEGORIES,
   getArticlesByCategory,
+  getAxisOfCategory,
   getCategoryBySlug,
 } from "@/lib/articles-meta";
 
@@ -30,7 +29,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!cat) return { title: "ページが見つかりません" };
 
   const count = getArticlesByCategory(cat.id).length;
-  const title = `${cat.name}の記事 (${count}本) — クマ対策・くまウォッチ`;
+  // 獣害対策・保護の記事はクマ対策ではないので、タイトルに「クマ対策」を付けない。
+  const suffix = WILDLIFE_CATEGORIES.includes(cat.id)
+    ? "くまウォッチ"
+    : "クマ対策・くまウォッチ";
+  const title = `${cat.name}の記事 (${count}本) — ${suffix}`;
   const url = `${SITE_URL}/articles/category/${cat.slug}`;
 
   return {
@@ -92,7 +95,22 @@ export default async function CategoryPage({ params }: Props) {
   return (
     <PageShell
       title={`${cat.name}の記事`}
-      lead={cat.lead}
+      eyebrow={
+          <nav
+            aria-label="パンくずリスト"
+            className="not-prose mb-3 flex flex-wrap items-center gap-1 text-[13px] text-stone-500"
+          >
+            <Link href="/" className="hover:text-stone-900">
+              ホーム
+            </Link>
+            <span>›</span>
+            <Link href="/articles" className="hover:text-stone-900">
+              記事一覧
+            </Link>
+            <span>›</span>
+            <span className="font-semibold text-stone-700">{cat.name}</span>
+          </nav>
+      }
     >
       <script
         type="application/ld+json"
@@ -104,42 +122,13 @@ export default async function CategoryPage({ params }: Props) {
       />
 
       {/* 視認用パンくず — 他ページと統一 (aria-label="パンくずリスト" / › 区切り) */}
-      <nav
-        aria-label="パンくずリスト"
-        className="not-prose mb-4 flex flex-wrap items-center gap-1 text-sm text-stone-500"
-      >
-        <Link href="/" className="hover:text-stone-900">
-          ホーム
-        </Link>
-        <span>›</span>
-        <Link href="/articles" className="hover:text-stone-900">
-          記事一覧
-        </Link>
-        <span>›</span>
-        <span className="font-semibold text-stone-700">{cat.name}</span>
-      </nav>
 
-      <CategoryTiles
-        activeKey={cat.slug}
-        items={[
-          {
-            key: "all",
-            href: "/articles",
-            label: "すべて",
-            count: ARTICLES.length,
-          },
-          ...[...CATEGORIES]
-            .sort((a, b) => a.order - b.order)
-            .map<CategoryTileItem>((c) => ({
-              key: c.slug,
-              href: `/articles/category/${c.slug}`,
-              label: c.name,
-              count: getArticlesByCategory(c.id).length,
-            })),
-        ]}
+      <ArticleAxisNav
+        activeAxis={getAxisOfCategory(cat.id).id}
+        activeCategorySlug={cat.slug}
       />
 
-      <p className="not-prose mb-8 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-stone-700">
+      <p className="not-prose mb-6 text-[15px] leading-relaxed text-stone-700">
         {cat.description}
       </p>
 
