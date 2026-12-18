@@ -46,6 +46,10 @@ const nextConfig: NextConfig = {
       // 「代替ページ」検出を抑えるため permanent (308) で渡す。
       // 旧バックリンクからのアクセスを正規 URL (/credits) に集約する。
       { source: "/sources", destination: "/credits", permanent: true },
+      // 2026-12 メニュー整理で廃止した「学ぶ」の下位ページ。
+      // 記事のテーマ一覧は /articles に一本化、「最新を追う」は 探す(ニュース)/研究/政府発表に分けた。
+      { source: "/learn/know", destination: "/articles", permanent: true },
+      { source: "/learn/latest", destination: "/learn", permanent: true },
     ];
   },
   async headers() {

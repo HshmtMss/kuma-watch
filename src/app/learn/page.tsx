@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Shield, BookOpen, Radio, BarChart3, ChevronRight } from "lucide-react";
+import { Shield, BookOpen, LineChart, BarChart3, ChevronRight } from "lucide-react";
 import HoneyButton from "./HoneyButton";
 import { isLearnHubReleased } from "@/lib/learn-flag";
 
@@ -9,7 +9,7 @@ const SITE_URL = "https://kuma-watch.jp";
 export const metadata: Metadata = {
   title: "学ぶ・備える｜クマと安全に暮らすために｜くまウォッチ",
   description:
-    "獣医師監修。今すぐの安全対策から、クマの生態、最新の出没・研究・政策まで。合言葉「はちみつ、のこさない」で、こわがりすぎず落ち着いて備えるための学びの場。",
+    "獣医師監修。今すぐの安全対策から、クマ対策・獣害対策・野生動物の保護の記事、研究レポート、政府の発表まで。合言葉「はちみつ、のこさない」で、こわがりすぎず落ち着いて備えるための学びの場。",
   alternates: { canonical: `${SITE_URL}/learn` },
   // 公開フラグ OFF の間は検索に出さない（段階公開）。
   robots: isLearnHubReleased() ? undefined : { index: false, follow: false },
@@ -42,20 +42,20 @@ export default function LearnHub() {
               <ChevronRight size={22} strokeWidth={2} />
             </span>
           </Link>
-          <Link className="door d2" href="/learn/know">
+          <Link className="door d2" href="/articles">
             <span className="dic" aria-hidden>
               <BookOpen size={26} />
             </span>
-            <h2>クマを知る</h2>
+            <h2>記事を読む</h2>
             <span className="chev" aria-hidden>
               <ChevronRight size={22} strokeWidth={2} />
             </span>
           </Link>
-          <Link className="door d3" href="/learn/latest">
+          <Link className="door d3" href="/research">
             <span className="dic" aria-hidden>
-              <Radio size={26} />
+              <LineChart size={26} />
             </span>
-            <h2>最新を追う</h2>
+            <h2>研究レポート</h2>
             <span className="chev" aria-hidden>
               <ChevronRight size={22} strokeWidth={2} />
             </span>
@@ -63,13 +63,13 @@ export default function LearnHub() {
         </nav>
 
         {/* 関係者の方へ */}
-        <Link className="stake-link" href="/data">
+        <Link className="stake-link" href="/policy">
           <span className="si" aria-hidden>
             <BarChart3 size={22} />
           </span>
           <span>
-            <span className="t">自治体・事業者・研究者の方へ</span>
-            <span className="d">データ・研究・政策動向</span>
+            <span className="t">政府の発表</span>
+            <span className="d" style={{ display: "block" }}>環境省・農水省などの動き</span>
           </span>
           <span className="chev" aria-hidden>
             <ChevronRight size={19} strokeWidth={2} />
