@@ -10,9 +10,9 @@ import { wildlifeDsUrl } from "@/lib/company-links";
 /**
  * 全ページ共通ヘッダーナビ。探し方を「探す」▼に一本化:
  *  - 「探す」▼: 地図で探す / 市町村で探す / 観光地で探す / キーワードで探す / 出没ニュース
- *  - 「学ぶ」▼: 身を守る / 記事を読む / 研究レポート / 政府の発表
- *    (2026-12 整理: 出没ニュースは「探す」だけ、記事のテーマ一覧は /articles だけに置く。
- *     旧「クマを知る」「最新を追う」は廃止し next.config で転送。キーワード検索は 🔍 から)
+ *  - 「学ぶ」: ドロップダウンにせず /learn の1ページへ直接。身を守る・記事・研究・
+ *    政府の発表をそのページにまとめた(2026-12 整理。出没ニュースは「探す」だけ、
+ *    旧 /learn/safety・/learn/know・/learn/latest は next.config で転送。キーワード検索は 🔍 から)
  *  - 「法人」▼ (塗りつぶし CTA): 自治体・観光協会 / 製品掲載 (事業者)
  *  - 地図(トップ)へはロゴで1タップ。モバイルは 🔍 アイコンで検索ハブへクイックアクセス。
  *
@@ -49,31 +49,11 @@ const EXPLORE_LINKS: NavLink[] = [
   },
 ];
 
-// 「学ぶ」= 読んで備えるもの。同じページへの入口は 1 か所だけにする。
-// フラグ OFF 時は従来の平坦リストにフォールバック。
-const LEARN_LINKS: NavLink[] = isLearnHubReleased()
-  ? [
-      {
-        href: "/learn/safety",
-        label: "身を守る",
-        desc: "遭遇時の対処・装備・通報",
-      },
-      {
-        href: "/articles",
-        label: "記事を読む",
-        desc: "クマ対策・獣害対策・野生動物の保護",
-      },
-      {
-        href: "/research",
-        label: "研究レポート",
-        desc: "出没データの分析",
-      },
-      {
-        href: "/policy",
-        label: "政府の発表",
-        desc: "環境省・農水省などの動き",
-      },
-    ]
+// 「学ぶ」: 公開フラグ ON なら /learn の1ページへ直接リンク(ドロップダウンなし)。
+// フラグ OFF 時だけ従来の平坦リストのドロップダウンにフォールバック。
+const LEARN_HUB = isLearnHubReleased();
+const LEARN_LINKS: NavLink[] = LEARN_HUB
+  ? []
   : [
       {
         href: "/measures",
@@ -288,7 +268,16 @@ export default function HeaderNav({
           通知
         </Link>
         <DesktopDropdown label="探す" items={EXPLORE_LINKS} />
-        <DesktopDropdown label="学ぶ" items={LEARN_LINKS} />
+        {LEARN_HUB ? (
+          <Link
+            href="/learn"
+            className="flex items-center gap-1 rounded-full px-2 py-1.5 hover:text-stone-900"
+          >
+            学ぶ
+          </Link>
+        ) : (
+          <DesktopDropdown label="学ぶ" items={LEARN_LINKS} />
+        )}
         <Link
           href="/products"
           className="flex items-center gap-1 rounded-full px-2 py-1.5 hover:text-stone-900"
@@ -391,16 +380,26 @@ export default function HeaderNav({
                       />
                     ))}
                   </MobileGroup>
-                  <MobileGroup label="学ぶ">
-                    {LEARN_LINKS.map((it) => (
-                      <MobileItem
-                        key={it.href}
-                        href={it.href}
-                        label={it.label}
-                        onClick={close}
-                      />
-                    ))}
-                  </MobileGroup>
+                  {LEARN_HUB ? (
+                    <Link
+                      href="/learn"
+                      onClick={close}
+                      className="flex items-center gap-2 border-t border-gray-100 px-4 py-2.5 text-[15px] font-bold text-stone-800 hover:bg-stone-50 active:bg-stone-100"
+                    >
+                      学ぶ
+                    </Link>
+                  ) : (
+                    <MobileGroup label="学ぶ">
+                      {LEARN_LINKS.map((it) => (
+                        <MobileItem
+                          key={it.href}
+                          href={it.href}
+                          label={it.label}
+                          onClick={close}
+                        />
+                      ))}
+                    </MobileGroup>
+                  )}
                   <Link
                     href="/products"
                     onClick={close}

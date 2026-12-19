@@ -171,7 +171,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             changeFrequency: "weekly" as const,
             priority: 0.7,
             alternates: {
-              languages: { en: `${SITE_URL}/en`, ja: `${SITE_URL}/learn/safety` },
+              languages: { en: `${SITE_URL}/en`, ja: `${SITE_URL}/learn` },
             },
           },
           {

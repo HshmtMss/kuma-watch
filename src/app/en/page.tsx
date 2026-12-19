@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     canonical: `${SITE}/en`,
     languages: {
       en: `${SITE}/en`,
-      ja: `${SITE}/learn/safety`,
+      ja: `${SITE}/learn`,
       "x-default": `${SITE}/en`,
     },
   },
@@ -495,7 +495,7 @@ export default function EnglishSafetyHub() {
 
       <p className="mt-8 text-xs text-stone-400">
         日本語版:{" "}
-        <Link href="/learn/safety" className="underline hover:text-stone-600">
+        <Link href="/learn" className="underline hover:text-stone-600">
           クマ対策の安全ガイド
         </Link>
       </p>

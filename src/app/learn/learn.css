@@ -37,19 +37,6 @@
 .lrn .hero h1{font-size:clamp(28px,8vw,38px);line-height:1.4;margin-top:10px}
 .lrn .hero h1 .hl{background:linear-gradient(transparent 58%,var(--honey-t) 58%)}
 
-/* page header (door-inside) */
-.lrn .phead{padding:26px 0 4px}
-.lrn .phead .badge{width:56px;height:56px;border-radius:17px;background:var(--honey-bg);color:var(--honey-d);display:grid;place-items:center}
-.lrn .phead h1{font-size:clamp(27px,7.4vw,35px);margin-top:15px}
-.lrn .phead .lead{color:var(--soft);font-size:14px;margin-top:8px;line-height:1.75}
-
-/* breadcrumb / back bar */
-.lrn .subbar{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 88%,transparent)}
-.lrn .subbar .wrap{display:flex;align-items:center;gap:8px;height:48px}
-.lrn .back{display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--soft);padding:6px 8px;border-radius:10px}
-.lrn .back:hover{background:var(--honey-bg);color:var(--honey-d)}
-.lrn .crumb{font-size:13px;color:var(--faint)}
-
 /* honey button */
 .lrn .honey-btn{width:100%;display:flex;align-items:center;gap:14px;margin-top:22px;background:var(--honey-bg);
   border:1px solid var(--honey-t);border-radius:var(--r-lg);padding:15px 17px;box-shadow:var(--sh);cursor:pointer;
@@ -62,31 +49,6 @@
 .lrn .honey-btn .hb-title{display:block;font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:.04em;margin-top:2px}
 .lrn .honey-btn .hb-title b{color:var(--honey-d)}
 .lrn .honey-btn .hb-chev{margin-left:auto;color:var(--honey-d)}
-
-/* doors (hub) */
-.lrn .doors{display:flex;flex-direction:column;gap:12px;margin-top:26px}
-.lrn .door{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);
-  border-radius:var(--r-lg);padding:18px 20px;box-shadow:var(--sh);transition:transform .14s}
-.lrn .door:active{transform:scale(.99)}
-.lrn .door .dic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;flex:none}
-.lrn .door.d1 .dic{background:var(--honey-bg);color:var(--honey-d)}
-.lrn .door.d2 .dic{background:var(--cedar-bg);color:var(--cedar)}
-.lrn .door.d3 .dic{background:var(--high-bg);color:var(--high)}
-.lrn .door h2{font-size:20px;flex:1}
-.lrn .door .chev{color:var(--faint)}
-
-/* stakeholder link */
-.lrn .stake-link{margin:24px 0 4px;display:flex;align-items:center;gap:13px;padding:15px 18px;
-  border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
-.lrn .stake-link .si{color:var(--cedar)}
-.lrn .stake-link .t{font-weight:800;font-size:14px}
-.lrn .stake-link .d{font-size:11.5px;color:var(--faint);margin-top:2px}
-.lrn .stake-link .chev{margin-left:auto;color:var(--faint)}
-
-/* sections (door-inside) */
-.lrn .sec{padding:26px 0 0}
-.lrn .sec-h{margin-bottom:14px}
-.lrn .sec-h h2{font-size:20px;margin-top:5px}
 
 /* emergency featured */
 .lrn .mishmo{background:var(--surface);border:1px solid var(--high);border-radius:var(--r-lg);box-shadow:var(--sh);overflow:hidden}
@@ -110,26 +72,80 @@
 .lrn .row-item .d{font-size:12px;color:var(--soft);margin-top:2px;line-height:1.5}
 .lrn .row-item .chev{margin-left:auto;color:var(--faint)}
 
-/* 最新を追う（速報・研究・政策フィード） */
-.lrn .feeds{display:flex;flex-direction:column;gap:12px;margin-top:22px}
-.lrn .feed{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px}
-.lrn .feed .fh{display:flex;align-items:center;gap:11px}
-.lrn .feed .fic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none}
-.lrn .feed.news .fic{background:var(--high-bg);color:var(--high)}
-.lrn .feed.res .fic{background:var(--cedar-bg);color:var(--cedar)}
-.lrn .feed.gov .fic{background:var(--honey-bg);color:var(--honey-d)}
-.lrn .feed .ft{font-weight:800;font-size:14.5px}
-.lrn .feed .fs{font-size:11px;color:var(--faint)}
-.lrn .feed ul{list-style:none;margin:8px 0 0;padding:0}
-.lrn .feed li{padding:11px 0;border-top:1px solid var(--line2)}
-.lrn .feed li a{display:block}
-.lrn .feed li .meta{font-size:11px;color:var(--faint);display:flex;align-items:center;gap:7px}
-.lrn .feed li .l{font-size:13.5px;line-height:1.55;margin-top:3px;display:block}
-.lrn .feed li:hover .l{color:var(--honey-d)}
-.lrn .feed .all{margin-top:12px;padding-top:12px;border-top:1px solid var(--line2);font-size:12.5px;font-weight:800;color:var(--honey-d);display:flex;align-items:center;gap:5px}
-.lrn .pin{font-size:10px;font-weight:800;padding:1px 7px;border-radius:20px;background:var(--honey-bg);color:var(--honey-d);white-space:nowrap}
-.lrn .pin.new{background:var(--high-bg);color:var(--high)}
-@media (min-width:680px){.lrn .feeds{flex-direction:row}.lrn .feed{flex:1;display:flex;flex-direction:column}.lrn .feed ul{flex:1}}
+
+/* ───── 学ぶ(1ページ統合) ───── */
+.lrn .hero-lead{color:var(--soft);font-size:14px;line-height:1.8;margin:12px 0 0}
+
+/* 目次(スクロールしても上に残る) */
+.lrn .jump{position:sticky;top:0;z-index:20;margin-top:22px;
+  background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lrn .jump ul{list-style:none;margin:0;padding:9px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.lrn .jump a{display:flex;align-items:center;justify-content:center;gap:5px;height:38px;border-radius:999px;
+  font-size:13px;font-weight:800;color:var(--soft);background:var(--surface);border:1px solid var(--line);white-space:nowrap}
+.lrn .jump a:hover{color:var(--honey-d);border-color:var(--honey-t);background:var(--honey-bg)}
+@media (max-width:420px){.lrn .jump a svg{display:none}.lrn .jump ul{gap:5px}.lrn .jump a{font-size:12.5px}}
+
+/* 大きな区切り */
+.lrn .block{padding:40px 0 8px;scroll-margin-top:64px}
+.lrn .block + .block{border-top:1px dashed var(--line);margin-top:30px}
+.lrn .block-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.lrn .bbadge{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;flex:none}
+.lrn .t-honey .bbadge{background:var(--honey-bg);color:var(--honey-d)}
+.lrn .t-cedar .bbadge{background:var(--cedar-bg);color:var(--cedar)}
+.lrn .t-high .bbadge{background:var(--high-bg);color:var(--high)}
+.lrn .t-ink .bbadge{background:var(--line2);color:var(--ink)}
+.lrn .bnum{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--faint)}
+.lrn .block-h h2{font-size:clamp(24px,6.6vw,30px);margin-top:1px}
+.lrn .blead{color:var(--soft);font-size:13.5px;line-height:1.7;margin:4px 0 0}
+
+/* 小見出し */
+.lrn .sub{display:flex;align-items:center;gap:9px;font-size:16.5px;font-weight:800;margin:28px 0 12px;letter-spacing:.02em}
+.lrn .sub .dot{width:9px;height:9px;border-radius:50%;background:var(--cedar);flex:none}
+.lrn .sub .dot.high{background:var(--high)}
+.lrn .sub .dot.honey{background:var(--honey)}
+
+/* 記事の3つのテーマ */
+.lrn .axes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.lrn .axis{display:flex;align-items:center;gap:14px;height:100%;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);padding:15px 16px;box-shadow:var(--sh);transition:transform .13s,border-color .13s}
+.lrn .axis:hover{border-color:var(--honey-t)}
+.lrn .axis:active{transform:scale(.99)}
+.lrn .axis .aic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+.lrn .a-bear .aic{background:var(--honey-bg);color:var(--honey-d)}
+.lrn .a-damage .aic{background:var(--cedar-bg);color:var(--cedar)}
+.lrn .a-conservation .aic{background:var(--high-bg);color:var(--high)}
+.lrn .axis .atx{flex:1;min-width:0}
+.lrn .axis .an{display:flex;align-items:baseline;gap:8px;font-weight:800;font-size:16px}
+.lrn .axis .ac{font-size:12.5px;font-weight:700;color:var(--faint);font-variant-numeric:tabular-nums}
+.lrn .axis .ab{display:block;font-size:12.5px;color:var(--soft);margin-top:2px;line-height:1.5}
+.lrn .axis .chev{color:var(--faint)}
+
+/* 新着リスト(記事・研究・政府) */
+.lrn .lst{list-style:none;margin:0;padding:4px 16px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);box-shadow:var(--sh)}
+.lrn .lst li + li{border-top:1px solid var(--line2)}
+.lrn .lst a{display:block;padding:13px 0}
+.lrn .lst .meta{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--faint)}
+.lrn .lst .l{display:block;font-size:14.5px;font-weight:600;line-height:1.6;margin-top:4px}
+.lrn .lst a:hover .l{color:var(--honey-d)}
+.lrn .pin{font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:20px;background:var(--line2);color:var(--soft);white-space:nowrap}
+.lrn .pin.cedar{background:var(--cedar-bg);color:var(--cedar)}
+.lrn .pin.high{background:var(--high-bg);color:var(--high)}
+
+.lrn .more{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;height:48px;border-radius:14px;
+  border:1px solid var(--honey-t);background:var(--honey-bg);color:var(--honey-d);font-weight:800;font-size:14px}
+.lrn .more:hover{box-shadow:var(--sh)}
+.lrn .block .honey-btn{margin-top:0}
+
+@media (min-width:720px){
+  .lrn .wrap{max-width:820px}
+  .lrn .hero .wrap{max-width:640px}
+  .lrn .rows.grid2{display:grid;grid-template-columns:1fr 1fr}
+  .lrn .axes{grid-template-columns:repeat(3,1fr)}
+  .lrn .axis{flex-direction:column;align-items:flex-start;gap:10px;padding:18px}
+  .lrn .axis .chev{display:none}
+}
 
 .lrn .foot{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 44px;color:var(--faint);font-size:11px;text-align:center;line-height:1.7}
 
