@@ -24,6 +24,14 @@ export type ResearchEntry = {
 
 export const RESEARCH_ENTRIES: ResearchEntry[] = [
   {
+    slug: "2026-12-20-daily-report",
+    title: "2026年12月20日 国内クマ出没事案の時空間分析と分析報告",
+    lead: "2026年12月20日の出没動向・人身被害・行政対応・生態学的分析を網羅した研究記録。本文はAI集約 → 獣医工学ラボ監修。",
+    publishedAt: "2026-12-21",
+    category: "daily-report",
+    regions: ["新潟県","京都府","北海道"],
+  },
+  {
     slug: "2026-12-18-daily-report",
     title: "2026年12月18日 国内クマ出没事案の時空間分析と分析報告",
     lead: "2026年12月18日の出没動向・人身被害・行政対応・生態学的分析を網羅した研究記録。本文はAI集約 → 獣医工学ラボ監修。",
