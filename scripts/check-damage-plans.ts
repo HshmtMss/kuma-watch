@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -83,6 +83,20 @@ const MANUAL_HOLD: Record<string, string> = {
   "29210": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
   "29322": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
   "29402": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
+  "35211": "1つの金額が2品目にまたがり、行をまとめる判断を要する",
+  "35341": "テキスト化で品目が上下の行に分かれ、行を組み立てる判断を要する",
+  "35343": "軽減目標表の見出しが面積なのに値が金額表記で、単位が決まらない",
+  "32201": "被害の値が品目の内訳か動物の合計か原文から決まらない",
+  "32343": "同じ数字の面積が被害表と目標表で a と ha に分かれ、単位が決まらない",
+  "32203": "被害の基準年が目次と本文で食い違い、年度の判断を要する",
+  "33207": "テキスト化で2つの行が1行にまとまり、動物の値が決まらない",
+  "33445": "テキスト化で捕獲計画の行がずれ、どの動物の値か判断を要する",
+  "33210": "面積の見出しの年度と値が被害表と食い違い、年度の判断を要する",
+  "33214": "採用した合計が被害表の動物別の和と大きく違い、表どうしが食い違う",
+  "33643": "採用した合計が被害表の和・本文の被害額と合わず、表どうしが食い違う",
+  "34462": "品目と数値の対応が崩れ、段落の順で当てる判断を要する",
+  "34431": "掲載されている計画が平成23〜25年度と古く、今の被害として示せない",
+  "34211": "軽減目標表の1行がテキスト化で崩れ、値が決まらない",
   "20361": "被害表の金額の単位の見出しが円で、千円として読むには解釈が要る",
   "20362": "被害表の動物名の欄が結合され、品目がどの動物の値か原文から決まらない",
 };
