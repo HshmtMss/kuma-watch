@@ -37,7 +37,16 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp"]);
+
+/**
+ * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
+ * (理由は表示の仕組みの都合だけを書く)
+ */
+const MANUAL_HOLD: Record<string, string> = {
+  "04606": "被害表の動物名の欄が2行にまたがり、どの動物の値か目標表と対応が取れない",
+  "04581": "被害表に農作物以外 (交通事故) の行があり、農作物被害の合計に混ざる",
+};
 
 /** PDF テキストを数字照合用に正規化 (全角→半角, カンマ・空白除去は数字の中だけ)。 */
 function normalizeText(t: string): string {
@@ -196,7 +205,7 @@ for (const f of files.sort()) {
   results.push({
     ...plan,
     hasDiscrepancy,
-    verified: plan.status !== "not_found" && errs.length === 0,
+    verified: plan.status !== "not_found" && errs.length === 0 && !MANUAL_HOLD[plan.cityCode],
     checkedAt: errs.length === 0 ? (plan.checkedAt ?? today) : undefined,
   });
 }
