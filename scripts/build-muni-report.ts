@@ -274,7 +274,11 @@ const planCtx = plan ? { plan, pref: PREF, muni: MUNI, esc, num, barChart } : nu
 const title = plan
   ? `${MUNI}の野生動物対策 地域分析レポート`
   : `${MUNI}のクマ出没分析レポート`;
-const html = `<title>${esc(MUNI)}クマ出没レポート</title>
+const html = `<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
   /* 配色は /for-gov 提案 2（地域特化の傾向分析）の深緑に合わせる。中間色は
