@@ -130,7 +130,7 @@ def build_rows():
                 "postal": clean_postal(o.get("otherPostal", "")),
                 "address": clean_address(o.get("otherAddress", ""), pref),
                 "org": pref, "dept": strip_org(o["otherDept"], [pref]), "honor": "御中",
-                "basis": f"担当課を特定 (2通目・{o['otherKind'].split('(')[0]})", "tel": "", "source": "", "memo": "",
+                "basis": f"担当課を特定 (2通目・{o['otherKind'].split('(')[0]})", "tel": o.get("otherTel", ""), "source": o.get("otherSource", ""), "memo": "",
                 "verify": "確認済",
             } if o.get("otherDept") else None,
         })
@@ -143,6 +143,8 @@ def build_rows():
         ok = dept and WILDLIFE_DEPT.search(dept) and not NOT_WILDLIFE.search(dept)
         if o.get("deptName"):  # 鳥獣被害防止計画などで確かめた担当課 (クマ窓口より優先)
             dept, ok = strip_org(o["deptName"], [pref + city, pref + bare, city, bare]), True
+        if o.get("generic"):  # 担当が保健所・動物愛護の窓口などで DM の宛先に向かないときは担当者様宛
+            ok = False
         # 公式サイトで確かめ直した住所があれば、郵便番号と住所を組で採る
         if o.get("postalCode") and o.get("address"):
             postal, addr = clean_postal(o["postalCode"]), clean_address(o["address"], pref)
@@ -224,7 +226,8 @@ def main():
     ws = wb.active
     ws.title = "宛名リスト"
     write_sheet(ws, rows)
-    write_sheet(wb.create_sheet("要確認"), [x for x in rows if x["check"]])
+    if any(x["check"] for x in rows):  # 確認したい行が無ければシートを作らない
+        write_sheet(wb.create_sheet("要確認"), [x for x in rows if x["check"]])
 
     n = len(rows)
     np_ = sum(1 for x in rows if x["kind"] == "都道府県")
@@ -248,7 +251,7 @@ def main():
         "  郵便番号 / 住所 / 宛先 / 部署 / 敬称 の列を使うと 2〜3 行に分けて組める",
         "",
         "色",
-        "・薄い緑 = 都道府県 / 薄い橙 = 送る前に一度確認したい行 (理由は「確認メモ」列。「要確認」シートに同じ行)",
+        "・薄い緑 = 都道府県 / 薄い橙 = 送る前に一度確認したい行 (理由は「確認メモ」列。あれば「要確認」シートに同じ行)",
         "",
         "都道府県の宛先について",
         "・都道府県は鳥獣を、環境系の課(野生鳥獣の保護管理)と農政系の課(農作物の鳥獣被害対策)の2つで分担していることが多い",
