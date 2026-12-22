@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマよけスプレーは
-        <strong>飛行機への持ち込み・預け入れともに原則禁止</strong> (航空法上の危険物)。
-        <strong>新幹線・JR は 2025 年 4 月に規則が改正</strong>されており、持ち込めるかどうかや条件は各社に事前確認が必要です。
-        遠征時は<strong>現地のアウトドアショップ・登山口で購入</strong>するか、
-        <strong>陸送 (宅配便) で事前送付</strong> (受付可否は各社に事前確認) するのが現実的です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマよけスプレーは<strong>飛行機は持ち込み・預け入れとも原則禁止</strong>（航空法上の危険物）。

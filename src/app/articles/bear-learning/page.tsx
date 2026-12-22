@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマは学習する動物で、<strong>食べ物のある場所や、人の生活のどこに食べ物があるか</strong>を覚えます。
-        一度市街地に出てゴミ・果樹で食べ物を得たクマが何度も同じ場所に来るのは、
-        <strong>「人慣れ (habituation)」と「餌付け (food conditioning)」</strong>と呼ばれる学習によるものです。
-        本記事ではクマの学習について分かっていることと、アーバンベア化を防ぐための考え方を整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマは<strong>食べ物の場所などを覚える学習能力</strong>を持つ。

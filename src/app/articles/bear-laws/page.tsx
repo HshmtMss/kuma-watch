@@ -30,17 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマは
-        <strong>鳥獣の保護及び管理並びに狩猟の適正化に関する法律 (鳥獣保護管理法)</strong>
-        で保護対象でありながら、有害駆除・狩猟も認められる対象です。
-        スプレー所持・捕獲・駆除要請・狩猟解禁の関係を整理します。
-        重要なルール: <strong>個人がクマを「捕まえる」「殺す」ことは原則違法</strong>。
-        防衛のための撃退と、許可を得た駆除は別物です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマは<strong>鳥獣保護管理法で保護対象</strong>でありながら、有害駆除・狩猟も認められる。

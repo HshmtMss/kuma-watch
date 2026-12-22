@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 秋 (特に 10〜11 月) はクマが冬眠前の食欲増加 (ハイパーフェイジア) で食べ物を探し回る時期。
-        ブナ・ミズナラなどの木の実が凶作の年は、10 月を中心に出没と人身被害が大きく増え、市街地まで降りてきます。
-        早朝・夕方を避け、音を出して歩き、出発前に出没情報を確認しましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>秋（特に 10〜11 月）は冬眠前の食欲増加（ハイパーフェイジア）</strong>で食べ物を探し回る。

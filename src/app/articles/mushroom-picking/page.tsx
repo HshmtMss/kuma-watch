@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 森林など山の中で起きたクマの人身被害で、最も多いのが
-        <strong>「山菜・キノコ採り」</strong>の最中です (環境省の分析)。前傾姿勢で地面を見続け、林床に分け入り、
-        夢中になって周囲が見えなくなる — クマに気づかないまま近づきやすい状況が揃ってしまいます。
-        鈴・ホイッスル・スプレーの携行と、複数人・明け方と夕方を避ける、という基本ルールで
-        遭遇の危険は下げられます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             山の中での人身被害で<strong>最も多いのが「山菜・キノコ採り」の最中</strong> (環境省)。

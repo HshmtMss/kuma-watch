@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 「死んだふり」は<strong>条件付きで有効</strong>です。
-        ヒグマの<strong>防衛攻撃</strong>には今も生存戦略の一つとして推奨されますが、
-        <strong>捕食目的の襲撃</strong>では逆効果で、全力で抵抗するよう勧められています。
-        ツキノワグマでは「両手で頭と首を守る」が基本で、完全に脱力せず防御姿勢を取り続けるのが現実的な助言です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             「死んだふり」は<strong>条件付きで有効</strong>。ヒグマの防衛攻撃には生存戦略になるが、捕食目的では逆効果。

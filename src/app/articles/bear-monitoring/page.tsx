@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 野生のクマを調べる現場では、
-        <strong>①カメラトラップ ②GPS 首輪 ③ヘアトラップ（毛の DNA）</strong>の 3 つの技術がよく使われます。
-        集めたデータから頭数を推定するときは、<strong>標識再捕獲法</strong>という統計の考え方を組み合わせます。
-        どの方法にも得意・不得意があるため、目的に応じて使い分けます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             現場の主な技術は<strong>カメラトラップ・GPS首輪・ヘアトラップ(毛のDNA)</strong>の3つ。

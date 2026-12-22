@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 春〜初夏のクマ人身被害は主に山の中で起き、山の中の被害で最も多いのが
-        <strong>「山菜・キノコ採り」</strong>の最中です (環境省の分析)。冬眠明けで空腹の個体・子連れの母グマと、
-        屈み込んで地面に集中する人間の組み合わせは、年間で最も危険な状況の 1 つです。
-        4〜6 月は装備・場所・時間帯のすべてを「クマ前提」で組んでください。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             春〜初夏の被害は主に山の中。<strong>山の中での被害で最も多いのが「山菜・キノコ採り」</strong> (環境省)。

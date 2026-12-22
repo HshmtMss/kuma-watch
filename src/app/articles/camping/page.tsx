@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: キャンプ場でのクマ遭遇は、<strong>食料の匂い管理</strong>と<strong>夜間の警戒</strong>で大きく減らせます。
-        テント内に食料を持ち込まない、BBQ の油を持ち帰る、就寝時はヘッドライトを枕元に。
-        基本ルールを守ることが、事故を防ぐいちばんの近道です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             キャンプ場の遭遇は<strong>食料の匂い管理と夜間の警戒</strong>で大きく減らせる。

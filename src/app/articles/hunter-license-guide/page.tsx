@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 狩猟免許は <strong>4 種類</strong>あります。
-        ①第一種銃猟（散弾銃・ライフル銃などの装薬銃と空気銃）、②第二種銃猟（空気銃）、③わな猟、④網猟。
-        クマの捕獲・駆除に関わるには、多くの場合 <strong>第一種銃猟免許 + 銃所持許可</strong>
-        に加え、猟友会などを通じた経験の積み上げという長い道のりが必要です。本記事は取得手順・費用・期間を実務目線で整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             狩猟免許は<strong>4種類</strong>（第一種／第二種銃猟・わな猟・網猟）。

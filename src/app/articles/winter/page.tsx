@@ -30,13 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 「冬はクマがいない」は誤解です。冬眠に入るのが遅れたり、冬の間に動いたりする個体 (<strong>穴持たず</strong>) がおり、秋に大量出没した年は 12 月以降も出没情報が続きます。
-        スキー場・冬山登山・スノーシューでも油断せず、雪上の足跡や食痕に注意してください。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>「冬はクマがいない」は誤解</strong>。冬に活動する個体（穴持たず）もいる。

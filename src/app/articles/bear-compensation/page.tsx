@@ -30,21 +30,14 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマ被害の救済制度は <strong>4 つの層</strong>に分かれます。
-        ①自治体の独自補償、②国の鳥獣被害防止総合対策交付金、③民間損害保険、④損害賠償請求。
-        被害の種類（人身・農作物・家屋・自動車）と地域によって適用される制度が異なるため、
-        被害が出たら<strong>すぐに市町村役場に連絡</strong>するのが最初の一歩です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマ被害の救済制度は<strong>4層</strong>（自治体独自・国の交付金・民間保険・損害賠償）。
           </>,
           <>
-            <strong>被害の種類と地域で適用制度が異なる</strong>。
+            <strong>被害の種類（人身・農作物・家屋・自動車）と地域で適用制度が異なる</strong>。
           </>,
           <>
             被害が出たら、<strong>まず市町村役場に連絡</strong>するのが最初の一歩。

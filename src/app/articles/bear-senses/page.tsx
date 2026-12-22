@@ -30,13 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの<strong>嗅覚は犬の数倍ともいわれ</strong>、聴覚も鋭いとされます。視力は測った研究がほとんどなく、評価が分かれます。
-        この感覚特性を理解すると、なぜ匂い管理が重要か・なぜ風下が危険か・なぜ音で存在を知らせるべきかが論理的に分かります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマの<strong>嗅覚は犬の数倍ともいわれ、聴覚も鋭いとされる。視力は研究が少なく評価が分かれる</strong>。

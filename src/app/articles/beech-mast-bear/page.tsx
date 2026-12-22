@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの大量出没年は、多くの場合
-        <strong>ブナ・ミズナラの実の不作</strong>と重なります。
-        ブナは数年に 1 度しか豊作にならず、しかも広い範囲で豊凶がそろう性質があるため、
-        凶作年は複数の県で人里に出てくるクマが同時に増えやすいと考えられています。
-        毎年の秋の出没を見通すうえで、ブナの結実調査は重要な手がかりになります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマの大量出没年は、多くの場合<strong>ブナ・ミズナラの実の不作</strong>と重なる。

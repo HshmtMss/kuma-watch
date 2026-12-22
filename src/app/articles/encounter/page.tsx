@@ -30,18 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマに遭遇したら、まず<strong>距離を測ること</strong>。
-        50m 以上ならそっと離れる、20〜50m なら正面を向いたまま静かに後退する、
-        10m 前後まで近づかれたらスプレーを構え、突進されたら噴射。接触が避けられないときはうつ伏せで首の後ろを守る(防御姿勢)。
-        絶対にやってはいけないのは「背中を見せて走る」こと。クマの走力は時速 40km で、人間は逃げ切れません。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            まず<strong>距離を測る</strong>。50m 以上→そっと離れる／20〜50m→正面を向いたまま静かに後退／10m 前後→スプレーを構える。接触が避けられないときは防御姿勢。
+            まず<strong>距離を測る</strong>。50m 以上→そっと離れる／20〜50m→正面を向いたまま静かに後退／10m 前後→スプレーを構え、<strong>突進されたら噴射</strong>。接触が避けられないときは<strong>うつ伏せで首の後ろを守る</strong>（防御姿勢）。
           </>,
           <>
             絶対に<strong>背を見せて走らない</strong>。クマは時速 40km で逃げ切れない。

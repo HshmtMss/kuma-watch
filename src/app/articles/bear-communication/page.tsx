@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマは無口で単独行動と思われがちですが、<strong>鳴き声・匂い・姿勢・接触</strong>
-        といったさまざまな手段で情報をやりとりしています。
-        母グマと子グマのやりとり、雄同士の威嚇、匂いを残す行動 —
-        本記事では獣医行動学の視点でクマのコミュニケーションを解説します。
-        遭遇時に「クマが何を伝えているか」を読み取れるようになることが、安全行動の第一歩です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマは<strong>鳴き声・匂い・姿勢・接触</strong>などで情報をやりとりする。

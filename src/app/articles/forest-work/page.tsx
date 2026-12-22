@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 林業・農業・狩猟など業務でクマと隣り合う人は、
-        毎日のように山や山際に入るため、遭遇の機会が積み重なります。チェーンソー音・伐採地・果樹園作業など
-        シーン別のリスクと、現場で使えるスプレー・無線連絡・複数人作業ルールで
-        労災・人身事故を防ぐ枠組みを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             林業・農業・狩猟の業務従事者は<strong>毎日山や山際に入るため遭遇の機会が多い</strong>。

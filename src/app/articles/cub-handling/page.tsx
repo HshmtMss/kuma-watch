@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 山中で子グマだけが見えても、<strong>近くに母グマがいる可能性が非常に高い</strong>。母グマがいる前提で行動してください。
-        母グマは子を守ろうと攻撃的になりやすく、特に注意が必要な場面です。
-        子グマを見たらすぐに「立ち去る」判断を。撫でる・写真を撮るは絶対 NG。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             子グマだけが見えても<strong>近くに母グマがいる可能性が非常に高い</strong>。いる前提で動く。

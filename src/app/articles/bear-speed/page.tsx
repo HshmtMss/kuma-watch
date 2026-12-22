@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの最高速度は<strong>ツキノワグマで時速約 40km、
-        ヒグマで時速約 50km</strong>。
-        短い距離での速さは人間の全力疾走を上回り、トレーニングを積んだ陸上選手でも逃げ切れません。
-        坂や斜面なら逃げ切れるという根拠もありません。だから「逃げる」は対策ではなく、
-        「逃げない」が最初の選択肢になります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             最高速度はツキノワグマ<strong>約40km/h</strong>、ヒグマ<strong>約50km/h</strong>。陸上選手でも逃げ切れない。

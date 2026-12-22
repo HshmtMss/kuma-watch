@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 北米のグリズリー・ブラックベア、欧州・ロシアのヒグマなど、
-        海外のクマ事故事例には日本でも応用できる教訓が多くあります。
-        アラスカ・イエローストーンの装備標準化、ルーマニアの市街地侵入対策、
-        スカンジナビアの研究知見 — 各国の対応を整理して、日本の対策に活かす視点を提示します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             イエローストーンは<strong>ゴミ捨て場を閉じて人の食べ物を断ち</strong>、クマの人身被害を減らしてきた。

@@ -30,18 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        いま日本では、ツキノワグマは本州・四国 (九州では絶滅)、ヒグマは北海道にだけ生息しています。
-        この分布の偏りはなぜ生まれたのか — 鍵は <strong>氷河期の海面変動と渡来ルート</strong> にあります。
-        ツキノワグマは朝鮮半島側から、ヒグマはサハリン側から、氷河期に何度か大陸から渡ってきたと考えられています。
-        本記事では遺伝学・古生物学の知見をもとに、日本のクマの歩みを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            <strong>ツキノワグマは本州・四国、ヒグマは北海道</strong>と分布が分かれる。
+            <strong>ツキノワグマは本州・四国（九州では絶滅）、ヒグマは北海道</strong>と分布が分かれる。
           </>,
           <>
             <strong>氷河期の海面変動</strong>で、別々の経路・時代に渡来した結果。

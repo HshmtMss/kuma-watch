@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの冬眠は深い眠りではなく、
-        体温は数℃しか下がらず、代謝と心拍を大きく落とした<strong>浅い休眠</strong>。
-        刺激で目を覚まし、動き出すことができます。時期は地域や年で前後し、おおむね 11 月下旬〜12 月ごろに巣穴に入り、3〜5 月に出てきます。
-        冬のあいだに活動している「<strong>穴持たず</strong>」と呼ばれる個体もいるため、冬山でも油断はできません。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマの冬眠は体温を数℃しか下げない<strong>浅い休眠</strong>。刺激で目を覚まして動ける。

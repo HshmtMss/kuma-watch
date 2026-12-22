@@ -30,18 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマによる農作物被害額は、農林水産省の集計で 2025 年度に<strong>約 9 億円</strong>（前年度から約 4.2 億円増）でした。
-        ただし、これは農作物に限った数字です。観光業の機会損失・自治体の対策費・人身被害に伴う負担などは
-        全国的な集計がなく、金額では示されていません。
-        本記事では、農業・観光・自治体財政の 3 つの視点でクマ被害の経済影響を整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            クマによる農作物被害額は<strong>2025年度に約9億円</strong>（農林水産省）。
+            クマによる農作物被害額は<strong>2025年度に約9億円</strong>（前年度から約4.2億円増、農林水産省）。
           </>,
           <>
             観光の機会損失・対策費・医療などの<strong>間接的な負担は全国集計がなく</strong>、金額は分かっていない。

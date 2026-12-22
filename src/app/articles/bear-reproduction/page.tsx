@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマは哺乳類の中でもユニークな繁殖のしかたをします。
-        交尾は <strong>初夏（6〜7 月ごろ）</strong>、ところが出産は <strong>翌年 1〜2 月</strong>。
-        受精卵はすぐには子宮に着床せず、秋の終わりまで発育を止めて「待機」します。
-        これを<strong>「着床遅延 (delayed implantation)」</strong>といいます。
-        そして出産は冬眠の真っ最中、巣穴の中で行われます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             交尾は<strong>初夏（6〜7月ごろ）</strong>、出産は<strong>翌年1〜2月の冬眠中</strong>。

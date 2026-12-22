@@ -29,14 +29,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマに襲われた直後にやるべきは、<strong>止血と通報</strong>。
-        出血と感染症が大きなリスクで、適切な処置で予後が大きく変わります。
-        山中では救助の到着まで長い時間がかかることがあり、その間の自己・仲間処置が生死を分けます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             襲われた直後は<strong>止血と通報</strong>が最優先。出血と感染症が大きなリスク。

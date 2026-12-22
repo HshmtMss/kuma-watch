@@ -30,18 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマとの自動車衝突は、<strong>車にも人にも大きな被害</strong>が出るおそれがあります。
-        体重が数十〜数百 kg あるクマとぶつかれば、車は大きく壊れ、乗っている人がけがをすることもあります。
-        さらに衝突後、<strong>傷ついたクマが近くにいる</strong>おそれがあり、
-        不用意に車を降りると二次被害につながります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            クマとの車衝突は<strong>車も人も大きな被害</strong>を受けるおそれがある。
+            体重が数十〜数百 kg あるクマとの車衝突は<strong>車も人も大きな被害</strong>を受けるおそれがある。
           </>,
           <>
             衝突後は<strong>傷ついたクマが近くにいる</strong>おそれ。不用意に車を降りない。

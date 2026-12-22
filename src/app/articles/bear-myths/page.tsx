@@ -31,14 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 「唐辛子で撃退」「人の髪の毛で寄せつけない」「牛糞で結界を作る」など、
-        日本各地に伝わるクマよけ俗信の多くは、<strong>効果を確かめた科学的根拠が見当たらない</strong>ものです。本当に効くのは「<strong>食料を残さない・複数人で動く・スプレー</strong>」など、
-        別記事で詳述している基本対策です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>「唐辛子」「髪の毛」「牛糞で結界」</strong>など俗信の多くは、効果を確かめた根拠が見当たらない。

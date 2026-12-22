@@ -30,19 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        「クマは噛む力がとても強い」と思われがちですが、頭骨から噛む力を推定した研究では、
-        ヒグマが犬歯で噛む力は<strong>約 751 N（ニュートン）</strong>と、ライオン（約 1,768 N）の半分弱でした
-        （Wroe ら 2005）。体の大きさの割には、クマの噛む力はむしろ<strong>低め</strong>です。
-        それでも人を大けがさせるには十分な力です。本記事では、クマの歯と顎のつくり、
-        噛む力の数字の読み方、そして遭遇時に大切なことを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            頭骨からの推定で、ヒグマの犬歯の噛む力は<strong>約 751 N</strong>、ライオンは<strong>約 1,768 N</strong>。
+            頭骨からの推定で、ヒグマの犬歯の噛む力は<strong>約 751 N</strong>、ライオンは<strong>約 1,768 N</strong>（Wroe ら 2005）。
           </>,
           <>
             体格の割にクマの噛む力は<strong>低め</strong>。植物も多く食べる雑食向きの歯と顎。

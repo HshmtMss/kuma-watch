@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマは雑食ですが、季節ごとに食べ物がガラッと変わります。
-        春は若芽・タケノコ、夏は昆虫・果実、秋はブナの実・ドングリ・栗、と<strong>食性カレンダーが行動エリアを左右します</strong>。
-        これを知っておくと「いつ・どこ」で遭遇しやすいかの予測精度が上がります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマは雑食だが<strong>季節ごとに食べ物がガラッと変わる</strong>。

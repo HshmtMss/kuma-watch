@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        「クマには縄張りがある」とよく言われますが、これは半分正解です。クマは厳密な意味での
-        「縄張り (territory)」を持たず、代わりに重なり合う <strong>「行動圏 (home range)」</strong>
-        を持ちます。行動圏の広さは地域や個体で大きく異なりますが、<strong>オスはメスより広い</strong>傾向があり、
-        他の個体の行動圏と重なり合っています。
-        この記事では、クマがどのように山を使い、どんな痕跡を残すのかを解説し、山を歩くときの注意点につなげます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマは厳密な<strong>「縄張り」を持たず、重なり合う「行動圏」</strong>を持つ。

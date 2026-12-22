@@ -30,19 +30,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマに襲われたとき、まず命に関わるのは<strong>大量出血</strong>です。
-        その手当てと救急要請のあとで見落とされやすいのが<strong>感染症</strong>。
-        動物に噛まれたり引っかかれたりした傷は、見た目が小さくても深く、細菌が入り込みやすい傷です。
-        本記事では、クマとの接触やクマ肉の扱いで注意したい人獣共通感染症 (ズーノーシス) と、
-        受傷後に何をすべきかを整理します。治療の判断は必ず医師が行います。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            襲われたら<strong>まず止血と救急要請</strong>。その後、傷が小さくても<strong>必ず受診</strong>。
+            襲われたら<strong>まず止血と救急要請</strong>。その後、傷が小さくても<strong>必ず受診</strong>し、治療の判断は医師に任せる。
           </>,
           <>
             噛み傷・引っかき傷は<strong>細菌感染と破傷風</strong>に注意。受診時に破傷風ワクチンの履歴を伝える。

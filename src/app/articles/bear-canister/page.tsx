@@ -32,16 +32,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: バックカントリーでクマを引き寄せる大きな要因は
-        <strong>食料・調理器具・歯磨き粉などの匂い</strong>。
-        対策の核は <strong>ベアキャニスター (フードコンテナ)</strong> か <strong>フードハング</strong>。
-        テント内に食料を置かない・匂いを残さない・調理場所と就寝場所を離す (環境省のマニュアルはキャンプ場の配置の目安を 60m 以上、できれば 100m としている)、の 3 点で
-        クマを引き寄せるリスクを減らせます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマを引き寄せる大きな要因は<strong>食料・調理器具・歯磨き粉などの匂い</strong>。
@@ -50,7 +42,7 @@ export default function Page() {
             核は<strong>ベアキャニスター（フードコンテナ）かフードハング</strong>。テント内に食料を置かない。
           </>,
           <>
-            <strong>調理場所と就寝場所を離す（60m以上、できれば100m）</strong>。この3点でクマを引き寄せにくくする。
+            <strong>調理場所と就寝場所を離す（環境省のマニュアルの目安は60m以上、できれば100m）</strong>。この3点でクマを引き寄せにくくする。
           </>,
         ]}
       />

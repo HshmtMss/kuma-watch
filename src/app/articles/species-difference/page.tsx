@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 本州・四国は<strong>ツキノワグマ</strong>、北海道は<strong>ヒグマ</strong>。
-        体重はヒグマが 2 倍前後あり、性質にも違いがあります。
-        ただし遭遇したときの基本の対処は、どちらの種でも同じです。
-        訪れる地域にどちらのクマがいるかを知り、正しい対処を身につけておきましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>本州・四国はツキノワグマ、北海道はヒグマ</strong>。ヒグマは体重が2倍前後。

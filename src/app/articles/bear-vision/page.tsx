@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        「クマは目が悪い」とよく言われますが、実はクマの視力をきちんと測った研究はほとんどありません。
-        はっきりしているのは、<strong>クマは色をある程度見分けられる</strong>こと（行動実験）と、
-        夜にライトを当てると目が光ることです。一方、「視力は人間の ○ 割」「夜は人間の ○ 倍見える」
-        といった数字には確かな根拠が見当たりません。本記事では、わかっていることとわかっていないことを分けて、
-        クマの視覚と遭遇時の行動を整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマの<strong>視力を測った研究はほとんどなく</strong>、「人間より悪い」「同程度」と資料によって評価が分かれる。

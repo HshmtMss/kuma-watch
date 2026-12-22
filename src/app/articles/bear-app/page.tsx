@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの出没情報源は1つではなく、
-        <strong>(1) 市町村の防災メール</strong>、<strong>(2) 都道府県の出没マップ</strong>、
-        <strong>(3) 民間アプリ・SNS</strong>を組み合わせるのが確実です。
-        それぞれ強みが違うので、自分の活動エリアと頻度に合わせて 2〜3 個並行運用するのが現実的です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             出没情報源は1つではない。<strong>市町村防災メール＋都道府県マップ＋民間アプリ/SNS</strong>を組み合わせる。

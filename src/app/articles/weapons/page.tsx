@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマ撃退の第一選択肢は<strong>クマよけスプレー</strong>。
-        スプレー以外にもホーン・ホイッスル・ナイフ・銃器などの選択肢はありますが、日本の法的制約と現実的な使い勝手を踏まえると、結局スプレーに勝るものは少ない。
-        ただし「スプレーが買えない・持参できない」場面に備える意味で、他の装備も知っておく価値があります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマ撃退の<strong>第一選択肢はクマよけスプレー</strong>。

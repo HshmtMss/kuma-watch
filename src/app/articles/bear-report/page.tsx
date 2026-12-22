@@ -30,27 +30,14 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマを見たら、まず建物や車の中など安全な場所に移ってから連絡します。
-        連絡先は緊急度で<strong>110 番（警察）/ 119 番（救急）/ 市町村役場</strong>を使い分けます。
-      </p>
-      <ul>
-        <li>けが人がいる・市街地で見た → <strong>110 番</strong>（けが人は 119 番も）</li>
-        <li>山の中で見た → 市町村の鳥獣担当、または専用フォーム</li>
-        <li>フンや足跡などの痕跡だけ → 市町村へ（翌日でもよい）</li>
-      </ul>
-      <p>
-        このページでは、通報の判断のしかたと、電話で伝えることを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            クマを見たら緊急度で<strong>110番／119番／市町村役場を使い分ける</strong>。
+            クマを見たら<strong>まず建物や車の中など安全な場所に移ってから</strong>、緊急度で<strong>110番／119番／市町村役場を使い分ける</strong>。
           </>,
           <>
-            <strong>人身被害・市街地目撃→110番</strong>、山中の目撃→市町村の鳥獣担当。
+            <strong>人身被害・市街地目撃→110番</strong>（けが人は119番も）、山中の目撃→市町村の鳥獣担当または専用フォーム。
           </>,
           <>
             痕跡だけなら<strong>市町村に翌日でもOK</strong>。通報時に伝える情報を整理。

@@ -31,18 +31,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: トレイルランは「速さ」がリスク要因。
-        徒歩より速く移動するランナーは、クマが人に気づいて離れるための時間を奪います。
-        環境省も、徒歩より速いランニングは出会い頭の遭遇リスクが高くなる可能性があると指摘しています。
-        早朝・夕方の時間帯や単独走が重なればなおさらです。装備・ルート計画・複数人走でリスクを下げましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            トレイルランは<strong>「速さ」がリスク</strong>。クマが回避する時間を奪う。
+            トレイルランは<strong>「速さ」がリスク</strong>。クマが回避する時間を奪う（環境省も遭遇リスクが高まる可能性を指摘）。
           </>,
           <>
             <strong>早朝・夕方＋単独行動</strong>が重なると、出会い頭の遭遇リスクがさらに上がる。

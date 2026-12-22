@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマがこちらに突進してきた場合でも、その<strong>多くは威嚇 (ブラフチャージ)</strong>
-        で、直前で止まる、または向きを変えることが多いです。耳や頭の位置が本気の攻撃を見分ける手がかりになると言われますが、とっさに見分けるのは難しいものです。
-        威嚇に対して<strong>背を向けて走る</strong>と本気の攻撃を誘発するおそれがあるので、
-        クマから目を離さず落ち着いて構え、スプレーを用意するのが基本です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             突進の多くは<strong>威嚇（ブラフチャージ）</strong>で、直前で止まるか向きを変えることが多い。

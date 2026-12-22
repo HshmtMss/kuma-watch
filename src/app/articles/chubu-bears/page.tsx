@@ -31,14 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 北アルプス・南アルプス・八ヶ岳など中部山岳一帯はツキノワグマの主要生息域。
-        登山シーズンの遭遇は決して珍しくなく、<strong>長野・岐阜・富山・新潟</strong>では
-        毎年のように人身事故が報告されています。山小屋や登山道のクマ情報を入山前に確認しましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>北ア・南ア・八ヶ岳など中部山岳一帯</strong>はツキノワグマの主要生息域。

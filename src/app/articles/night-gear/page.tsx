@@ -31,14 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 早朝・夕方は人とクマが互いに気づきにくく、出会いやすい時間帯。この時間帯の山行は遭遇に特に注意が必要。
-        装備の核は <strong>メイン 300〜500 ルーメンのヘッドライト + サブライト + 反射材 + 腰スプレー</strong>。
-        夕方の下山遅れは「装備不十分の夜山行」を強いるため、装備で安全マージンを取っておきましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>早朝・夕方はクマと出会いやすい</strong>。この時間帯の山行は特に注意。

@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 正しく使えば、多くの場面でクマの攻撃や接近などを止められる (米国の調査で約 9 割)。
-        選ぶときは噴射距離 7.5m 程度以上・噴射時間 6 秒程度以上を目安にし、ホルスターで腰に固定するのが基本。
-        本番で慌てないよう、練習用 (Inert) スプレーで抜き出し → 安全クリップを外す → 噴射の流れを手元を見ずに素早くできるようにしておくこと。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             米国の調査で<strong>約9割</strong>の場面でクマが止まった。噴射距離 7.5m・噴射時間 6 秒程度以上を選び、ホルスターで腰に固定。

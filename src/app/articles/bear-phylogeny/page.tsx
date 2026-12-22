@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        現生のクマ科 (Ursidae) は世界に <strong>8 種</strong>。
-        ジャイアントパンダもクマ科の一員で、約 2,000 万年前 (推定 1,800〜2,200 万年前) に最も早く他のクマと分岐しました。
-        ホッキョクグマは数十万年前にヒグマから分かれた「最も若いクマ」です。
-        本記事では分子系統学・古生物学の知見から、クマ科 8 種の関係と進化の物語を整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             現生のクマ科は<strong>世界に8種</strong>。パンダも約2,000万年前に最初に分かれたクマ科。

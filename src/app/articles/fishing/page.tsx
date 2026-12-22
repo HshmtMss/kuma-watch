@@ -30,13 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 渓流釣りはクマと遭遇しやすい条件が重なる活動です。<strong>沢音で鈴の音が消え</strong>、視界が悪く、クマも沢を利用するため。
-        ホイッスル・複数人での行動・餌の匂い管理を徹底し、ベテラン釣り師でも油断は禁物です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             渓流釣りは遭遇しやすい。<strong>沢音で鈴が消え、視界が悪く、クマも沢を使う</strong>ため。

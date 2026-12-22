@@ -29,15 +29,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 災害時は、クマへの備えが<strong>手薄になりがち</strong>です。
-        山林の崩壊、避難所周辺への食物の集中、停電による夜間照明の停止、
-        情報伝達の遅れ — これらが重なると、平時より遭遇に気付きにくい状態になるおそれがあります。
-        本記事は地震・水害・停電・避難所運営それぞれで考えられるリスクと備えを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>災害時はクマへの備えが手薄になりがち</strong>。山林の変化・避難所の食物集中・夜間照明の停止が重なる。

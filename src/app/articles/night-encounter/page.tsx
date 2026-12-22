@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマは基本的に昼行性ですが、人里に近づくときは<strong>明け方と夕方 (薄明薄暮)</strong> に動くことが多く、秋は夜間の活動も増えます。
-        ヘッドライトは「広角で広く照らす + 遠射で確認」の二段構え、
-        音は「人間の話し声を一定して出す」、後退は「来た道へ・走らない」が基本です。
-        暗いとクマに気づくのが遅れ、至近距離での鉢合わせになりやすいため、日中以上に予防が大切です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             人里近くのクマは<strong>明け方と夕方（薄明薄暮）</strong>に動くことが多い。秋は夜の活動も増える。

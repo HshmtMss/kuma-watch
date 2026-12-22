@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        野生のクマは何年くらい生きるのでしょうか。環境省は捕獲個体の記録から、
-        野生下の寿命を<strong>ツキノワグマで 15〜20 歳、ヒグマで 20 歳程度</strong>と見ています。
-        北米では 30 歳を超えた野生個体も記録されていますが、それは例外的な長寿です。
-        本記事では、クマの年齢の調べ方、高齢のクマに見られる変化、
-        そして「高齢のクマが人里に出てくるのか」という疑問について、確かめられていることを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             野生下の寿命は<strong>ツキノワグマ 15〜20 歳、ヒグマ 20 歳程度</strong>（環境省）。

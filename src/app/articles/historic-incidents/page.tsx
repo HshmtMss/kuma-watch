@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 過去の重大事故には<strong>共通パターン</strong>があります。
-        三毛別・福岡大ワンゲル・十和利山の三大事件から学べる教訓は、現代のアウトドアでもそのまま生きます。
-        歴史を振り返ることで「自分には起こらない」という油断を打ち消し、適切な備えにつなげましょう。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             過去の重大事故には<strong>共通パターン</strong>がある。

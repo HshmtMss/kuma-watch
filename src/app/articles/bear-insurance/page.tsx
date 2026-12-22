@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマによる
-        <strong>人身被害は通常の医療保険・傷害保険でカバー可能</strong>。
-        登山中の遭難・救助費用は<strong>山岳保険・登山保険</strong>を付けておくと別途補償。
-        一方、<strong>農作物・家屋・自動車のクマ被害は、契約の種類によって対象外になることがある</strong>ので、
-        農業共済・車両保険の型・火災保険の補償範囲を事前に確認しておくのが安全です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>人身被害は通常の医療・傷害保険でカバー可能</strong>。登山中は山岳保険で救助費用も。

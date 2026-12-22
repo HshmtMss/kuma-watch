@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 2025 年はくまウォッチ集計で全国 <strong>39,801 件</strong>の
-        クマ出没を記録した、近年で突出した大量年でした。2023 年・2024 年（各 7,000 件台）の
-        <strong>約 5 倍</strong>。秋田県だけで 13,552 件、10 月 30 日は 1 日で 665 件と、
-        過去最多規模となった年に何が起きたかを、くまウォッチのデータで振り返ります。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             2025年は全国<strong>39,801件と近年で突出した大量年</strong>（2023・2024年の約5倍）。

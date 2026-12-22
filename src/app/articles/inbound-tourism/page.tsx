@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 訪日外国人観光客がクマの生息域を訪れる機会は <strong>増えています</strong>。
-        高尾山・上高地・知床・熊野古道・白川郷など人気観光地にもクマが生息していますが、
-        多言語の注意喚起・装備案内・遭遇時対応の情報提供は、まだ十分とはいえません。
-        本記事は観光業・宿泊施設・ガイド事業者・自治体が提供すべき情報を整理し、
-        日本人向けに「外国人客にどう伝えるか」をまとめます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             訪日客が<strong>クマの生息域を訪れる機会が増加</strong>。高尾山・上高地・知床など人気観光地にもクマは生息する。

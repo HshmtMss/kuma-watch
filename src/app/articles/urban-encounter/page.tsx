@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 市街地・住宅街でクマに遭遇したら、
-        <strong>屋内退避 → 110 番 → 自治体通報</strong>の順序が基本。
-        山中とは違い、自分で追い払おうとせず、警察・自治体・猟友会の対処を待ちます。
-        子供・高齢者・通学路の場面では特に「走らない・建物に入る」を最優先に。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             市街地の遭遇は<strong>屋内退避→110番→自治体通報</strong>の順が基本。

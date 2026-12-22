@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>:「クマは山にいるもの」という前提は 2025 年以降、明確に崩れました。
-        県庁所在地クラスの市街地で住宅街・通勤路・商店街にクマが出る
-        <strong>アーバン・ベア</strong>現象は、もはや一過性の話題ではなく構造的な変化です。
-        住民・通勤者・自治体それぞれが取れる備えを整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             2025 年は秋田市・盛岡市など<strong>県庁所在地の市街地</strong>でもクマの出没や人身被害が起きた。

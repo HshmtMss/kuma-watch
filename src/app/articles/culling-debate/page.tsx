@@ -31,15 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマ駆除は「人身被害の抑止」と「動物の命の倫理」が衝突する論点。
-        自治体・猟友会・動物保護団体・住民それぞれの立場を理解し、放獣 vs 殺処分の
-        判断基準を整理します。SNS では極端な意見が目立ちますが、現場は常に
-        「人を守ること」と「個体群を守ること」のトレードオフで動いています。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマ駆除は<strong>「人身被害の抑止」と「命の倫理」が衝突</strong>する論点。

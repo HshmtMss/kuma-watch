@@ -31,16 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 西日本のツキノワグマは分布が分断され、
-        紀伊半島・東中国・西中国・四国山地の個体群は環境省レッドリストで
-        <strong>「絶滅のおそれのある地域個体群」</strong>として掲載されてきました。
-        一方で四国以外の多くの地域では個体群の回復が見られ、近年は出没も増えています。
-        九州のツキノワグマはすでに絶滅したと考えられています。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             紀伊・東中国・西中国・四国の個体群は<strong>「絶滅のおそれのある地域個体群」</strong>。

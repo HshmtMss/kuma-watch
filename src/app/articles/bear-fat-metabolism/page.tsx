@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        秋のクマが食べ続けるのは、冬眠に備えて脂肪を蓄える<strong>ハイパーフェイジア (hyperphagia、過食期)</strong>
-        と呼ばれる時期に入るためです。北米の野生生物当局は、この時期のアメリカクロクマが
-        1 日 <strong>およそ 1 万 5 千〜2 万 kcal</strong> を食べると説明しています。
-        本記事では、クマの脂肪の蓄え方と使い方について分かっていることを、獣医生理学の視点で整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             秋の食欲は<strong>ハイパーフェイジア</strong>という季節的な現象。北米のクロクマでは1日1.5万〜2万kcalとされる。

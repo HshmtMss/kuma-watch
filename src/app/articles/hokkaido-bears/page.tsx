@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 北海道のヒグマは推定約 1.2 万頭で、1990 年度の 2 倍以上に増えています。
-        本州のツキノワグマより<strong>体がはるかに大きく</strong>、襲われたときの被害も重くなりがちです。
-        近年は札幌・旭川など都市近郊への出没も増えており、通勤・通学・観光のいずれでも基本知識が必要です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             北海道のヒグマは<strong>推定約1.2万頭</strong>。1990年度の2倍以上に増えた。

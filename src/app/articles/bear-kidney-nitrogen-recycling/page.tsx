@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        冬眠中のクマは何か月ものあいだ、<strong>食べず、飲まず、排尿も排便もしません</strong>。
-        人の腎臓が働かなくなれば、体にたまった老廃物で<strong>尿毒症</strong>になります。
-        ところが冬眠中のクマでは、血液中の尿素がむしろ<strong>減る</strong>ことが観察されています。
-        クマは、タンパク質の分解で出る窒素を尿として捨てる代わりに、体の中で回収して使い直していると考えられています。
-        本記事では、確かめられていることを中心に、クマの腎臓と窒素リサイクルの研究を紹介します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             冬眠中のクマは<strong>数か月排尿しないのに尿毒症にならない</strong>。

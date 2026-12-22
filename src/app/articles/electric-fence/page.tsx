@@ -30,22 +30,14 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>:
-        家庭・果樹園・畑でクマから作物を物理的に守る中心となる手段が
-        <strong>電気柵</strong>です。十分な電圧（岩手県の指針では設置時 5,000V 以上、稼働中も 4,000V 以上）、
-        地面近くから適切な高さに張ったワイヤー、確実なアース、定期的な草刈りの 4 点が基本です。
-        段数や高さは地域によって異なるので、都道府県・市町村の手引きに従ってください。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             家・畑・果樹園のクマ対策で<strong>中心となる物理的な対策</strong>。
           </>,
           <>
-            基本は 4 点：<strong>十分な電圧／地面近くからのワイヤー／確実なアース／定期の草刈り</strong>。
+            基本は 4 点：<strong>十分な電圧／地面近くからのワイヤー／確実なアース／定期の草刈り</strong>。電圧は岩手県の指針で<strong>設置時 5,000V 以上・稼働中も 4,000V 以上</strong>。段数や高さは地域の手引きに従う。
           </>,
           <>
             設置は<strong>補助金の対象</strong>になることが多い。着工前に市町村へ相談を。

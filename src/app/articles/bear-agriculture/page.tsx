@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 農業現場のクマ被害は <strong>品目ごとに対策が異なります</strong>。
-        果樹園・養蜂・水田・畜産で、クマがどこを狙い、何が誘引源になり、
-        どの装備が効くのかを実務目線で整理します。
-        電気柵の設計、誘引物管理、自治体補助金の活用までを含めて解説します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             農業被害は<strong>品目ごとに対策が異なる</strong>（果樹園・養蜂・水田・畜産）。

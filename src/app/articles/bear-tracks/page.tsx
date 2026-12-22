@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 山中で痕跡を読めると、<strong>クマの存在に「事前に」気づける</strong>。
-        足跡・糞・木の爪痕・食痕の見分け方を覚えると、遭遇前に進路変更できる確率が上がります。
-        新しい痕跡を見たら、その日はそのエリアを避けるのが基本です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             痕跡を読めると<strong>クマの存在に「事前に」気づける</strong>。

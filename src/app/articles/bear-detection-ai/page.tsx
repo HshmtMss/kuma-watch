@@ -31,14 +31,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマ検知 AI は、カメラやドローンの映像からクマを自動で見分けて、人に早く知らせるための技術です。
-        24 時間見張れる一方で、夜や霧、木の陰では見落としや誤検知が起こります。
-        <strong>電気柵や誘引物の管理、人の見回りの「代わり」ではなく「補い」</strong>として使うのが基本です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマ検知AIは<strong>カメラ・ドローンの映像からクマを自動で見分けて知らせる</strong>技術。

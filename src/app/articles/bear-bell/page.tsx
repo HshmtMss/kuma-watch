@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマ鈴は「過信せず、しかし携行する」が正解。
-        人の存在を知らせて突発的な遭遇を避けるための装備だが、人に慣れたクマや、沢沿い・悪天候など音が届きにくい状況では効果が下がる。
-        <strong>クマ鈴 + ホイッスル + (必要に応じて)ラジオ</strong> の組み合わせで、
-        さらにクマよけスプレーで遭遇後の備えも忘れずに。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマ鈴は<strong>「過信せず、しかし携行する」</strong>。人の存在を知らせ、突発的な遭遇を避けるのに役立つ。

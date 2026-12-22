@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        クマの胆嚢を乾燥させた「<strong>熊胆 (ゆうたん / くまのい)</strong>」は、
-        中国や日本などの伝統医学で古くから使われてきた生薬です。
-        主な成分の一つである <strong>ウルソデオキシコール酸 (UDCA)</strong> は日本で熊胆から見つかり、
-        いまは化学合成した医薬品として使われています。
-        本記事では獣医薬理学・保全生物学の視点で、熊胆の科学・歴史・取引の問題を整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>「熊胆」はクマの胆嚢を乾燥させた生薬</strong>。古くから伝統医学で使われてきた。

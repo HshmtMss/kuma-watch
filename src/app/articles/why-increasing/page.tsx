@@ -30,20 +30,14 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマの分布が広がり、多くの地域で個体数も増加傾向にあるうえに、「クマと人の生活圏が重なるようになった」ことが大きな要因です。
-        ブナ凶作・里山の崩壊・人口減少などが複合的に作用し、気候変動の影響も指摘されています。
-        単純な駆除では解決せず、餌場を作らない長期的な対策が必要です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>分布の拡大に加え「クマと人の生活圏が重なった」</strong>ことが大きい。
           </>,
           <>
-            <strong>ブナ凶作・里山崩壊・人口減少</strong>などが複合的に作用している。
+            <strong>ブナ凶作・里山崩壊・人口減少</strong>などが複合的に作用し、気候変動の影響も指摘されている。
           </>,
           <>
             単純な駆除では解決せず、<strong>餌場を作らない長期的な対策</strong>が必要。

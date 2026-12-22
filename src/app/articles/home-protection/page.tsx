@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマを呼び寄せる主な要因は、人里にある「<strong>餌場</strong>」。
-        柿・栗・果樹園・生ゴミ・コンポスト・ペットフード — 匂いの強い食料を放置すると、クマの目当てになります。
-        家庭でできる対策は意外とシンプルで、こうした食べ物を屋外に残さない習慣を地域で続けることで、クマの出没を抑えられます。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマを呼ぶ主な要因は人里の<strong>「餌場」</strong>。柿・栗・生ゴミ・ペットフードの放置が招く。

@@ -31,19 +31,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 大量出没の年は、年間出没件数の <strong>約 6 割</strong> が秋（9〜11月）に集中します。
-        2025 年秋は全国で <strong>24,609 件</strong>（くまウォッチ集計）と歴史的大量年でした。
-        2026 年秋がどう転ぶかは <strong>ブナ・ミズナラの結実</strong> に大きく左右されますが、
-        春の進行を見るかぎり「平年並み〜やや高め」の備えを推奨します。
-      </p>
       <p className="text-sm text-stone-500">
         ※ この記事は 2026 年 5 月時点のくまウォッチ集計にもとづく<strong>見通し（予報）</strong>で、結果を保証するものではありません。件数はその後の取り込み元の追加により、現在の集計値とは異なります。
         追記（2026 年 10 月）: 林野庁東北森林管理局の調査（10 月 6 日発表）では、2026 年秋のブナの結実は青森県・秋田県が並作、岩手県・宮城県・山形県が豊作でした。
       </p>
 
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             大量出没の年は<strong>年間出没の約6割が秋（9〜11月）に集中</strong>する。

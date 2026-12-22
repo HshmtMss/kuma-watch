@@ -30,16 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 2024 年 4 月、環境省はクマ（四国の個体群を除く）を<strong>「指定管理鳥獣」</strong>
-        に追加しました。これにより、イノシシ・ニホンジカと同様に国の交付金で捕獲や生息調査を進められるようになりました。
-        さらに 2025 年 9 月には改正鳥獣保護管理法が施行され、市町村長の判断で市街地での<strong>「緊急銃猟」</strong>が
-        できるようになるなど、現場の運用が大きく変わっています。
-        本記事は改正の経緯・具体的な変化・残された議論を、自治体担当者・一般読者の双方に向けて整理します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>2024年4月、環境省がクマ（四国を除く）を「指定管理鳥獣」に追加</strong>。

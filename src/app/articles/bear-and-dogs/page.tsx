@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 犬の役割は 3 種類に整理できます。
-        <strong>家庭の番犬</strong>は「警報装置」、<strong>熊狩り猟犬</strong>は「狩猟補助」、
-        <strong>ベアドッグ</strong>は「追払い専門」。
-        家庭飼育で安全に効果を得たいなら、犬を「攻撃手段」ではなく「早期警報装置」として扱うのが現実解です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             犬の役割は3種類。<strong>家庭犬=警報装置／猟犬=狩猟補助／ベアドッグ=追払い専門</strong>。

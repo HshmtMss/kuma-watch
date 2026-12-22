@@ -30,14 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 4〜6 月のクマは冬眠明けで食べ物が乏しい時期にあり、生まれたばかりの子を連れた母グマは<strong>特に警戒心が強く</strong>なります。
-        雪解け直後の山菜採り・新緑登山では、薮を見通せず母子グマの存在に気づかないまま接近してしまう事故が起きやすくなります。
-        単独行を避け、音を出して歩き、子グマを見たらすぐにその場を離れるのが鉄則です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             <strong>4〜6月は冬眠明け</strong>。子連れの母グマは特に警戒心が強い。

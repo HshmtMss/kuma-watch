@@ -30,15 +30,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: クマよけグッズは <strong>4 つの軸</strong>で評価するのが現実的です。
-        ①ケース別の有効性、②学術的エビデンスの強さ、③コスト対効果、④誤用リスク。
-        本記事はスプレー・鈴・ホーン・ラジオ・ライト・電気柵・忌避剤を横断比較し、
-        「何にいくら投資するか」の判断材料を提供します。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
             クマよけグッズは<strong>有効性・エビデンス・コスト・誤用リスクの4軸</strong>で選ぶ。

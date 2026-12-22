@@ -31,18 +31,11 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ArticleShell meta={meta}>
-      <p className="lead">
-        <strong>結論</strong>: 「関東はクマがいない」は誤解。
-        <strong>奥多摩・丹沢・秩父・尾瀬・日光・甲信</strong>には常時生息しており、
-        <strong>高尾山</strong>でも目撃情報があります。
-        首都圏から気軽に行ける山も、クマの生息地だという認識が必要です。
-      </p>
-
       <KeyPoints
-        label="3行でわかる"
+        label="この記事のポイント"
         items={[
           <>
-            <strong>「関東はクマがいない」は誤解</strong>。奥多摩・丹沢・秩父・日光などに常時生息。
+            <strong>「関東はクマがいない」は誤解</strong>。奥多摩・丹沢・秩父・尾瀬・日光・甲信に常時生息。
           </>,
           <>
             <strong>高尾山でも目撃情報</strong>がある。
