@@ -1,0 +1,198 @@
+/**
+ * 鳥獣被害防止計画の抽出データ (JSON) を自動チェックし、通ったものを
+ * src/data/damage-plans/<都道府県コード>.json に書き出す。
+ *
+ * チェック内容:
+ *   1. 数値の原本照合: JSON の数値がすべて計画書 PDF のテキスト (pdftotext -layout) に
+ *      現れるか。現れない数値はエラー (読み違い・換算ミス・創作の検出)。
+ *      ha→a 等の換算を extractNotes に書いた数値は、換算前の値でも照合する。
+ *   2. 合計の整合: 動物別の被害額の和と、原本の合計行が合うか (合わなければ警告)。
+ *   3. 推移の整合: 推移の最新年度の値と、被害の現状の値が合うか (警告)。
+ *   4. 出典: sourceUrl が自治体・官公庁のドメインか (エラー)。
+ *   5. ページ番号: 数値を出す項目に page があるか (警告)。
+ *
+ * エラー 0 件のものだけ verified: true として書き出す。警告は人が原本で確認する。
+ *
+ * 実行:
+ *   npx tsx scripts/check-damage-plans.ts --json=<dir> --txt=<dir> --pref=31 [--write]
+ *   (<dir>/<cityCode>.json と <txtdir>/<cityCode>.txt を突き合わせる)
+ */
+import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
+import { join } from "node:path";
+import type { DamagePlan } from "../src/lib/damage-plans";
+
+const args = new Map<string, string>();
+for (const a of process.argv.slice(2)) {
+  const m = /^--([^=]+)(?:=(.*))?$/.exec(a);
+  if (m) args.set(m[1], m[2] ?? "true");
+}
+const JSON_DIR = args.get("json");
+const TXT_DIR = args.get("txt") ?? JSON_DIR;
+const PREF = args.get("pref");
+const WRITE = args.has("write");
+if (!JSON_DIR || !PREF) {
+  console.error("使い方: npx tsx scripts/check-damage-plans.ts --json=DIR --txt=DIR --pref=31 [--write]");
+  process.exit(1);
+}
+
+const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
+// 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp"]);
+
+/** PDF テキストを数字照合用に正規化 (全角→半角, カンマ・空白除去は数字の中だけ)。 */
+function normalizeText(t: string): string {
+  return t
+    .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/[，,]/g, "")
+    .replace(/．/g, ".")
+    // pdftotext が小数点の前に空白を入れることがある (「252 .3a」)
+    .replace(/([0-9])\s+\.([0-9])/g, "$1.$2");
+}
+
+function numberAppears(text: string, n: number): boolean {
+  const s = String(n);
+  // 前後が数字・小数点でない位置に現れるか (12 が 123 の一部として当たらないように)
+  const re = new RegExp(`(^|[^0-9.])${s.replace(".", "\\.")}(?![0-9]|\\.[0-9])`);
+  if (re.test(text)) return true;
+  // 小数を含む原本 (例 3.86ha → 386a 換算) は呼び出し側で別候補を渡す
+  return false;
+}
+
+type Issue = { level: "error" | "warn"; msg: string };
+
+function check(plan: DamagePlan, text: string | null): Issue[] {
+  const out: Issue[] = [];
+  if (plan.status === "not_found") return out;
+
+  if (!plan.sourceUrl) out.push({ level: "error", msg: "sourceUrl がない" });
+  else {
+    try {
+      const host = new URL(plan.sourceUrl).hostname;
+      if (!OFFICIAL_HOST.test(host) && !OFFICIAL_HOST_EXTRA.has(host))
+        out.push({ level: "error", msg: `sourceUrl が官公庁ドメインでない: ${host}` });
+    } catch {
+      out.push({ level: "error", msg: "sourceUrl が URL として読めない" });
+    }
+  }
+
+  if (!text) {
+    out.push({ level: "error", msg: "原本テキストがなく数値を照合できない" });
+    return out;
+  }
+  const norm = normalizeText(text);
+  const converted = /換算/.test(plan.extractNotes ?? "");
+
+  const nums: { label: string; v: number; kind: "amount" | "area" | "other" }[] = [];
+  const d = plan.damage;
+  if (d) {
+    for (const r of d.rows) {
+      if (r.amountK != null) nums.push({ label: `被害額 ${r.species}`, v: r.amountK, kind: "amount" });
+      if (r.areaA != null) nums.push({ label: `被害面積 ${r.species}`, v: r.areaA, kind: "area" });
+      if (r.page == null && d.page == null) out.push({ level: "warn", msg: `page なし: ${r.species}` });
+    }
+    if (d.totalAmountK != null) nums.push({ label: "被害額 合計", v: d.totalAmountK, kind: "amount" });
+    if (d.totalAreaA != null) nums.push({ label: "被害面積 合計", v: d.totalAreaA, kind: "area" });
+
+    // 合計の整合
+    const amounts = d.rows.map((r) => r.amountK).filter((v): v is number => v != null);
+    if (d.totalAmountK != null && amounts.length > 0) {
+      const sum = amounts.reduce((a, b) => a + b, 0);
+      if (Math.abs(sum - d.totalAmountK) > amounts.length)
+        out.push({ level: "warn", msg: `動物別の和 ${sum} と合計 ${d.totalAmountK} が合わない` });
+    }
+  }
+  for (const t of plan.trend) {
+    for (const p of t.points) {
+      if (p.amountK != null) nums.push({ label: `推移 ${t.species} ${p.year} 金額`, v: p.amountK, kind: "amount" });
+      if (p.areaA != null) nums.push({ label: `推移 ${t.species} ${p.year} 面積`, v: p.areaA, kind: "area" });
+    }
+    if (t.page == null) out.push({ level: "warn", msg: `page なし: 推移 ${t.species}` });
+  }
+  for (const t of plan.targets) {
+    if (t.current != null) nums.push({ label: `目標 ${t.scope}${t.indicator} 現状`, v: t.current, kind: t.unit === "a" ? "area" : t.unit === "千円" ? "amount" : "other" });
+    if (t.target != null) nums.push({ label: `目標 ${t.scope}${t.indicator} 目標`, v: t.target, kind: t.unit === "a" ? "area" : t.unit === "千円" ? "amount" : "other" });
+    if (t.page == null) out.push({ level: "warn", msg: `page なし: 目標 ${t.scope}${t.indicator}` });
+  }
+  for (const c of plan.capturePlan) {
+    for (const p of c.points) {
+      if (p.heads != null) nums.push({ label: `捕獲計画 ${c.species} ${p.year}`, v: p.heads, kind: "other" });
+    }
+  }
+
+  for (const n of nums) {
+    if (numberAppears(norm, n.v)) continue;
+    // 換算を申告している場合は換算前の候補でも照合する
+    if (converted) {
+      const cands =
+        n.kind === "area"
+          ? [n.v / 100, n.v / 10] // ha, 10a 単位
+          : n.kind === "amount"
+            ? [n.v * 1000, n.v / 10] // 円, 万円
+            : [];
+      if (cands.some((c) => numberAppears(norm, Number(c.toFixed(4)))))
+        continue;
+    }
+    out.push({ level: "error", msg: `原本に見つからない数値: ${n.label} = ${n.v}` });
+  }
+
+  // 推移の最新値と現状の整合 (同じ年度を指しているはずのもの)
+  if (d?.year) {
+    const yr = d.year.match(/[0-9０-９]+/)?.[0];
+    for (const t of plan.trend) {
+      const row = t.species === "全体" ? d.totalAmountK : speciesAmount(d.rows, t.species);
+      const pt = t.points.find((p) => yr && normalizeText(p.year).includes(normalizeText(yr)));
+      if (row != null && pt?.amountK != null && row !== pt.amountK)
+        out.push({ level: "warn", msg: `推移 ${t.species} ${pt.year} ${pt.amountK} と現状 ${row} が違う` });
+    }
+  }
+  // 軽減目標の現状値と被害の現状表の食い違い (同じ年度・同じ動物)
+  if (d?.year) {
+    for (const t of plan.targets) {
+      if (t.indicator !== "被害金額" || t.current == null) continue;
+      if (t.currentYear && normalizeText(t.currentYear) !== normalizeText(d.year)) continue;
+      const row = t.scope === "全体" ? d.totalAmountK : speciesAmount(d.rows, t.scope);
+      if (row != null && row !== t.current)
+        out.push({ level: "warn", msg: `目標表の現状 ${t.scope} ${t.current} と被害の現状 ${row} が違う` });
+    }
+  }
+  return out;
+}
+
+/** 同じ動物の行 (作物別に複数行あることがある) の被害額の和。行が無ければ null。 */
+function speciesAmount(rows: DamagePlan["damage"] extends infer D ? D extends { rows: infer R } ? R : never : never, species: string): number | null {
+  const hit = rows.filter((r) => r.species === species && r.amountK != null);
+  if (hit.length === 0) return null;
+  return hit.reduce((a, r) => a + (r.amountK ?? 0), 0);
+}
+
+const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
+const files = readdirSync(JSON_DIR).filter((f) => f.endsWith(".json") && f.startsWith(PREF));
+const results: DamagePlan[] = [];
+let errorCount = 0;
+for (const f of files.sort()) {
+  const plan = JSON.parse(readFileSync(join(JSON_DIR, f), "utf8")) as DamagePlan;
+  const txtPath = join(TXT_DIR!, `${plan.cityCode}.txt`);
+  const text = existsSync(txtPath) ? readFileSync(txtPath, "utf8") : null;
+  const issues = check(plan, text);
+  const errs = issues.filter((i) => i.level === "error");
+  errorCount += errs.length;
+  const mark = plan.status === "not_found" ? "－" : errs.length ? "NG" : "OK";
+  console.log(`${mark} ${plan.cityCode} ${plan.muni} (${plan.status})`);
+  for (const i of issues) console.log(`    ${i.level === "error" ? "✗" : "△"} ${i.msg}`);
+  // 既存の verified (人の確認済み) は引き継ぎ、エラーがあれば外す。
+  // 計画書の中で表どうしの数字が食い違うものは、画面に注記を出す。
+  const hasDiscrepancy = issues.some((i) => i.level === "warn" && /が違う|合わない/.test(i.msg));
+  results.push({
+    ...plan,
+    hasDiscrepancy,
+    verified: plan.status !== "not_found" && errs.length === 0,
+    checkedAt: errs.length === 0 ? (plan.checkedAt ?? today) : undefined,
+  });
+}
+console.log(`\n${files.length} 件 / エラー ${errorCount} 件`);
+
+if (WRITE) {
+  const out = join(process.cwd(), "src", "data", "damage-plans", `${PREF}.json`);
+  writeFileSync(out, JSON.stringify(results, null, 2) + "\n");
+  console.log(`書き出し: ${out} (verified ${results.filter((r) => r.verified).length} 件)`);
+}

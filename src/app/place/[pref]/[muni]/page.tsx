@@ -36,6 +36,9 @@ import NotifyBlock from "@/components/NotifyBlock";
 import BearGearAffiliate from "@/components/BearGearAffiliate";
 import GovContactCta from "@/components/GovContactCta";
 import { isGovCtaReleased } from "@/lib/gov-cta-flag";
+import DamagePlanPanel from "@/components/DamagePlanPanel";
+import { getDamagePlan } from "@/lib/damage-plans";
+import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 import OenCard from "@/components/OenCard";
 import { isPushReleased } from "@/lib/push-flag";
 
@@ -258,6 +261,12 @@ export default async function MuniPage({ params }: Props) {
   if (!masterEntry && !seirei) notFound();
 
   const cellFromIndex = await getPlaceCell(pref, muni);
+
+  // 鳥獣被害防止計画の要点 (原本と照合済みのものだけ)。パネルを出す時は
+  // 担当者向けの案内をパネル内に含めるので、GovContactCta は重ねて出さない。
+  const damagePlan = isDamagePlanReleased()
+    ? getDamagePlan(masterEntry?.cityCode)
+    : null;
 
   // データ取得対象の city 一覧。政令市の親は配下の区を合算する。
   const dataCities = seirei ? seirei.wards : [muni];
@@ -1030,6 +1039,16 @@ export default async function MuniPage({ params }: Props) {
         </div>
       </details>
 
+      {/* 野生動物による農作物被害 — その自治体が公表している鳥獣被害防止計画の要点。
+          原本の数字のまま出し、地区別の分析は相談へ案内する。フラグで段階公開。 */}
+      {damagePlan && (
+        <DamagePlanPanel
+          plan={damagePlan}
+          muni={muni}
+          bearCount365d={cell.count365d}
+        />
+      )}
+
       {/* 自治体公式情報 — Claude エージェントが収集した自治体公式 HP /
           クマ情報ページへのリンク。 muni-official-links.ts に未収録の自治体は
           ブロック自体を非表示にする (false 表示より「項目自体なし」が誠実)。 */}
@@ -1085,7 +1104,9 @@ export default async function MuniPage({ params }: Props) {
       {/* 自治体ご担当者の方へ (法人ページ /for-gov への導線)。公式情報の直後に置き、
           「うちの情報は合っているか」という担当者の関心の流れに乗せる。
           住民向けの内容ではないので控えめな体裁にし、フラグで段階公開する。 */}
-      {isGovCtaReleased() && <GovContactCta pref={pref} muni={muni} />}
+      {isGovCtaReleased() && !damagePlan && (
+        <GovContactCta pref={pref} muni={muni} />
+      )}
 
       <h2>登山・キャンプの注意点</h2>
       <p>
