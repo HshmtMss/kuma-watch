@@ -51,8 +51,10 @@ function normalizeText(t: string): string {
 
 function numberAppears(text: string, n: number): boolean {
   const s = String(n);
-  // 前後が数字・小数点でない位置に現れるか (12 が 123 の一部として当たらないように)
-  const re = new RegExp(`(^|[^0-9.])${s.replace(".", "\\.")}(?![0-9]|\\.[0-9])`);
+  // 前後が数字・小数点でない位置に現れるか (12 が 123 の一部として当たらないように)。
+  // 原本は「28.0」「7.060」のように末尾に 0 を付けることがあるので、それも同じ値とみなす。
+  const tail = s.includes(".") ? "0*" : "(?:\\.0+)?";
+  const re = new RegExp(`(^|[^0-9.])${s.replace(".", "\\.")}${tail}(?![0-9]|\\.[0-9])`);
   if (re.test(text)) return true;
   // 小数を含む原本 (例 3.86ha → 386a 換算) は呼び出し側で別候補を渡す
   return false;
@@ -80,7 +82,12 @@ function check(plan: DamagePlan, text: string | null): Issue[] {
     return out;
   }
   const norm = normalizeText(text);
-  const converted = /換算/.test(plan.extractNotes ?? "");
+  // pdftotext が字間に空白を入れる PDF がある (「1 , 0 0 0羽」)。1 桁ずつ空白で
+  // 区切られた並びだけを詰めた版を、見つからなかった時の照合に使う。
+  const normTight = normalizeText(
+    text.replace(/(?<![0-9])([0-9])(?:[ \t]*[,，]?[ \t]+[0-9](?![0-9]))+/g, (m) => m.replace(/[\s,，]/g, "")),
+  );
+  const converted = /換算|ha ?(→|から|を) ?a|円 ?(→|から|を) ?千円|に直/.test(plan.extractNotes ?? "");
 
   const nums: { label: string; v: number; kind: "amount" | "area" | "other" }[] = [];
   const d = plan.damage;
@@ -120,7 +127,9 @@ function check(plan: DamagePlan, text: string | null): Issue[] {
   }
 
   for (const n of nums) {
-    if (numberAppears(norm, n.v)) continue;
+    // 0 は「被害なし」「－」などの書き方があり、数字として照合できない
+    if (n.v === 0) continue;
+    if (numberAppears(norm, n.v) || numberAppears(normTight, n.v)) continue;
     // 換算を申告している場合は換算前の候補でも照合する
     if (converted) {
       const cands =

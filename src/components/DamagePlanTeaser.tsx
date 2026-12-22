@@ -36,7 +36,10 @@ export default function DamagePlanTeaser({
         {muni}の鳥獣被害防止計画によると、
         {d?.year ? `${d.year}の` : ""}農作物の被害
         {d?.totalAmountK != null ? `は合計 ${formatAmountK(d.totalAmountK)}で、` : "が"}
-        多いのは{top.map((t) => t.species).join("・")}です。
+        多いのは
+        {/* 計画書には「ニホンジカ、カモシカ」のようなまとめた行がある。行の中は「・」、
+            行どうしは「、」で区切って、何種の話か読み違えないようにする。 */}
+        {top.map((t) => t.species.replace(/[、,，]/g, "・")).join("、")}です。
       </p>
       <ul className="mt-3 space-y-1.5">
         {top.map((t) => (

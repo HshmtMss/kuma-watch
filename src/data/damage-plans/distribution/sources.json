@@ -1,0 +1,22 @@
+[
+ {
+  "title": "自然環境保全基礎調査 動物分布調査 第6回（2000-2003）哺乳類 分布CSV（環境省生物多様性センター）",
+  "url": "https://www.biodic.go.jp/shapedata/do/do06.zip"
+ },
+ {
+  "title": "基礎調査1980 ニホンジカ全国分布メッシュ（第2回 1978-79、環境ジオポータル）",
+  "url": "https://geoportal.env.go.jp/datasets/3d9ba23e19d7468899663cdbdeb27aa4_0/about"
+ },
+ {
+  "title": "基礎調査1980 クマ類全国分布メッシュ（第2回 1978-79、環境ジオポータル）",
+  "url": "https://geoportal.env.go.jp/datasets/456eb9b2e5484857b2865bafd5c83548_0/about"
+ },
+ {
+  "title": "要注意鳥獣（クマ等）生息分布調査 クマ類分布メッシュ（平成22〜29年度の情報、2019年公表、環境省生物多様性センター）",
+  "url": "https://www.biodic.go.jp/shapedata/yo4.zip"
+ },
+ {
+  "title": "国土数値情報 行政区域データ N03（2024年1月1日時点、国土交通省）",
+  "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html"
+ }
+]

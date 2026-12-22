@@ -14,8 +14,11 @@
  *
  * データは src/data/damage-plans/<都道府県コード>.json に都道府県ごとに置く。
  */
+import iwate from "@/data/damage-plans/03.json";
+import akita from "@/data/damage-plans/05.json";
 import tottori from "@/data/damage-plans/31.json";
-import dist31201 from "@/data/damage-plans/distribution/31201.json";
+import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
+import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
 import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
 
 export type DamageRow = {
@@ -79,7 +82,12 @@ export type DamagePlan = {
   checkedAt?: string;
 };
 
-const ALL: DamagePlan[] = [...(tottori as DamagePlan[])];
+// 都道府県を足すときは、ここに import を 1 行足す。
+const ALL: DamagePlan[] = [
+  ...(iwate as DamagePlan[]),
+  ...(akita as DamagePlan[]),
+  ...(tottori as DamagePlan[]),
+];
 
 const BY_CODE = new Map(ALL.map((p) => [p.cityCode, p]));
 
@@ -128,8 +136,23 @@ export type Distribution = {
   maps: Record<string, string>;
 };
 
+// 地図画像を用意してある市町村 (public/damage-plans/maps/)。
+const DISTRIBUTION_MAPS: Record<string, Record<string, string>> = {
+  "31201": {
+    ニホンジカ: "/damage-plans/maps/31201-deer.png",
+    ツキノワグマ: "/damage-plans/maps/31201-bear.png",
+  },
+};
+
 const DISTRIBUTIONS = new Map<string, Distribution>(
-  [dist31201 as Distribution].map((d) => [d.cityCode, d]),
+  DISTRIBUTION_ROWS.map((d) => [
+    d.cityCode,
+    {
+      ...d,
+      sources: DISTRIBUTION_SOURCES as { title: string; url: string }[],
+      maps: DISTRIBUTION_MAPS[d.cityCode] ?? {},
+    },
+  ]),
 );
 
 export function getDistribution(cityCode: string | undefined): Distribution | null {
