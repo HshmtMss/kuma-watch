@@ -48,7 +48,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.kawagoe.saitama.jp/ トップ、農業カテゴリ https://www.city.kawagoe.saitama.jp/kurashi/nogyo/index.html と配下(川越市の農業・市民農園等)、よくある質問(農業)。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=city.kawagoe.saitama.jp で「川越市 鳥獣被害防止計画」1回。アライグマ注意喚起・農業振興計画等のみ。農業に関する計画一覧(https://www.city.kawagoe.saitama.jp/sangyo/noringyo/1012392/1012395/index.html)にも掲載なし。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.kawagoe.saitama.jp/ トップ、農業カテゴリ https://www.city.kawagoe.saitama.jp/kurashi/nogyo/index.html と配下(川越市の農業・市民農園等)、よくある質問(農業)。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -1463,7 +1463,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.honjo.lg.jp/sitemap.html、農業・林業 https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/nogyo_ringyo/index.html、農政課の各種計画・制度 https://www.city.honjo.lg.jp/soshiki/keizaikankyo/nousei/keikaku/ (多面的機能・地域計画等のみ)。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=city.honjo.lg.jp で「本庄市 鳥獣被害防止計画」「本庄市鳥獣被害防止計画 対象鳥獣」の2回。電気柵の案内・クマ注意喚起・環境基本計画等のみで計画本文は見つからず。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.honjo.lg.jp/sitemap.html、農業・林業 https://www.city.honjo.lg.jp/shigoto_sangyo/sangyoshinko/nogyo_ringyo/index.html、農政課の各種計画・制度 https://www.city.honjo.lg.jp/soshiki/keizaikankyo/nousei/keikaku/ (多面的機能・地域計画等のみ)。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -1920,28 +1920,390 @@
   {
     "cityCode": "11216",
     "muni": "羽生市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "羽生市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.hanyu.lg.jp/docs/2026051900036/file_contents/file_20265225113043_1.pdf",
+    "sourcePage": "https://www.city.hanyu.lg.jp/docs/2026051900036",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "アライグマ",
+      "ハクビシン",
+      "タヌキ",
+      "イノシシ",
+      "カラス",
+      "ドバト（カワラバト）",
+      "ヒヨドリ",
+      "ムクドリ",
+      "スズメ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
-      "totalAmountK": null,
-      "totalAreaA": null,
-      "page": null
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "アライグマ",
+          "crops": "果樹・野菜・その他",
+          "areaA": 42,
+          "amountK": 2115,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜",
+          "areaA": 1,
+          "amountK": 31,
+          "page": 2
+        },
+        {
+          "species": "タヌキ",
+          "crops": "水稲・果樹",
+          "areaA": 7,
+          "amountK": 170,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲・野菜・果樹・豆類（今後被害が懸念される）",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "水稲・麦類",
+          "areaA": 70,
+          "amountK": 644,
+          "page": 2
+        },
+        {
+          "species": "ドバト（カワラバト）",
+          "crops": "水稲・野菜・果樹・豆類（今後被害が懸念される）",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ヒヨドリ",
+          "crops": "水稲・野菜・果樹・豆類（今後被害が懸念される）",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ムクドリ",
+          "crops": "水稲・野菜・果樹・豆類（今後被害が懸念される）",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "スズメ",
+          "crops": "水稲・野菜・果樹・豆類（今後被害が懸念される）",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 2960,
+      "totalAreaA": 120,
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.hanyu.lg.jp/sitemap.html、自然・鳥獣 https://www.city.hanyu.lg.jp/categories/bunya/kurashi/kankyo/nature/ 、産業・労働カテゴリ。",
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 2960,
+        "currentYear": "令和６年度",
+        "target": 2902,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 2
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 120,
+        "currentYear": "令和６年度",
+        "target": 113.8,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 2
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害金額",
+        "current": 2115,
+        "currentYear": "令和６年度",
+        "target": 2100,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 2
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害面積",
+        "current": 42,
+        "currentYear": "令和６年度",
+        "target": 40,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 2
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 31,
+        "currentYear": "令和６年度",
+        "target": 30,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 2
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和６年度",
+        "target": 0.8,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 2
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害金額",
+        "current": 170,
+        "currentYear": "令和６年度",
+        "target": 160,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 2
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害面積",
+        "current": 7,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 2
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": 644,
+        "currentYear": "令和６年度",
+        "target": 612,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 2
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": 70,
+        "currentYear": "令和６年度",
+        "target": 68,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 2
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "アライグマ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": null
+          },
+          {
+            "year": "令和９年度",
+            "heads": null
+          },
+          {
+            "year": "令和１０年度",
+            "heads": null
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 40
+          },
+          {
+            "year": "令和９年度",
+            "heads": 40
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 40
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 60
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 1
+          },
+          {
+            "year": "令和９年度",
+            "heads": 1
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 1
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 300
+          },
+          {
+            "year": "令和９年度",
+            "heads": 300
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 300
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "ドバト",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 700
+          },
+          {
+            "year": "令和９年度",
+            "heads": 700
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 700
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ヒヨドリ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 30
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ムクドリ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 30
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "スズメ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 30
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "市全域で被害報告があり、特にアライグマが多い。耕作放棄地や空き家が隠れ場所になっている。",
+        "page": 2
+      },
+      {
+        "species": "全体",
+        "note": "カラスによる水稲、アライグマによるきゅうり・スイカ等の野菜や柿等への被害が多い。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "被害の数・地域が広がっており、箱わなと従事者の確保が必要",
+        "page": 3
+      },
+      {
+        "note": "有害鳥獣駆除の実施区域が局所的で年1回のため効果が限られる",
+        "page": 3
+      },
+      {
+        "note": "被害の無い区域もあり、地域全体に現状や対策が浸透していない",
+        "page": 3
+      }
+    ],
+    "extractNotes": "被害の現状表(p2)に合計行は無く、total は軽減目標表(p2)の合計行(2,960千円・120a)を採用(各鳥獣の行の値と一致)。面積は原文がa。数値のない鳥獣(今後被害が懸念される)は null。アライグマの捕獲計画数は原文「全頭」のため heads は null。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -3667,28 +4029,225 @@
   {
     "cityCode": "11242",
     "muni": "日高市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "日高市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.hidaka.lg.jp/material/files/group/14/2025-2027boushikeikaku.pdf",
+    "sourcePage": "https://www.city.hidaka.lg.jp/soshiki/shiminseikatsu/sangyoshinko/nosei/kanko/nogyo/boujyo/6151.html",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "ハクビシン",
+      "アライグマ",
+      "ニホンザル",
+      "カラス",
+      "カワウ",
+      "クマ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "野菜、果樹、水稲",
+          "areaA": 8,
+          "amountK": 183,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜、果樹、樹木",
+          "areaA": 1,
+          "amountK": 5,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹、野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": "果樹、野菜",
+          "areaA": 1,
+          "amountK": 98,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "果樹、野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "果樹、野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "魚類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "クマ",
+          "crops": "果樹 魚類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.city.hidaka.lg.jp/saitomap.html、産業振興課 農政担当 https://www.city.hidaka.lg.jp/soshiki/shiminseikatsu/sangyoshinko/nosei/index.html と配下(情報公開・観光環境)。",
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 183,
+        "currentYear": "６年度",
+        "target": 150,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 8,
+        "currentYear": "６年度",
+        "target": 7,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 5,
+        "currentYear": "６年度",
+        "target": 4,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "６年度",
+        "target": 0.9,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害金額",
+        "current": 98,
+        "currentYear": "６年度",
+        "target": 90,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "６年度",
+        "target": 0.9,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 60
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 30
+          }
+        ],
+        "page": 4
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "農作物被害は減少傾向だが市内全域で通年発生。イノシシ・シカ・ハクビシン・アライグマが中心。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "イノシシは住宅地周辺にも出没している。",
+        "page": 2
+      },
+      {
+        "species": "クマ",
+        "note": "令和7年に山間で痕跡が確認された。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "委託先の猟友会員の高齢化が進み、新規会員の確保・育成が急務",
+        "page": 3
+      },
+      {
+        "note": "アライグマは捕獲数が増えているが個体数の減少に至っていない",
+        "page": 3
+      },
+      {
+        "note": "未対策の農作物への被害が続いている",
+        "page": 3
+      },
+      {
+        "note": "鳥獣の行動範囲が広がり、未発生地域でも被害が出ている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "被害の現状(p2)は面積がha表記のため ha→a換算(0.08ha=8a等)。「―」は null。合計行なし。軽減目標表(p2-3)は面積をa表記。ハクビシン・アライグマ・ニホンザル・カラス・カワウ・クマの捕獲計画は「全頭」「必要最小限」のため capturePlan に入れていない。PDFファイル名は2025-2027だが本文の計画期間は令和８年度～令和１０年度。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -3829,28 +4388,223 @@
   {
     "cityCode": "11326",
     "muni": "毛呂山町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "毛呂山町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.moroyama.saitama.jp/material/files/group/19/tyoujuuhigaibousikeikaku.pdf",
+    "sourcePage": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/sangyoshinkoka/6/tyoujyuuhigai/2772.html",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "アライグマ",
+      "ハクビシン",
+      "カワウ",
+      "クマ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "野菜・稲・いも類",
+          "areaA": 38,
+          "amountK": 493,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "樹木・果樹",
+          "areaA": 2,
+          "amountK": 135,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": "いも類・果樹",
+          "areaA": 18,
+          "amountK": 420,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜・果樹",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "魚類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "クマ",
+          "crops": "果樹",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.moroyama.saitama.jp/gyoseisite/sitemap.html、農業・林業 https://www.town.moroyama.saitama.jp/gyoseisite/sangyo_business/sangyoshinko/6/index.html と農業者向け・事業者向け一覧(有害鳥獣防除対策事業補助金のページはある)。",
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 493,
+        "currentYear": "令和６年度",
+        "target": 400,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 38,
+        "currentYear": "令和６年度",
+        "target": 35,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 135,
+        "currentYear": "令和６年度",
+        "target": 130,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和６年度",
+        "target": 1,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害金額",
+        "current": 420,
+        "currentYear": "令和６年度",
+        "target": 400,
+        "targetYear": "１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害面積",
+        "current": 18,
+        "currentYear": "令和６年度",
+        "target": 17,
+        "targetYear": "１０年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "８年度",
+            "heads": 50
+          },
+          {
+            "year": "９年度",
+            "heads": 50
+          },
+          {
+            "year": "１０年度",
+            "heads": 50
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "８年度",
+            "heads": 80
+          },
+          {
+            "year": "９年度",
+            "heads": 80
+          },
+          {
+            "year": "１０年度",
+            "heads": 80
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "８年度",
+            "heads": 20
+          },
+          {
+            "year": "９年度",
+            "heads": 20
+          },
+          {
+            "year": "１０年度",
+            "heads": 20
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "イノシシとアライグマの被害が多い。イノシシは中山間地に加え平地や市街地付近でも被害報告が増えた。",
+        "page": 2
+      },
+      {
+        "species": "アライグマ",
+        "note": "アライグマの被害は町内全域で、ハクビシンとの複合的な被害と考えられる。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "中山間地域で樹木被害、ゆず・ミカン等の果樹被害も報告されている。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "猟友会員の高齢化・後継者不足で将来の従事者不足が懸念される",
+        "page": 3
+      },
+      {
+        "note": "アライグマは捕獲数が増えているが生息数に追いついていない",
+        "page": 3
+      },
+      {
+        "note": "人員不足で防護柵の効果的な使い方を周知できていない",
+        "page": 3
+      }
+    ],
+    "extractNotes": "被害の現状(p2)は面積a・金額千円。「不明」「-」は null。合計行なし。アライグマ(全頭)・カワウ(必要最小限)の捕獲計画は数値でないため capturePlan に入れていない。捕獲計画の年度表記は原文「８年度」等。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -4137,7 +4891,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.namegawa.saitama.jp/sitemap.html、産業振興課 https://www.town.namegawa.saitama.jp/soshikikarasagasu/sangyoshinkoka/index.html の産業振興・安全安心・観光自然公園一覧。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.namegawa.saitama.jp で「滑川町 鳥獣被害防止計画」1回。国土強靱化計画・環境基本計画・回覧一覧のみで計画本文は見つからず。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.namegawa.saitama.jp/sitemap.html、産業振興課 https://www.town.namegawa.saitama.jp/soshikikarasagasu/sangyoshinkoka/index.html の産業振興・安全安心・観光自然公園一覧。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -4164,7 +4918,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.ranzan.saitama.jp/sitemap.html、農林業・農業カテゴリ https://www.town.ranzan.saitama.jp/category/5-6-2-0-0-0-0-0-0-0.html (鳥獣被害防止対策講演会のお知らせのみ)。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.ranzan.saitama.jp で「嵐山町 鳥獣被害防止計画」「被害防止計画 鳥獣 嵐山町 対象鳥獣」の2回。森林整備計画・環境基本計画・議会会議録のみで計画本文は見つからず。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.ranzan.saitama.jp/sitemap.html、農林業・農業カテゴリ https://www.town.ranzan.saitama.jp/category/5-6-2-0-0-0-0-0-0-0.html (鳥獣被害防止対策講演会のお知らせのみ)。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -4530,7 +5284,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.hatoyama.saitama.jp/sitemap.php、農業 https://www.town.hatoyama.saitama.jp/jigyousha/nougyou/ とお知らせ一覧。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.hatoyama.saitama.jp で「鳩山町 鳥獣被害防止計画」1回。有害鳥獣捕獲事業の案内・議会だより(協議会設置)のみで計画本文は見つからず。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.hatoyama.saitama.jp/sitemap.php、農業 https://www.town.hatoyama.saitama.jp/jigyousha/nougyou/ とお知らせ一覧。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -5931,7 +6685,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: サイト内検索 https://www.town.nagatoro.saitama.jp/?s=鳥獣被害防止計画 ・?s=被害防止 ・?s=鳥獣 (有害鳥獣の捕獲要望・防護柵補助金・研修会のページのみ)、サイトマップ。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.nagatoro.saitama.jp で「長瀞町 鳥獣被害防止計画」1回。捕獲要望ページ・森林整備計画・議会会議録(3年ごとに計画を策定と答弁)のみで計画本文は見つからず。2回目の検索は上限で未実施。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: サイト内検索 https://www.town.nagatoro.saitama.jp/?s=鳥獣被害防止計画 ・?s=被害防止 ・?s=鳥獣 (有害鳥獣の捕獲要望・防護柵補助金・研修会のページのみ)、サイトマップ。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -6464,28 +7218,343 @@
   {
     "cityCode": "11369",
     "muni": "東秩父村",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "東秩父村鳥獣被害防止計画",
+    "sourceUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/life/7102_47796_misc.pdf",
+    "sourcePage": "https://www.vill.higashichichibu.saitama.jp/soshiki/06/higaiboushi.html",
+    "createdFY": "令和６年度（計画一部変更：令和７年度）",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "アライグマ",
+      "ハクビシン",
+      "ニホンザル",
+      "ヒヨドリ",
+      "カワウ",
+      "ツキノワグマ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "稲、イモ類、野菜",
+          "areaA": 19,
+          "amountK": 79,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜、工芸作物",
+          "areaA": 4,
+          "amountK": 185,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": "果樹、野菜",
+          "areaA": 2,
+          "amountK": 112,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹、野菜",
+          "areaA": 1,
+          "amountK": 59,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ヒヨドリ",
+          "crops": "",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "イワナ、ヤマメ",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.vill.higashichichibu.saitama.jp/sitemap.html、農林業振興 https://www.vill.higashichichibu.saitama.jp/life/3/21/73/、産業観光課 https://www.vill.higashichichibu.saitama.jp/soshiki/06/。",
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 79,
+        "currentYear": "令和５年度",
+        "target": 70,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 19,
+        "currentYear": "令和５年度",
+        "target": 18.5,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 185,
+        "currentYear": "令和５年度",
+        "target": 180,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 4,
+        "currentYear": "令和５年度",
+        "target": 3.5,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害金額",
+        "current": 112,
+        "currentYear": "令和５年度",
+        "target": 110,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和５年度",
+        "target": 1.5,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 59,
+        "currentYear": "令和５年度",
+        "target": 50,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和５年度",
+        "target": 0.7,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ヒヨドリ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ヒヨドリ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カワウ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カワウ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 90
+          },
+          {
+            "year": "令和８年度",
+            "heads": 90
+          },
+          {
+            "year": "令和９年度",
+            "heads": 90
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 210
+          },
+          {
+            "year": "令和８年度",
+            "heads": 210
+          },
+          {
+            "year": "令和９年度",
+            "heads": 210
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 30
+          },
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "シカ・イノシシ・アライグマは令和4・5年度に捕獲が増え、特にイノシシの目撃が多い。隣接する牧場が猟具使用禁止区域で捕獲しにくい。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "畦畔や道路脇の掘り起こしで農地の崩落や土砂流出も起きている。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "住民や登山客から目撃や痕跡の報告がある。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "従事者の高年齢化で若い従事者の育成が必要",
+        "page": 3
+      },
+      {
+        "note": "捕獲後の個体の処理が難しく、解体処理設備の検討が必要",
+        "page": 3
+      },
+      {
+        "note": "電気柵・防護柵の設置後の管理が不十分で有効に使われていない例が多い",
+        "page": 4
+      },
+      {
+        "note": "住民の高年齢化で追い払いが難しく、被害後の対応になっている",
+        "page": 4
+      }
+    ],
+    "extractNotes": "被害の現状(p2)・軽減目標(p3)とも金額が万円単位のため×10で千円に換算(万円→千円換算: 7.9万円=79千円等)。面積は原文a。「－」「―」は null。合計行なし。アライグマ(全頭)・ニホンザル等(必要最小限)の捕獲計画は数値でないため capturePlan に入れていない。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -6510,7 +7579,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.saitama-misato.lg.jp/sitemap.html、産業・農林業カテゴリ https://www.town.saitama-misato.lg.jp/category/1-10-0-0-0-0-0-0-0-0.html。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.saitama-misato.lg.jp で「美里町 鳥獣被害防止計画」1回。地域防災計画・環境基本計画等のみで計画本文は見つからず(県一覧でも美里町は地域協議会「－」)。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.saitama-misato.lg.jp/sitemap.html、産業・農林業カテゴリ https://www.town.saitama-misato.lg.jp/category/1-10-0-0-0-0-0-0-0-0.html。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -6518,28 +7587,385 @@
   {
     "cityCode": "11383",
     "muni": "神川町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "神川町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.kamikawa.saitama.jp/material/files/group/14/kamikawamatihigaibousikeikaku.pdf",
+    "sourcePage": "https://www.town.kamikawa.saitama.jp/soshiki/keizaikan/nourinshokogyou/6348.html",
+    "createdFY": "令和６年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "アライグマ",
+      "ハクビシン",
+      "アナグマ",
+      "タヌキ",
+      "キツネ",
+      "サル",
+      "クマ",
+      "カラス",
+      "カワウ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "いも類",
+          "areaA": 9,
+          "amountK": 524,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": "野菜、豆類、いも類",
+          "areaA": 23,
+          "amountK": 806,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜、豆類",
+          "areaA": 15,
+          "amountK": 650,
+          "page": 2
+        },
+        {
+          "species": "アナグマ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "タヌキ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "キツネ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "サル",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "クマ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "-",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.kamikawa.saitama.jp/sitemap.html、産業・事業者 https://www.town.kamikawa.saitama.jp/sangyou_jigyousha/index.html、農林商工業一覧。",
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 524,
+        "currentYear": "令和５年度",
+        "target": 262,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 9,
+        "currentYear": "令和５年度",
+        "target": 4,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害金額",
+        "current": 806,
+        "currentYear": "令和５年度",
+        "target": 403,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "アライグマ",
+        "indicator": "被害面積",
+        "current": 23,
+        "currentYear": "令和５年度",
+        "target": 11,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 650,
+        "currentYear": "令和５年度",
+        "target": 325,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 15,
+        "currentYear": "令和５年度",
+        "target": 7,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 90
+          },
+          {
+            "year": "令和８年度",
+            "heads": 90
+          },
+          {
+            "year": "令和９年度",
+            "heads": 90
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 90
+          },
+          {
+            "year": "令和８年度",
+            "heads": 90
+          },
+          {
+            "year": "令和９年度",
+            "heads": 90
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 60
+          },
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "アナグマ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 60
+          },
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 60
+          },
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          },
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "サル",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          },
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "クマ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          },
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 40
+          },
+          {
+            "year": "令和８年度",
+            "heads": 40
+          },
+          {
+            "year": "令和９年度",
+            "heads": 40
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "カワウ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 40
+          },
+          {
+            "year": "令和８年度",
+            "heads": 40
+          },
+          {
+            "year": "令和９年度",
+            "heads": 40
+          }
+        ],
+        "page": 4
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "被害は面積・金額とも年々増える傾向。中山間地域で獣類の被害が多く、耕作放棄につながっている。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "令和5年度の統計は無いが、神泉地区や神流川沿いで農作物・樹木の食害が急増。",
+        "page": 2
+      },
+      {
+        "species": "アライグマ",
+        "note": "山間部以外でも被害が出ており、農作物の食害が中心。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "猟友会への委託は被害が出てからの捕獲となり、被害が減らない",
+        "page": 3
+      },
+      {
+        "note": "柵は個人の設置だけでなく地域全体での取り組みが必要",
+        "page": 3
+      }
+    ],
+    "extractNotes": "被害の現状(p2)は面積a・金額千円。「-」は null。合計行なし。アライグマの捕獲計画は「全頭」のため capturePlan に入れていない。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -6564,7 +7990,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: 農業 https://www.town.kamisato.saitama.jp/1079.htm、農業振興 https://www.town.kamisato.saitama.jp/7340.htm、農業者の皆様へ https://www.town.kamisato.saitama.jp/6026.htm。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.kamisato.saitama.jp で「上里町 鳥獣被害防止計画」1回。蝮の被害等のページ・地域防災計画のみで計画本文は見つからず(県一覧でも上里町は地域協議会「－」)。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: 農業 https://www.town.kamisato.saitama.jp/1079.htm、農業振興 https://www.town.kamisato.saitama.jp/7340.htm、農業者の皆様へ https://www.town.kamisato.saitama.jp/6026.htm。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -6591,7 +8017,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施。埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.yorii.saitama.jp/sitemap.html、農林業 https://www.town.yorii.saitama.jp/life/2/41/ ・ https://www.town.yorii.saitama.jp/life/3/27/69/ (電気柵・クマ注意喚起・補助金等のみ)。",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.yorii.saitama.jp で「寄居町 鳥獣被害防止計画」「被害防止計画 鳥獣 寄居町 対象鳥獣」の2回。農林業振興ビジョン・森林整備計画・電気柵補助の案内のみで計画本文は見つからず。 埼玉県の「被害防止計画作成市町村及び地域協議会一覧（令和8年4月時点）」(https://www.pref.saitama.lg.jp/documents/32000/kyougikair8.pdf)では被害防止計画作成市町村に含まれるが、市町村公式サイトで計画の公開ページを見つけられなかった。探した場所: https://www.town.yorii.saitama.jp/sitemap.html、農林業 https://www.town.yorii.saitama.jp/life/2/41/ ・ https://www.town.yorii.saitama.jp/life/3/27/69/ (電気柵・クマ注意喚起・補助金等のみ)。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"

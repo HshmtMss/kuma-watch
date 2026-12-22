@@ -694,7 +694,7 @@
     "period": null,
     "targetSpecies": [],
     "damage": null,
-    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では名護市は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.city.nago.okinawa.jp/ https://www.city.nago.okinawa.jp/sitemap.html https://www.city.nago.okinawa.jp/category/guide/sangyou/ https://www.city.nago.okinawa.jp/category/guide/sangyou/nouchi/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.p2.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/engeitikusan/",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=city.nago.okinawa.jp で「名護市 鳥獣被害防止計画」「鳥獣被害防止計画 名護市 イノシシ カラス」の2回。地域防災計画のみヒットし計画本文は見つからず。 WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では名護市は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.city.nago.okinawa.jp/ https://www.city.nago.okinawa.jp/sitemap.html https://www.city.nago.okinawa.jp/category/guide/sangyou/ https://www.city.nago.okinawa.jp/category/guide/sangyou/nouchi/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.p2.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/engeitikusan/",
     "trend": [],
     "targets": [],
     "capturePlan": [],
@@ -1646,43 +1646,194 @@
   {
     "cityCode": "47302",
     "muni": "大宜味村",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
+    "status": "single",
+    "planTitle": "大宜味村鳥獣被害防止計画",
+    "sourceUrl": "https://www.vill.ogimi.okinawa.jp/material/files/group/11/animal_higaiboushi.pdf",
+    "sourcePage": "https://www.vill.ogimi.okinawa.jp/sitekanri/202.html",
+    "createdFY": "平成23年度",
     "period": null,
     "targetSpecies": [],
-    "damage": null,
-    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では大宜味村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.ogimi.okinawa.jp/ https://www.vill.ogimi.okinawa.jp/sitemap.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/seisaku_keikaku/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/nogyo/326.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/1610.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/akatuti/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/akatuti/1528.html",
+    "damage": {
+      "year": null,
+      "rows": [],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": null
+    },
     "trend": [],
     "targets": [],
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
+    "extractNotes": "村サイトの行政情報ページ(産業振興課)に「大宜味村鳥獣被害防止計画書について」として掲載されているPDF(9ページ、2012年3月のスキャン画像、文字なし)。表紙で計画作成年度 平成23年度を確認したのみで、計画期間・被害表等はスキャンのため目視で数値を読まず全て null。古い計画であり、現行版がサイトに無い可能性が高い(要確認)。2026-12-22 WebSearch(vill.ogimi.okinawa.jp+pref.okinawa)「大宜味村 鳥獣被害防止計画」で発見。県の評価報告では本島北部地区9市町村のカラス共同計画もあるとされるが未確認。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "47303",
     "muni": "東村",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
-    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.higashi.okinawa.jp/ https://www.vill.higashi.okinawa.jp/sitemap.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/index.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2326.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2327.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2328.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2329.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2330.html",
+    "status": "single",
+    "planTitle": "東村鳥獣被害防止計画",
+    "sourceUrl": "https://www.vill.higashi.okinawa.jp/material/files/group/7/R8_10higaiboushikeikaku.pdf",
+    "sourcePage": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/norinsuisanka/1_1/3145.html",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "イノシシ",
+      "オリイオオコウモリ",
+      "シロガシラ",
+      "ノヤギ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "果樹、野菜（ﾊﾟｲﾝｱｯﾌﾟﾙ 新芽・果実食害、カボチャ 果実食害）",
+          "areaA": 132,
+          "amountK": 5756,
+          "page": 2
+        },
+        {
+          "species": "オリイオオコウモリ",
+          "crops": "果樹、柑橘類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "果樹、野菜類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ノヤギ",
+          "crops": "牧草",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 5756,
+        "currentYear": "令和６年度",
+        "target": 1667,
+        "targetYear": "令和 10 年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 132,
+        "currentYear": "令和６年度",
+        "target": 118,
+        "targetYear": "令和 10 年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 400
+          },
+          {
+            "year": "令和９年度",
+            "heads": 400
+          },
+          {
+            "year": "令和 10 年度",
+            "heads": 400
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和 10 年度",
+            "heads": 30
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ノヤギ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 12
+          },
+          {
+            "year": "令和９年度",
+            "heads": 12
+          },
+          {
+            "year": "令和 10 年度",
+            "heads": 12
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "5月頃から活動が盛んで、パインの定植後の新芽期やカボチャ出荷前に被害が大きい。柵を入れた圃場では軽減。",
+        "page": 2
+      },
+      {
+        "species": "オリイオオコウモリ",
+        "note": "柑橘類の収穫時期に被害が大きく、山間部の柑橘栽培地域に集中。",
+        "page": 2
+      },
+      {
+        "species": "ノヤギ",
+        "note": "宮城・高江地区で野生化し牧草を食害。県事業等で頭数は減少傾向。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "くくり罠導入で捕獲は増えたが、それを上回るペースでイノシシが増えている",
+        "page": 3
+      },
+      {
+        "note": "管理の悪い圃場や台風で被災した柵からイノシシが侵入しやすい",
+        "page": 3
+      },
+      {
+        "note": "集落内の耕作放棄地が根城になっており、遊休地解消と担い手確保が必要",
+        "page": 3
+      }
+    ],
+    "extractNotes": "被害の現状(p2)はイノシシのみ数値(5,756千円・1.32ha)、他は「不明」でnull。合計行なし。面積ha→a換算。軽減目標(p3)もイノシシのみ数値。イノシシの目標金額1,667千円は現状5,756千円から大きく減る値だが原文どおり(要確認)。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -1859,7 +2010,7 @@
     "period": null,
     "targetSpecies": [],
     "damage": null,
-    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では本部町は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.town.motobu.okinawa.jp/ https://www.town.motobu.okinawa.jp/sitemap.html https://www.town.motobu.okinawa.jp/soshiki/nousui/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=town.motobu.okinawa.jp で「本部町 鳥獣被害防止計画」1回。議会会議録・施政方針(カラス・マングース対策、実施隊設置)のみで計画本文は見つからず。 WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では本部町は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.town.motobu.okinawa.jp/ https://www.town.motobu.okinawa.jp/sitemap.html https://www.town.motobu.okinawa.jp/soshiki/nousui/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/",
     "trend": [],
     "targets": [],
     "capturePlan": [],
@@ -2731,7 +2882,7 @@
     "period": null,
     "targetSpecies": [],
     "damage": null,
-    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では渡嘉敷村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。確認したURL: https://www.vill.tokashiki.okinawa.jp/ https://www.vill.tokashiki.okinawa.jp/sitemap.html https://www.vill.tokashiki.okinawa.jp/gyoseijoho/kakushukeikaku/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/2865.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/3138.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/1/index.html",
+    "extractNotes": "2026-12-22再検索(WebSearch): allowed_domains=vill.tokashiki.okinawa.jp で「渡嘉敷村 鳥獣被害防止計画」1回。議会会議録(令和5年:計画に基づきイノシシ駆除と答弁)・総合計画・外来イノシシ対策の案内のみで計画本文は見つからず。 WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では渡嘉敷村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。確認したURL: https://www.vill.tokashiki.okinawa.jp/ https://www.vill.tokashiki.okinawa.jp/sitemap.html https://www.vill.tokashiki.okinawa.jp/gyoseijoho/kakushukeikaku/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/2865.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/3138.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/1/index.html",
     "trend": [],
     "targets": [],
     "capturePlan": [],
