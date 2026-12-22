@@ -52,6 +52,13 @@ import fukuoka from "@/data/damage-plans/40.json";
 import saga from "@/data/damage-plans/41.json";
 import nagasaki from "@/data/damage-plans/42.json";
 import kagoshima from "@/data/damage-plans/46.json";
+import hokkaido from "@/data/damage-plans/01.json";
+import ibaraki from "@/data/damage-plans/08.json";
+import saitama from "@/data/damage-plans/11.json";
+import chiba from "@/data/damage-plans/12.json";
+import tokyo from "@/data/damage-plans/13.json";
+import kanagawa from "@/data/damage-plans/14.json";
+import okinawa from "@/data/damage-plans/47.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -159,6 +166,13 @@ const ALL: DamagePlan[] = [
   ...(saga as DamagePlan[]),
   ...(nagasaki as DamagePlan[]),
   ...(kagoshima as DamagePlan[]),
+  ...(hokkaido as DamagePlan[]),
+  ...(ibaraki as DamagePlan[]),
+  ...(saitama as DamagePlan[]),
+  ...(chiba as DamagePlan[]),
+  ...(tokyo as DamagePlan[]),
+  ...(kanagawa as DamagePlan[]),
+  ...(okinawa as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
