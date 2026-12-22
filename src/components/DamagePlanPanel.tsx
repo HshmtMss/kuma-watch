@@ -7,6 +7,7 @@ import {
   areaWideLabel,
   damageLabel,
   isAreaWideJoint,
+  otherMembers,
   isBearSpecies,
   isPlanExpired,
   SAMPLE_REPORT,
@@ -84,8 +85,8 @@ export default function DamagePlanPanel({
         {muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」
         {plan.period ? `（計画期間 ${plan.period}）` : ""}
         の内容を、原本の数字のまま整理しました。
-        {plan.status === "joint" && plan.jointWith?.length
-          ? `この計画は${plan.jointWith.join("・")}と共同で作られています。`
+        {plan.status === "joint" && otherMembers(plan).length
+          ? `この計画は${otherMembers(plan).join("・")}と共同で作られています。`
           : ""}
         {isAreaWideJoint(plan)
           ? `被害の数字は${areaWideLabel(plan)}の値で、${plan.muni}だけの内訳は計画書にありません。`

@@ -192,7 +192,7 @@ export function getDamagePlan(cityCode: string | undefined): DamagePlan | null {
  */
 function isDisplayable(p: DamagePlan): boolean {
   if (!p.verified || p.status === "not_found" || !p.sourceUrl) return false;
-  if ((p.jointWith?.length ?? 0) + 1 > 10 && isAreaWideJoint(p)) return false;
+  if (otherMembers(p).length + 1 > 10 && isAreaWideJoint(p)) return false;
   return true;
 }
 
@@ -343,9 +343,14 @@ export function isAreaWideJoint(plan: DamagePlan): boolean {
   return ALL.some((p) => p.cityCode !== plan.cityCode && p.status === "joint" && rowKey(p) === key);
 }
 
+/** 共同計画の相手 (自分自身と重複は除く。原本の並びに自分が入っていることがある)。 */
+export function otherMembers(plan: DamagePlan): string[] {
+  return [...new Set(plan.jointWith ?? [])].filter((m) => m !== plan.muni);
+}
+
 /** 地域全体の値の時に添える言い方 (例: 「むつ市・大間町など 5 市町村の共同計画全体」)。 */
 export function areaWideLabel(plan: DamagePlan): string {
-  const members = [plan.muni, ...(plan.jointWith ?? [])];
+  const members = [plan.muni, ...otherMembers(plan)];
   if (members.length <= 2) return `${members.join("・")}の共同計画全体`;
   return `${members.slice(0, 2).join("・")}など ${members.length} 市町村の共同計画全体`;
 }
