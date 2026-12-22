@@ -20,6 +20,7 @@ import miyagi from "@/data/damage-plans/04.json";
 import akita from "@/data/damage-plans/05.json";
 import yamagata from "@/data/damage-plans/06.json";
 import fukushima from "@/data/damage-plans/07.json";
+import niigata from "@/data/damage-plans/15.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -95,6 +96,7 @@ const ALL: DamagePlan[] = [
   ...(akita as DamagePlan[]),
   ...(yamagata as DamagePlan[]),
   ...(fukushima as DamagePlan[]),
+  ...(niigata as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
@@ -104,8 +106,18 @@ const BY_CODE = new Map(ALL.map((p) => [p.cityCode, p]));
 export function getDamagePlan(cityCode: string | undefined): DamagePlan | null {
   if (!cityCode) return null;
   const p = BY_CODE.get(cityCode);
-  if (!p || !p.verified || p.status === "not_found" || !p.sourceUrl) return null;
-  return p;
+  return p && isDisplayable(p) ? p : null;
+}
+
+/**
+ * 載せてよい計画か。原本照合済みであることに加え、県全域のような大きな共同計画で
+ * 数字が全体の合計しかないもの (例: 30 市町村の広域計画) は、その町村の実情と
+ * かけ離れるので出さない。町村ごとの内訳がある共同計画は出す。
+ */
+function isDisplayable(p: DamagePlan): boolean {
+  if (!p.verified || p.status === "not_found" || !p.sourceUrl) return false;
+  if ((p.jointWith?.length ?? 0) + 1 > 10 && isAreaWideJoint(p)) return false;
+  return true;
 }
 
 export function allDamagePlans(): DamagePlan[] {
@@ -223,7 +235,7 @@ function haversineKm(
 
 /** 計画がある (表示してよい) 市町村のマスター項目。自治体向けページの静的生成に使う。 */
 export function verifiedPlanMunis(): { pref: string; muni: string; cityCode: string }[] {
-  return ALL.filter((p) => p.verified && p.status !== "not_found" && p.sourceUrl).flatMap((p) => {
+  return ALL.filter(isDisplayable).flatMap((p) => {
     const m = JAPAN_MUNICIPALITIES.find((x) => x.cityCode === p.cityCode);
     if (m) return [{ pref: m.prefName, muni: m.cityName, cityCode: m.cityCode }];
     // 政令市の市全体の計画 (例: 仙台市 04100)。マスターは区単位なので、

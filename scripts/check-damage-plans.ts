@@ -120,6 +120,11 @@ function check(plan: DamagePlan, text: string | null): Issue[] {
       const sum = amounts.reduce((a, b) => a + b, 0);
       if (Math.abs(sum - d.totalAmountK) > amounts.length)
         out.push({ level: "warn", msg: `動物別の和 ${sum} と合計 ${d.totalAmountK} が合わない` });
+      // 1 種だけで合計を上回る (合計が農作物だけで、内訳に水産物が入っている等) と
+      // 「合計○円で、多いのは△△」がページの中で矛盾するので載せない。
+      const max = Math.max(...amounts);
+      if (max > d.totalAmountK + 1)
+        out.push({ level: "error", msg: `1 種の被害額 ${max} が合計 ${d.totalAmountK} を上回る (表示が矛盾する)` });
     }
   }
   for (const t of plan.trend) {
