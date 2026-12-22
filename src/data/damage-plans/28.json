@@ -750,7 +750,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.amagasaki.hyogo.jp/ (トップ)、産業・農業関連ページ(sangyo、農業従事者向け)、くらし・環境ページ。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.amagasaki.hyogo.jp/ (トップ)、産業・農業関連ページ(sangyo、農業従事者向け)、くらし・環境ページ。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.amagasaki.hyogo.jp、「鳥獣被害防止計画」)。ヒットはアライグマ・ヌートリア防除実施計画(外来生物法)・捕獲許可申請ページ等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -777,7 +777,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.akashi.lg.jp/ (トップ)、しごと・産業(shigoto)、農水産課ページ(sangyou/nousui_ka/ 一覧、inoshishi.html、aranu.html、20210405saru.html)、まちづくり・農水産。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.akashi.lg.jp/ (トップ)、しごと・産業(shigoto)、農水産課ページ(sangyou/nousui_ka/ 一覧、inoshishi.html、aranu.html、20210405saru.html)、まちづくり・農水産。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.akashi.lg.jp、「鳥獣被害防止計画」)。ヒットはアライグマ・ヌートリア防除実施計画(外来生物法)・地域計画・農業基本計画案等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -1283,7 +1283,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.ashiya.lg.jp/ (トップ)、サイトマップ、まちづくり、くらし・動物関連ページ。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.ashiya.lg.jp/ (トップ)、サイトマップ、まちづくり、くらし・動物関連ページ。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.ashiya.lg.jp、「鳥獣被害防止計画」)。ヒットは森林整備計画(鳥獣害防止森林区域は該当なし)・イノシシの被害ページ・施政方針等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -1310,7 +1310,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.itami.lg.jp/ (トップ)、サイトマップ、ビジネス・産業、組織一覧、農業政策課(SOSIKI/TOSHIKATSURYOKU/NOSEI/ 一覧、1390912589970.html、45749.html)。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.itami.lg.jp/ (トップ)、サイトマップ、ビジネス・産業、組織一覧、農業政策課(SOSIKI/TOSHIKATSURYOKU/NOSEI/ 一覧、1390912589970.html、45749.html)。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.itami.lg.jp、「鳥獣被害防止計画」)。ヒットはアライグマ防除実施計画(外来生物法)・カラス対策等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -2949,7 +2949,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.nishiwaki.lg.jp/ (トップ)、サイトマップ、各課のご案内、農林振興課(nourinshinkouka/index.html)、鳥獣(nourinshinkouka/cyoujyu/index.html: クマ出没注意・狩猟免許補助・鳥インフルエンザのみ)。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.nishiwaki.lg.jp/ (トップ)、サイトマップ、各課のご案内、農林振興課(nourinshinkouka/index.html)、鳥獣(nourinshinkouka/cyoujyu/index.html: クマ出没注意・狩猟免許補助・鳥インフルエンザのみ)。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.nishiwaki.lg.jp、「鳥獣被害防止計画」)。ヒットは北播磨広域定住自立圏共生ビジョン・農業ビジョン等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -4427,7 +4427,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.sanda.lg.jp/ (トップ)、サイトマップ、しごと・産業、農業(sangyo_shinko/nogyo_ringyo/nogyo/index.html と 24434/24435/24436/24438/24442 の鳥獣関連ページ)、くらし・ペット・動物。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。",
+    "extractNotes": "(WebSearch不使用、公式サイトをcurlでたどったのみ)。市サイトで鳥獣被害防止計画を確認できず。探した場所: https://www.city.sanda.lg.jp/ (トップ)、サイトマップ、しごと・産業、農業(sangyo_shinko/nogyo_ringyo/nogyo/index.html と 24434/24435/24436/24438/24442 の鳥獣関連ページ)、くらし・ペット・動物。兵庫県 web.pref.hyogo.lg.jp/org/chojutaisaku/index.html にも市町別計画の一覧なし。 【2026-12-22 再検索】WebSearch 1回(allowed_domains=city.sanda.lg.jp、「鳥獣被害防止計画」)。ヒットは鳥獣被害防止総合対策事業(防除柵設置)の補助ページ(https://www.city.sanda.lg.jp/hojo_josei/24431.html)・第4次/第5次農業基本計画(「三田市鳥獣被害防止計画に基づき」との記載あり)等で、計画本体のPDF・掲載ページは見つからず。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -7463,7 +7463,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。農業・林業ページには防護柵補助・アライグマ等防除実施計画のみ。たどったページ(30件)の例: https://www.town.inagawa.lg.jp/、https://www.town.inagawa.lg.jp/sitemap.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/6054.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/5448.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/6012.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/7454.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/4875.html",
+    "extractNotes": "(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。農業・林業ページには防護柵補助・アライグマ等防除実施計画のみ。たどったページ(30件)の例: https://www.town.inagawa.lg.jp/、https://www.town.inagawa.lg.jp/sitemap.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/6054.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/5448.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/2/6012.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/index.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/7454.html、https://www.town.inagawa.lg.jp/shigoto_sangyo/nogyo_ringyo_suisangyo/nogyo/3/4875.html 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.inagawa.lg.jp、「鳥獣被害防止計画」)。ヒットはアライグマ・ヌートリア防除実施計画(外来生物法)・鳥獣被害防止柵の購入補助ページ・里山再生基本計画案等で、計画本体は無し。検索上限に達したため2回目の検索は未実施。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -7751,7 +7751,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(10件)の例: https://www.town.hyogo-inami.lg.jp/、https://www.town.hyogo-inami.lg.jp/sitemap.html、https://www.town.hyogo-inami.lg.jp/category/3-0-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/0000004636.html、https://www.town.hyogo-inami.lg.jp/category/3-2-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/category/3-5-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/soshiki/3-3-0-0-0_13.html、https://www.town.hyogo-inami.lg.jp/0000002849.html、https://www.town.hyogo-inami.lg.jp/soshiki/3-3-0-0-0_1.html、https://www.town.hyogo-inami.lg.jp/category/2-11-0-0-0-0-0-0-0-0.html",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(10件)の例: https://www.town.hyogo-inami.lg.jp/、https://www.town.hyogo-inami.lg.jp/sitemap.html、https://www.town.hyogo-inami.lg.jp/category/3-0-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/0000004636.html、https://www.town.hyogo-inami.lg.jp/category/3-2-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/category/3-5-0-0-0-0-0-0-0-0.html、https://www.town.hyogo-inami.lg.jp/soshiki/3-3-0-0-0_13.html、https://www.town.hyogo-inami.lg.jp/0000002849.html、https://www.town.hyogo-inami.lg.jp/soshiki/3-3-0-0-0_1.html、https://www.town.hyogo-inami.lg.jp/category/2-11-0-0-0-0-0-0-0-0.html 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.hyogo-inami.lg.jp、「鳥獣被害防止計画」)。ヒットは有害鳥獣対策事業(猟友会委託)・狩猟免許取得支援・サル目撃情報・地域防災計画等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -7772,7 +7772,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(16件)の例: https://www.town.harima.lg.jp/、https://www.town.harima.lg.jp/sitemap.html、https://www.town.harima.lg.jp/business/nogyo/index.html、https://www.town.harima.lg.jp/sangyo/kurashi/chiiki/mokuhyou.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/documents/nougyou.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/documents/saitekika.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/inkai.html、https://www.town.harima.lg.jp/sangyo/giziroku.html、https://www.town.harima.lg.jp/sangyo/kurashi/chiiki/documents/nougyoukaisen.html、https://www.town.harima.lg.jp/sangyo/nogyo.html、https://www.town.harima.lg.jp/business/index.html、https://www.town.harima.lg.jp/faq/business/index.html",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(16件)の例: https://www.town.harima.lg.jp/、https://www.town.harima.lg.jp/sitemap.html、https://www.town.harima.lg.jp/business/nogyo/index.html、https://www.town.harima.lg.jp/sangyo/kurashi/chiiki/mokuhyou.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/documents/nougyou.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/documents/saitekika.html、https://www.town.harima.lg.jp/sangyo/business/nogyo/inkai.html、https://www.town.harima.lg.jp/sangyo/giziroku.html、https://www.town.harima.lg.jp/sangyo/kurashi/chiiki/documents/nougyoukaisen.html、https://www.town.harima.lg.jp/sangyo/nogyo.html、https://www.town.harima.lg.jp/business/index.html、https://www.town.harima.lg.jp/faq/business/index.html 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.harima.lg.jp、「鳥獣被害防止計画」)。ヒットはアライグマ・ヌートリア(捕獲檻貸出)・環境の概況・防災計画等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -7793,7 +7793,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。農業・林業(menu/35)には野生鳥獣調査結果のみ。たどったページ(18件)の例: https://www.town.ichikawa.lg.jp/、https://www.town.ichikawa.lg.jp/sitemap、https://www.town.ichikawa.lg.jp/sitemap/、https://www.town.ichikawa.lg.jp/menu/35、https://www.town.ichikawa.lg.jp/info/1928、https://www.town.ichikawa.lg.jp/Link/Pdf/3880、https://www.town.ichikawa.lg.jp/Link/Pdf/3881、https://www.town.ichikawa.lg.jp/Link/Pdf/3882、https://www.town.ichikawa.lg.jp/Link/Pdf/4088、https://www.town.ichikawa.lg.jp/Link/Pdf/4175、https://www.town.ichikawa.lg.jp/mg/7、https://www.town.ichikawa.lg.jp/info/1416",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。農業・林業(menu/35)には野生鳥獣調査結果のみ。たどったページ(18件)の例: https://www.town.ichikawa.lg.jp/、https://www.town.ichikawa.lg.jp/sitemap、https://www.town.ichikawa.lg.jp/sitemap/、https://www.town.ichikawa.lg.jp/menu/35、https://www.town.ichikawa.lg.jp/info/1928、https://www.town.ichikawa.lg.jp/Link/Pdf/3880、https://www.town.ichikawa.lg.jp/Link/Pdf/3881、https://www.town.ichikawa.lg.jp/Link/Pdf/3882、https://www.town.ichikawa.lg.jp/Link/Pdf/4088、https://www.town.ichikawa.lg.jp/Link/Pdf/4175、https://www.town.ichikawa.lg.jp/mg/7、https://www.town.ichikawa.lg.jp/info/1416 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.ichikawa.lg.jp、「鳥獣被害防止計画」)。ヒットは農業・林業ページ(シカ・イノシシ生息調査結果)・予算概要(鳥獣被害防止緊急捕獲等対策事業)・地域計画等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -7814,7 +7814,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(14件)の例: https://www.town.fukusaki.hyogo.jp/、https://www.town.fukusaki.hyogo.jp/category/5-17-0-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/sitemap.html、https://www.town.fukusaki.hyogo.jp/category/5-17-1-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/0000005179.html、https://www.town.fukusaki.hyogo.jp/category/4-0-0-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/soshiki/8-0-0-0-0_1.html、https://www.town.fukusaki.hyogo.jp/0000006448.html、https://www.town.fukusaki.hyogo.jp/category/5-17-2-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/0000002775.html、https://www.town.fukusaki.hyogo.jp/0000003780.html、https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000002/2775/sisetuyoutisin.xls",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(14件)の例: https://www.town.fukusaki.hyogo.jp/、https://www.town.fukusaki.hyogo.jp/category/5-17-0-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/sitemap.html、https://www.town.fukusaki.hyogo.jp/category/5-17-1-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/0000005179.html、https://www.town.fukusaki.hyogo.jp/category/4-0-0-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/soshiki/8-0-0-0-0_1.html、https://www.town.fukusaki.hyogo.jp/0000006448.html、https://www.town.fukusaki.hyogo.jp/category/5-17-2-0-0-0-0-0-0-0.html、https://www.town.fukusaki.hyogo.jp/0000002775.html、https://www.town.fukusaki.hyogo.jp/0000003780.html、https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000002/2775/sisetuyoutisin.xls 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.fukusaki.hyogo.jp、「鳥獣被害防止計画」)。ヒットは議会会議録(平成30年3月に3年間の新しい防止計画を策定する旨の答弁)・ジャンボタニシ等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -8190,6 +8190,27 @@
     "checkedAt": "2026-12-22"
   },
   {
+    "cityCode": "28464",
+    "muni": "太子町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "extractNotes": "【2026-12-22 再検索】WebSearch(allowed_domains=town.hyogo-taishi.lg.jp、「鳥獣被害防止計画」)。ヒットはシカ被害対策・電気柵の安全確保・アライグマ/ヌートリア対策・狩猟免許補助・ツキノワグマ注意・総合計画・農振計画等で、計画本体は無し。",
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
     "cityCode": "28481",
     "muni": "上郡町",
     "status": "not_found",
@@ -8205,7 +8226,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。有害鳥獣ページ(3/4/index.html)の掲載は電気さく・捕獲報告フォーム等のみ。たどったページ(18件)の例: https://www.town.kamigori.hyogo.jp/、https://www.town.kamigori.hyogo.jp/sitemap.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/3596.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/4/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/4/3796.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/2676.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/3231.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/index.html",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。有害鳥獣ページ(3/4/index.html)の掲載は電気さく・捕獲報告フォーム等のみ。たどったページ(18件)の例: https://www.town.kamigori.hyogo.jp/、https://www.town.kamigori.hyogo.jp/sitemap.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/3596.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/4/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/4/3796.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/index.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/2676.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/nogyo_ringyo_suisangyo/3/3/3231.html、https://www.town.kamigori.hyogo.jp/sangyo_shigoto/sangyoshinko/index.html 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.kamigori.hyogo.jp、「鳥獣被害防止計画」)。ヒットは動物捕獲檻貸出要綱(「上郡町鳥獣被害防止計画に定める」対象鳥獣の記載)・予算書・森林整備計画・クマ目撃情報等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -8213,22 +8234,294 @@
   {
     "cityCode": "28501",
     "muni": "佐用町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
-    "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(16件)の例: https://www.town.sayo.lg.jp/、https://www.town.sayo.lg.jp/cms-sypher/www/business/index.jsp、https://www.town.sayo.lg.jp/cms-sypher/www/common/sitemap.jsp、https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=11965、https://www.town.sayo.lg.jp/cms-sypher/www/business/result.jsp?life_genre=069、https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=12138、https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=9037、https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=6701、https://www.town.sayo.lg.jp/cms-sypher/www/service/result.jsp?genre=41、https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=10413、https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=12740、https://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=14",
+    "status": "single",
+    "planTitle": "佐用町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.sayo.lg.jp/cms-sypher/open_imgs/info/0000024249.pdf",
+    "sourcePage": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=10289",
+    "createdFY": "令和５年度",
+    "period": "令和６年度～令和８年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "イノシシ",
+      "ニホンザル",
+      "ヌートリア",
+      "アライグマ",
+      "ツキノワグマ",
+      "アナグマ",
+      "ハクビシン",
+      "タヌキ",
+      "イタチ",
+      "テン",
+      "鳥類（カワウ、カラス）"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "水稲・大豆・枝豆・ヒノキ等",
+          "areaA": 550,
+          "amountK": 4281,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲・大豆・枝豆",
+          "areaA": 360,
+          "amountK": 3652,
+          "page": 3
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "水稲・野菜・柿",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "ヌートリア",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "アライグマ",
+          "crops": "ブドウ・野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "柿、ミツバチ巣箱",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "アナグマ",
+          "crops": "野菜・柿",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "柿・野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "タヌキ",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "イタチ",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "テン",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "鳥類（カワウ、カラス）",
+          "crops": "果樹、豆類等",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 3
+    },
+    "trend": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "R2",
+            "amountK": 3271,
+            "areaA": 310
+          },
+          {
+            "year": "R3",
+            "amountK": 2739,
+            "areaA": 310
+          },
+          {
+            "year": "R4",
+            "amountK": 4281,
+            "areaA": 550
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "R2",
+            "amountK": 6541,
+            "areaA": 620
+          },
+          {
+            "year": "R3",
+            "amountK": 6637,
+            "areaA": 740
+          },
+          {
+            "year": "R4",
+            "amountK": 3652,
+            "areaA": 360
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 4281,
+        "currentYear": "令和４年度",
+        "target": 3853,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 550,
+        "currentYear": "令和４年度",
+        "target": 500,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 3652,
+        "currentYear": "令和４年度",
+        "target": 3287,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 360,
+        "currentYear": "令和４年度",
+        "target": 330,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 2900
+          },
+          {
+            "year": "令和７年度",
+            "heads": 2900
+          },
+          {
+            "year": "令和８年度",
+            "heads": 2900
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 500
+          },
+          {
+            "year": "令和７年度",
+            "heads": 500
+          },
+          {
+            "year": "令和８年度",
+            "heads": 500
+          }
+        ],
+        "page": 11
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "被害数値は減少傾向だが、獣害で耕作意欲が落ち休耕田が増えたことも関係している。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "初夏から秋に町内全域で発生し水稲被害が大きい。造林木の被害や交通事故もある。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "餌付け群から派生した約20頭の群れが北部の一部集落で被害を出し、休耕田が増えている。",
+        "page": 4
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "柿・巣箱の被害に加え、散歩中の人身事故や人家敷地内での居座り、飼い犬の死傷が起きている。",
+        "page": 4
+      },
+      {
+        "species": "アライグマ",
+        "note": "被害はまだ大きくないが、南東部でブドウ園の被害が出ている。",
+        "page": 4
+      }
+    ],
+    "issues": [
+      {
+        "note": "猟友会員の高齢化で今後の捕獲活動の継続に懸念",
+        "page": 5
+      },
+      {
+        "note": "銃刀法改正で更新手続きの負担が増え銃猟免許所持者が減少",
+        "page": 5
+      },
+      {
+        "note": "サル派生群の発信機が電池切れで令和２年度以降個体数管理ができていない",
+        "page": 6
+      },
+      {
+        "note": "防護柵の定期的な点検・補修を集落で行う体制づくりが課題",
+        "page": 6
+      },
+      {
+        "note": "高齢者世帯や地主不在等で誘引物の除去が徹底されていない",
+        "page": 6
+      }
+    ],
+    "extractNotes": "町の計画ページ(info/detail.jsp?id=10289)掲載の計画(令和５年度作成、計画期間 令和６年度～令和８年度)。被害の現状・推移・軽減目標の面積はha表記→ha→a換算。ニホンジカ・イノシシ以外は被害数値「―」でnull(自家消費の被害報告は多数ある旨の注記あり)。合計行なし。軽減目標は「目標10%減」。捕獲計画の数値はニホンジカ・イノシシのみ(他は「可能な限り捕獲」等の文言)。本文p10の令和4年度捕獲実績(ニホンジカ2,085頭・イノシシ382頭)はp7の有害+狩猟の合計に一致。p10に「ニホンジシカ」の誤記あり。【2026-12-22 再検索】WebSearch(allowed_domains=town.sayo.lg.jp、「鳥獣被害防止計画」)で計画ページを特定。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -8247,7 +8540,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、公式サイトのトップ→サイトマップ→産業/農林・鳥獣関連ページ・各種計画一覧をcurlでたどった)。サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(22件)の例: https://www.town.mikata-kami.lg.jp/、https://www.town.mikata-kami.lg.jp/sitemap.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/2679.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3221.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3397.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3587.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3744.html、https://www.town.mikata-kami.lg.jp/soshiki/norinsuisan/5/2/3/659.html、https://www.town.mikata-kami.lg.jp/soshiki/norinsuisan/5/2/index.html",
+    "extractNotes": "サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ(22件)の例: https://www.town.mikata-kami.lg.jp/、https://www.town.mikata-kami.lg.jp/sitemap.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/index.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/2679.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3221.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3397.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3587.html、https://www.town.mikata-kami.lg.jp/jigyoshanominasamahe/sangyoshinko/7/3/3744.html、https://www.town.mikata-kami.lg.jp/soshiki/norinsuisan/5/2/3/659.html、https://www.town.mikata-kami.lg.jp/soshiki/norinsuisan/5/2/index.html 【2026-12-22 再検索】WebSearch 1回(allowed_domains=town.mikata-kami.lg.jp、「鳥獣被害防止計画」)。ヒットは施政方針・森林整備計画・過疎計画・主要事業一覧・サル被害ページ等で、計画本体は無し。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
