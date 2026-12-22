@@ -28,6 +28,9 @@ export default function DamagePlanTeaser({
   // 「多いのは〇〇」には入れない。詳しいページの表には原本どおり出る。
   const top = speciesTotals(plan)
     .filter((t) => !/複合|不明|区別|合算/.test(t.species))
+    // シカ・イノシシ・サル・クマのうち 2 種以上を 1 行にまとめた被害は、
+    // どの動物が多いのか分からないので外す (詳しいページの表には原本どおり出る)。
+    .filter((t) => [/シカ|ジカ/, /イノシシ/, /サル|ザル/, /クマ|グマ/].filter((re) => re.test(t.species)).length < 2)
     .slice(0, 3);
   if (top.length === 0) return null;
   const max = top[0].amountK;
