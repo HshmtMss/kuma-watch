@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp", "www.kamikatsu.jp", "www.kitagawamura.jp", "www.info.city.tsu.mie.jp", "www2.town.komono.mie.jp", "www.odaitown.jp", "www.city-nakatsu.jp", "www.bungo-ohno.jp", "www.hyugacity.jp", "www.town-takachiho.jp", "www.city.okayama.jp", "www.city-matsuura.jp", "www.city.sapporo.jp", "www.e-rumoi.jp", "mombetsu.jp", "www.hokkaido-esashi.jp", "www.town-kyogoku.jp", "www.akaigawa.com", "www.nakijin.jp", "www.iejima.org"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp", "www.kamikatsu.jp", "www.kitagawamura.jp", "www.info.city.tsu.mie.jp", "www2.town.komono.mie.jp", "www.odaitown.jp", "www.city-nakatsu.jp", "www.bungo-ohno.jp", "www.hyugacity.jp", "www.town-takachiho.jp", "www.city.okayama.jp", "www.city-matsuura.jp", "www.city.sapporo.jp", "www.e-rumoi.jp", "mombetsu.jp", "www.hokkaido-esashi.jp", "www.town-kyogoku.jp", "www.akaigawa.com", "www.nakijin.jp", "www.iejima.org", "www.town-kawasaki.com", "www.akamura.net"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -167,6 +167,8 @@ const MANUAL_HOLD: Record<string, string> = {
   "01438": "2つの動物に同じ品目・同じ値の行が載り、重複かどうか原文から決まらない",
   "01397": "被害表の動物と行の対応をテキスト上の位置から判断しており、原文だけで確定できない",
   "01361": "掲載されている計画の期間が終わっており、今の被害として示せない",
+  "40206": "被害表と目標表で同じ金額の基準年が異なり、どの年度の被害か原文から決まらない",
+  "40215": "被害の基準年が平成30年度と古く、今の被害として示せない",
   "20361": "被害表の金額の単位の見出しが円で、千円として読むには解釈が要る",
   "20362": "被害表の動物名の欄が結合され、品目がどの動物の値か原文から決まらない",
 };
