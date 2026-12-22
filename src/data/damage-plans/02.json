@@ -4069,22 +4069,162 @@
   {
     "cityCode": "02307",
     "muni": "外ヶ浜町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "外ヶ浜町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.sotogahama.lg.jp/gyosei/keikaku/files/2026yuugaityoujyuubousikeikaku.pdf",
+    "sourcePage": "https://www.town.sotogahama.lg.jp/gyosei/keikaku/",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "ニホンザル",
+      "アナグマ",
+      "ニホンジカ",
+      "イノシシ",
+      "ハクビシン",
+      "アライグマ",
+      "カラス",
+      "ツキノワグマ",
+      "カルガモ",
+      "タヌキ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "ニホンザル",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アナグマ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カルガモ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "タヌキ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
     "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "町サイトで計画PDF・掲載ページが見つからなかった。確認したページ: https://www.town.sotogahama.lg.jp/sitemap.html 、https://www.town.sotogahama.lg.jp/sangyo/ (産業・しごと一覧)、https://www.town.sotogahama.lg.jp/sangyo/nourinsuisangyo/ (農林水産業)、https://www.town.sotogahama.lg.jp/gyosei/keikaku/ (各種計画一覧。鳥獣被害防止計画の掲載なし)。WebSearch(町名+鳥獣被害防止計画、site指定含む)でも見つからず。青森県の鳥獣被害防止総合対策事業の評価報告(令和元年度・令和4年度)には外ヶ浜町の計画に基づく被害額が載っており、計画自体は作成されているとみられるが未公開。町への照会が必要。",
+    "capturePlan": [
+      {
+        "species": "ニホンザル",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 75
+          },
+          {
+            "year": "令和９年度",
+            "heads": 75
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 75
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンザル",
+        "note": "5月以降いも類(自家消費分)の食害が最も大きい。人慣れした群れが民家周辺や農地に現れる。",
+        "page": 3
+      },
+      {
+        "species": "カルガモ",
+        "note": "町内全域にみられ、水稲の生育に影響している。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "農林業被害は確認されていないが、目撃情報はある。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "実施隊で活動できる人材が高齢化等で減り、人材確保が急務",
+        "page": 5
+      },
+      {
+        "note": "群れより単独での出没が増え、わな捕獲の強化が必要",
+        "page": 5
+      },
+      {
+        "note": "電気柵未設置の農地で被害が続き、柵以外の対策も必要",
+        "page": 5
+      },
+      {
+        "note": "営農意欲の低下で被害・出没情報が減り、鳥獣の動向がつかめない",
+        "page": 5
+      }
+    ],
+    "extractNotes": "【2026-12-22再検索】WebSearch(sotogahama.lg.jp限定「外ヶ浜町 鳥獣被害防止計画」)で旧計画(令和5年2月作成)がヒットし、各種計画ページに令和8年1月30日作成の新計画PDFが掲載されていたため取得。被害の現状表・軽減目標表は全鳥獣・合計とも「－」のため null。被害の推移表は無し。捕獲計画はニホンザル75頭/年のみ数値、他は「必要最小数」「可能な限り捕獲」のため数値なし。PDF物理ページ=印刷ページ番号+1(表紙あり)。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -5308,7 +5448,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "町サイトで鳥獣被害防止計画を確認できず。探した場所: WebSearch(『藤崎町 鳥獣被害防止計画』ほか3通り、town.fujisaki.lg.jp 限定検索でも0件)、https://www.town.fujisaki.lg.jp/index.cfm?sitemap= (サイトマップ)、https://www.town.fujisaki.lg.jp/index.cfm/9,0,57,html (農業)、https://www.town.fujisaki.lg.jp/index.cfm/9,0,42,html (各種計画等: 防災・空家・福祉等の計画のみで鳥獣被害防止計画なし)。県サイトにも市町村別の計画掲載は見当たらず。",
+    "extractNotes": "町サイトで鳥獣被害防止計画を確認できず。探した場所: WebSearch(『藤崎町 鳥獣被害防止計画』ほか3通り、town.fujisaki.lg.jp 限定検索でも0件)、https://www.town.fujisaki.lg.jp/index.cfm?sitemap= (サイトマップ)、https://www.town.fujisaki.lg.jp/index.cfm/9,0,57,html (農業)、https://www.town.fujisaki.lg.jp/index.cfm/9,0,42,html (各種計画等: 防災・空家・福祉等の計画のみで鳥獣被害防止計画なし)。県サイトにも市町村別の計画掲載は見当たらず。 【2026-12-22再検索】WebSearch「鳥獣被害防止計画」(allowed_domains=www.town.fujisaki.lg.jp)と「藤崎町 鳥獣被害防止計画」(town.fujisaki.lg.jp)の2回とも0件。見つからず。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"

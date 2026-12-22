@@ -4988,28 +4988,217 @@
   {
     "cityCode": "17463",
     "muni": "能登町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "能登町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.noto.lg.jp/material/files/group/8/0000026715.pdf",
+    "sourcePage": "https://www.town.noto.lg.jp/chosei/seisaku-keikaku/4/3002.html",
+    "createdFY": "平成２２年度(計画改定年度 令和７年度)",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "タヌキ",
+      "アナグマ",
+      "ハクビシン",
+      "カラス",
+      "ヒヨドリ",
+      "ムクドリ",
+      "スズメ",
+      "イノシシ",
+      "ツキノワグマ",
+      "ニホンジカ",
+      "アライグマ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 84,
+          "amountK": 833,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "クリ",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ヒヨドリ、ムクドリ",
+          "crops": "ブルーベリー",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "スズメ",
+          "crops": "水稲 ブルーベリー",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ・ニホンジカ",
+          "crops": "果樹、森林等",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "タヌキ、アナグマ、ハクビシン",
+          "crops": "野菜、果樹等",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "畜産",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(町名単独の検索は上限で未実施。穴水町と併せた検索1回のみ、ヒットなし)。町サイトを確認: https://www.town.noto.lg.jp/business/nourinsuisan/index.html 、同 /4/index.html (害獣・害虫: クマ情報のみ)、同 /3/index.html (農業: 捕獲許可申請書のみ)、同 /5/index.html (林業)、https://www.town.noto.lg.jp/sitemap.html 。",
+    "targets": [
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害金額",
+        "current": 833,
+        "currentYear": "令和６年度",
+        "target": 583,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害面積",
+        "current": 84,
+        "currentYear": "令和６年度",
+        "target": 58,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 10
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "アナグマ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 10
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 10
+          },
+          {
+            "year": "令和９年度",
+            "heads": 10
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 10
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和９年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "平成22年度から町内に入り水稲・栗の食害。電気柵普及と豚熱で減ったが、令和4年度以降は増加傾向。",
+        "page": 2
+      },
+      {
+        "species": "カラス",
+        "note": "畜産のロールベールサイレージに被害がある。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ・ニホンジカ",
+        "note": "農林業被害の報告はないが、目撃情報が相次いでいる。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "檻の設置等の知識向上と効率的な捕獲技術の習得",
+        "page": 3
+      },
+      {
+        "note": "集落単位の対策の必要性への理解が進まない",
+        "page": 3
+      },
+      {
+        "note": "電気柵・防鳥ネットの設置は進むが全圃場の防護には至らない",
+        "page": 3
+      },
+      {
+        "note": "緩衝帯の啓発が進まず、地域ぐるみの作業体制が整っていない",
+        "page": 3
+      }
+    ],
+    "extractNotes": "【2026-12-22再検索】WebSearch(town.noto.lg.jp限定「能登町 鳥獣被害防止計画」)で「産業・ビジネスに関する政策・計画」内の計画ページ(3002.html、更新2026-10-02)を発見し取得。令和7年度改定・令和8～10年度計画。被害の数値はイノシシ(水稲84a・833千円、クリ0)のみ、他は「調査未実施」「被害なし」。合計行なし。捕獲計画のイノシシは1,000頭/年。捕獲計画の考え方に震災の影響による捕獲活動の停滞の記載あり。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   }
 ]

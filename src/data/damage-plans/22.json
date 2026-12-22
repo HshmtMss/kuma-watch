@@ -15,7 +15,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.shizuoka.lg.jp/p005650.html（農業>鳥獣害対策: 緊急銃猟・ツキノワグマ対策・電気さくのみ）、/p000367.html（農業）、/p008884.html（農業政策）、/p008283.html（農業振興計画）、/p000371.html（林業）、/p000257.html・/p009320.html（自治・計画/市の取りくみ）、中山間地振興課 /s8937/ 配下ページ(sitemap.xml記載分)。政令市のため市全体の計画を想定。",
+    "extractNotes": "(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.shizuoka.lg.jp/p005650.html（農業>鳥獣害対策: 緊急銃猟・ツキノワグマ対策・電気さくのみ）、/p000367.html（農業）、/p008884.html（農業政策）、/p008283.html（農業振興計画）、/p000371.html（林業）、/p000257.html・/p009320.html（自治・計画/市の取りくみ）、中山間地振興課 /s8937/ 配下ページ(sitemap.xml記載分)。政令市のため市全体の計画を想定。 【2026-12-22再検索】WebSearch「静岡市 鳥獣被害防止計画」「静岡市鳥獣被害防止計画 令和」(city.shizuoka.lg.jp限定)の2回。検索インデックス上の計画ページ https://www.city.shizuoka.lg.jp/s8937/s012501.html は2026-12-22時点で「ページが見つかりません」。補助金要綱に平成27年度策定との記載のみで、現行の計画本文は見つからず。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -1722,22 +1722,338 @@
   {
     "cityCode": "22207",
     "muni": "富士宮市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "富士宮市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.fujinomiya.lg.jp/documents/2633/ajq7h80000007fti.pdf",
+    "sourcePage": "https://www.city.fujinomiya.lg.jp/1025110000/p002851.html",
+    "createdFY": "令和6年度",
+    "period": "令和7年度～令和9年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "イノシシ",
+      "サル",
+      "ハクビシン",
+      "アライグマ",
+      "カラス",
+      "カワウ"
+    ],
+    "damage": {
+      "year": "令和5年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "稲",
+          "areaA": 1,
+          "amountK": 2,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "豆類",
+          "areaA": 2,
+          "amountK": 30,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "果樹",
+          "areaA": 1,
+          "amountK": 1,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "飼料作物",
+          "areaA": 14780,
+          "amountK": 4400,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜",
+          "areaA": 2,
+          "amountK": 60,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "いも類",
+          "areaA": 5,
+          "amountK": 60,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲",
+          "areaA": 39,
+          "amountK": 258,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "豆類",
+          "areaA": 5,
+          "amountK": 100,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "いも類",
+          "areaA": 5,
+          "amountK": 60,
+          "page": 2
+        },
+        {
+          "species": "サル",
+          "crops": "果樹",
+          "areaA": 3,
+          "amountK": 40,
+          "page": 2
+        },
+        {
+          "species": "サル",
+          "crops": "野菜",
+          "areaA": 3,
+          "amountK": 100,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "豆類",
+          "areaA": 30,
+          "amountK": 450,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜",
+          "areaA": 2,
+          "amountK": 100,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜",
+          "areaA": 20,
+          "amountK": 150,
+          "page": 2
+        },
+        {
+          "species": "アライグマ",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "豆類",
+          "areaA": 2,
+          "amountK": 60,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "養殖魚",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 5871,
+      "totalAreaA": 14900,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.fujinomiya.lg.jp/sangyo/sangyo/nogyo/index.html、/1025110000/p002354.html（有害鳥獣被害防止設備設置事業）、/1025110000/p002350.html（有害鳥獣捕獲のお知らせ）、/1025110000/p002571.html（農業政策課）、農業政策課ページ群(p002344〜p002358)の題名を確認。",
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 14900,
+        "currentYear": "令和5年度",
+        "target": 13410,
+        "targetYear": "令和9年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 5871,
+        "currentYear": "令和5年度",
+        "target": 5284,
+        "targetYear": "令和9年度",
+        "unit": "千円",
+        "page": 4
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 600
+          },
+          {
+            "year": "令和8年度",
+            "heads": 600
+          },
+          {
+            "year": "令和9年度",
+            "heads": 600
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 120
+          },
+          {
+            "year": "令和8年度",
+            "heads": 120
+          },
+          {
+            "year": "令和9年度",
+            "heads": 120
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "サル",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 20
+          },
+          {
+            "year": "令和8年度",
+            "heads": 20
+          },
+          {
+            "year": "令和9年度",
+            "heads": 20
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 100
+          },
+          {
+            "year": "令和8年度",
+            "heads": 100
+          },
+          {
+            "year": "令和9年度",
+            "heads": 100
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 10
+          },
+          {
+            "year": "令和8年度",
+            "heads": 10
+          },
+          {
+            "year": "令和9年度",
+            "heads": 10
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "アライグマ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 10
+          },
+          {
+            "year": "令和8年度",
+            "heads": 10
+          },
+          {
+            "year": "令和9年度",
+            "heads": 10
+          }
+        ],
+        "page": 10
+      },
+      {
+        "species": "カワウ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": null
+          },
+          {
+            "year": "令和8年度",
+            "heads": null
+          },
+          {
+            "year": "令和9年度",
+            "heads": null
+          }
+        ],
+        "page": 10
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "富士山麓の牧草地の飼料作物の被害が大きく、被害金額の75%、面積の99%を占める。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "朝霧地区の牧草を中心に被害があり、天子山系の中山間地の林地・農地にも広がっている。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "北西部の中山間地と芝川地域で多く、水稲・野菜・タケノコの食害やほ場の踏み荒らしがある。",
+        "page": 3
+      },
+      {
+        "species": "カワウ",
+        "note": "養魚場でニジマスの被害があり、網で囲うことができず対策が難しい。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "銃猟免許取得者が少なく高齢化も進み、会員一人当たりの負担が増えている",
+        "page": 4
+      },
+      {
+        "note": "ジビエ処理加工施設への搬入頭数の安定化が課題",
+        "page": 4
+      },
+      {
+        "note": "牧草地は対象面積が広く、電気柵等の初期投資が高い",
+        "page": 5
+      }
+    ],
+    "extractNotes": "【2026-12-22再検索】WebSearch「富士宮市 鳥獣被害防止計画」(city.fujinomiya.lg.jp限定)1回で計画ページを確認し、掲載2版のうち新しい令和7～9年度版を取得(令和4～6年度版も同ページに掲載)。単位は原文どおり千円・a(換算なし)。被害表は品目別の行のみで種ごとの計は無く、合計行(5,871千円・14,900a)あり。表の種名と品目の対応はpdftotextの配置が崩れたため、ページ画像で確認した(サル=果樹・野菜、ハクビシン=豆類・野菜・野菜)。ハクビシンは「野菜」が2行(100千円・2aと150千円・20a)あり原文どおり両方記載。アライグマ・カワウの被害は「－」でnull。軽減目標は全対象鳥獣の合計のみ。カワウの捕獲計画数は「―」でnull。PDFは表紙が物理1ページ目で、印刷ページ番号は物理ページ-1。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -1756,7 +2072,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.ito.shizuoka.jp/gyosei/shiseijoho/sangyo/chojutaisaku_chojuhogo_gaichutaisaku/index.html（鳥獣対策）、/gyosei/soshikikarasagasu/sangyoka/shiseijoho/2/3/（鳥獣対策・鳥獣保護）、同2/5（林業）・2/6（農業）、/gyosei/shiseijoho/sangyo/noringyo/、/gyosei/shiseijoho/itoshinotorikumi/keikaku_shisaku/1/、sitemap.xml(ディレクトリ別)。",
+    "extractNotes": "(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.ito.shizuoka.jp/gyosei/shiseijoho/sangyo/chojutaisaku_chojuhogo_gaichutaisaku/index.html（鳥獣対策）、/gyosei/soshikikarasagasu/sangyoka/shiseijoho/2/3/（鳥獣対策・鳥獣保護）、同2/5（林業）・2/6（農業）、/gyosei/shiseijoho/sangyo/noringyo/、/gyosei/shiseijoho/itoshinotorikumi/keikaku_shisaku/1/、sitemap.xml(ディレクトリ別)。 【2026-12-22再検索】WebSearch「伊東市 鳥獣被害防止計画」(city.ito.shizuoka.jp限定)1回、0件。WebSearch上限到達のため2回目は未実施。見つからず。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -2099,7 +2415,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "検索未実施(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.fuji.shizuoka.jp/shigoto/nogyo/index.html、/shigoto/nogyo/shiryo/index.html、/shigoto/ringyo/index.html、/1035200000/p004686.html（農作物被害対策防除事業費補助金）、/kurashi/dobutsu/kujo/index.html、sitemap.xmlの農政課(1035200000)未掲載ページの題名を確認。",
+    "extractNotes": "(WebSearch不使用の指示のため、市公式サイトのトップ→産業/農林→鳥獣・計画一覧、サイトマップをcurlでたどった)。市サイト上で鳥獣被害防止計画の掲載を確認できず。たどったページ: https://www.city.fuji.shizuoka.jp/shigoto/nogyo/index.html、/shigoto/nogyo/shiryo/index.html、/shigoto/ringyo/index.html、/1035200000/p004686.html（農作物被害対策防除事業費補助金）、/kurashi/dobutsu/kujo/index.html、sitemap.xmlの農政課(1035200000)未掲載ページの題名を確認。 【2026-12-22再検索】WebSearch「富士市 鳥獣被害防止計画」(city.fuji.shizuoka.jp限定)1回。有害鳥獣捕獲ページ(https://www.city.fuji.shizuoka.jp/1030100000/p001024.html)・防除補助金・広報のみで、計画本文PDFの掲載は確認できず(生物多様性戦略等に計画名の言及あり)。WebSearch上限到達のため2回目は未実施。見つからず。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"

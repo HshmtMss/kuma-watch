@@ -35,6 +35,10 @@ import kyoto from "@/data/damage-plans/26.json";
 import hyogo from "@/data/damage-plans/28.json";
 import nara from "@/data/damage-plans/29.json";
 import wakayama from "@/data/damage-plans/30.json";
+import shimane from "@/data/damage-plans/32.json";
+import okayama from "@/data/damage-plans/33.json";
+import hiroshima from "@/data/damage-plans/34.json";
+import yamaguchi from "@/data/damage-plans/35.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -125,6 +129,10 @@ const ALL: DamagePlan[] = [
   ...(hyogo as DamagePlan[]),
   ...(nara as DamagePlan[]),
   ...(wakayama as DamagePlan[]),
+  ...(shimane as DamagePlan[]),
+  ...(okayama as DamagePlan[]),
+  ...(hiroshima as DamagePlan[]),
+  ...(yamaguchi as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 

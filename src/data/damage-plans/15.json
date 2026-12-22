@@ -5059,22 +5059,182 @@
   {
     "cityCode": "15218",
     "muni": "五泉市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "五泉市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.gosen.lg.jp/material/files/group/21/bousikeikaku.pdf",
+    "sourcePage": "https://www.city.gosen.lg.jp/organization/12/3/1/1137.html",
+    "createdFY": "平成 20 年度(計画改定年度 令和８年度)",
+    "period": "令和８年度～令和１０年度",
+    "targetSpecies": [
+      "ニホンザル",
+      "イノシシ",
+      "ツキノワグマ",
+      "ニホンジカ",
+      "カワウ"
+    ],
+    "damage": {
+      "year": "令和７年度",
+      "rows": [
+        {
+          "species": "ニホンザル",
+          "crops": "稲",
+          "areaA": 54.9,
+          "amountK": 50,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲",
+          "areaA": 183.1,
+          "amountK": 820,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 870,
+      "totalAreaA": 238,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索は1回のみ(『五泉市 鳥獣被害防止計画』でヒットなし)、絞り込みの追加検索はセッションの検索上限で未実施。市サイトをたどった範囲: https://www.city.gosen.lg.jp/sitemap.xml 、農林課 https://www.city.gosen.lg.jp/organization/12/index.html 、農林業 /organization/12/6/index.html 、市の計画・取り組み /organization/12/3/industry_business/index.html 、有害鳥獣対策 https://www.city.gosen.lg.jp/organization/12/1/1/842.html (連絡センター・補助金等の案内のみで計画PDFの掲載なし)。なお新潟県広域鳥獣被害防止計画(令和5～8年度、ニホンジカ・イノシシ・ツキノワグマ、新潟市代表・30市町村)の計画主体に五泉市が含まれるが、県全体の数値のみで市別の値がないため joint とはしなかった(例: https://www.city.agano.niigata.jp/material/files/group/16/plan_niigatakouikihigaibousi.pdf)。",
+    "targets": [
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 50,
+        "currentYear": "令和７年度",
+        "target": 25,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 54.9,
+        "currentYear": "令和７年度",
+        "target": 28,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 820,
+        "currentYear": "令和７年度",
+        "target": 574,
+        "targetYear": "令和１０年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 183.1,
+        "currentYear": "令和７年度",
+        "target": 128,
+        "targetYear": "令和１０年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンザル",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 150
+          },
+          {
+            "year": "令和９年度",
+            "heads": 150
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 150
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 30
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンザル",
+        "note": "被害地域が広がり市街地近辺でも出没。農作物被害は自家用野菜が多い。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "山際のほ場で水稲の踏み倒しや畦畔の掘り返しが多い。令和7年度は橋田地区でも被害。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "河川や水路を伝い市街地や平場で目撃が相次ぎ、令和7年度に人身被害1件。",
+        "page": 2
+      },
+      {
+        "species": "カワウ",
+        "note": "阿賀野川水系で春から秋に目撃され、漁業被害が見込まれる。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "生息数と行動範囲の正確な把握",
+        "page": 3
+      },
+      {
+        "note": "くくりわなによる捕獲技術の向上",
+        "page": 3
+      },
+      {
+        "note": "緩衝帯整備、放任果樹・作物残渣の除去、耕作放棄地の解消",
+        "page": 3
+      }
+    ],
+    "extractNotes": "【2026-12-22再検索】WebSearch(city.gosen.lg.jp限定「五泉市 鳥獣被害防止計画」)で計画ページ(1137.html、最終更新2026-07-08)を発見し取得。令和8年度改定・令和8～10年度計画。被害の現状表に合計行あり(238a・870千円)。捕獲計画はニホンザル150頭程度・イノシシ30頭程度(「程度」付き)、他は「必要最小限」「被害情報をもとに捕獲」。同ページに新潟県広域鳥獣被害防止計画(県内市町村共同)のPDFもあるが、市単独計画を採用。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -7219,22 +7379,246 @@
   {
     "cityCode": "15307",
     "muni": "聖籠町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "聖籠町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.seiro.niigata.jp/material/files/group/14/R7tyojuhigaibouhikeikaku.pdf",
+    "sourcePage": "https://www.town.seiro.niigata.jp/7/10/1_5/4052.html",
+    "createdFY": "平成25年度(計画改定年度 令和7年度)",
+    "period": "令和7年度～令和9年度",
+    "targetSpecies": [
+      "カラス類",
+      "ムクドリ",
+      "ハクビシン",
+      "タヌキ",
+      "イノシシ",
+      "ニホンジカ",
+      "クマ",
+      "アライグマ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "カラス類・ムクドリ",
+          "crops": "水稲",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "カラス類・ムクドリ",
+          "crops": "果樹",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "カラス類・ムクドリ",
+          "crops": "畑作物",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン・タヌキ・アライグマ",
+          "crops": "果樹",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン・タヌキ・アライグマ",
+          "crops": "畑作物",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "イノシシ・ニホンジカ・クマ",
+          "crops": "果樹",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "イノシシ・ニホンジカ・クマ",
+          "crops": "畑作物",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "WebSearch『聖籠町 鳥獣被害防止計画』で町の計画書はヒットせず(その後セッションの検索上限に達し追加検索は未実施)。町サイトを確認した場所: トップ https://www.town.seiro.niigata.jp/ 、サイトマップ /sitemap.html 、しごと・産業 /6/index.html 、農業・商業 /8/9/index.html 、農業・林業・水産業 /8/9/3/index.html 、農業・漁業・林業(産業観光課) /8/9/3/1546.html 、政策・計画 /7/10/index.html 、ごみ・環境・ペット /2/1/index.html 、安全・安心 /2/2/index.html 。いずれにも鳥獣被害防止計画・有害鳥獣のページは無し。新潟県広域鳥獣被害防止計画(カワウ等の広域計画)の構成市町村にも聖籠町は含まれていない(検索結果の記載による)。町に単独計画が無い可能性あり、要再確認。",
+    "targets": [
+      {
+        "scope": "カラス類・ムクドリ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス類・ムクドリ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン・タヌキ・アライグマ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン・タヌキ・アライグマ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス類",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 200
+          },
+          {
+            "year": "令和8年度",
+            "heads": 200
+          },
+          {
+            "year": "令和9年度",
+            "heads": 200
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ムクドリ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 200
+          },
+          {
+            "year": "令和8年度",
+            "heads": 200
+          },
+          {
+            "year": "令和9年度",
+            "heads": 200
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ハクビシン・タヌキ・アライグマ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 30
+          },
+          {
+            "year": "令和8年度",
+            "heads": 30
+          },
+          {
+            "year": "令和9年度",
+            "heads": 30
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "イノシシ・ニホンジカ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 5
+          },
+          {
+            "year": "令和8年度",
+            "heads": 5
+          },
+          {
+            "year": "令和9年度",
+            "heads": 5
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス類・ムクドリ",
+        "note": "町内一円に生息し水稲や果樹に食害のおそれがあるが、実施隊の活動で被害は抑えられている。",
+        "page": 2
+      },
+      {
+        "species": "アライグマ",
+        "note": "令和6年度に捕獲実績があり、今後の農作物被害が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ・ニホンジカ・クマ",
+        "note": "町内での生息は確認されていないが、過去に目撃・捕獲情報があり、令和2年度にクマ出没情報が2度。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲従事者の高齢化で後継者の確保・育成が必要",
+        "page": 3
+      },
+      {
+        "note": "被害防止に向けた農業者への啓発が必要",
+        "page": 3
+      }
+    ],
+    "extractNotes": "【2026-12-22再検索】WebSearch(town.seiro.niigata.jp限定「聖籠町 鳥獣被害防止計画」)で産業ページに「聖籠町鳥獣被害防止計画（令和7年度改定）」(4052.html)があると分かり取得。令和7～9年度計画。被害の現状・軽減目標とも全品目0万円・0ha(万円→千円、ha→a換算で0)。被害の現状表に合計行なし(軽減目標表は合計0)。捕獲計画は「概ね200羽程度」等の概数(数値のみ記載)、カラス類・ムクドリは羽。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
