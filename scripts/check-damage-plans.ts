@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -64,6 +64,25 @@ const MANUAL_HOLD: Record<string, string> = {
   "21217": "目標面積の印字に誤記があり、表のままでは誤った値になる",
   "21404": "被害表の1行がどの動物の値か原文の位置から決まらない",
   "22305": "テキスト化で動物と品目の対応が崩れ、割り当てを推定しないと値が決まらない",
+  "25203": "テキスト化で行がずれ、どの動物の値か判断を要する箇所がある",
+  "25204": "テキスト化で行がずれ、どの動物の値か判断を要する箇所がある",
+  "25213": "テキスト化で行がずれ、どの動物の値か判断を要する箇所がある",
+  "25214": "テキスト化で行がずれ、どの動物の値か判断を要する箇所がある",
+  "25384": "テキスト化で行がずれ、どの動物の値か判断を要する箇所がある",
+  "28100": "被害表の結合セルの割り当てと計の値が行の和と合わず、判断を要する",
+  "28208": "被害表で2つの品目行が入れ替わっているとみられ、表のままでは誤った値になる",
+  "28215": "被害表の行と品目の対応が原文から決まらない",
+  "28216": "被害表の動物と行の対応が原文から決まらない",
+  "28209": "軽減目標表の現状値が被害表と一致せず、単位も表どうしで異なる",
+  "28229": "被害の基準年が目次と本文で食い違い、年度の判断を要する",
+  "30304": "被害表の結合セルで行と動物の対応が決まらず、行の和も表の合計と合わない",
+  "29385": "金額の見出しは千円だが値に万円が付き、単位が決まらない",
+  "29453": "被害表の行が崩れて行をまとめる判断が要り、目標面積の単位も表どうしで違う",
+  "29201": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
+  "29208": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
+  "29210": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
+  "29322": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
+  "29402": "一部の動物の値が基準年の実績でなく翌年度の見込みで、どの行が見込みか原文から決まらない",
   "20361": "被害表の金額の単位の見出しが円で、千円として読むには解釈が要る",
   "20362": "被害表の動物名の欄が結合され、品目がどの動物の値か原文から決まらない",
 };

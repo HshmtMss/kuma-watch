@@ -24,10 +24,10 @@ export default function DamagePlanTeaser({
   pref: string;
   muni: string;
 }) {
-  // 「複合」「不明」は動物の名前ではない (どの動物か分けられない被害) ので、
+  // 「複合」「不明」「合算」は動物の名前ではない (どの動物か分けられない被害) ので、
   // 「多いのは〇〇」には入れない。詳しいページの表には原本どおり出る。
   const top = speciesTotals(plan)
-    .filter((t) => !/複合|不明|区別/.test(t.species))
+    .filter((t) => !/複合|不明|区別|合算/.test(t.species))
     .slice(0, 3);
   if (top.length === 0) return null;
   const max = top[0].amountK;
