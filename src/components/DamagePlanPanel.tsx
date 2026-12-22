@@ -5,6 +5,7 @@ import {
   formatAmountK,
   formatAreaA,
   areaWideLabel,
+  damageLabel,
   isAreaWideJoint,
   isBearSpecies,
   isPlanExpired,
@@ -77,7 +78,7 @@ export default function DamagePlanPanel({
   return (
     <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-6">
       <h2 className="m-0 text-lg font-bold text-stone-900">
-        {muni}の野生動物による農作物被害
+        {muni}の野生動物による{damageLabel(plan)}被害
       </h2>
       <p className="mt-2 text-[15px] leading-relaxed text-stone-700">
         {muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」
@@ -96,7 +97,7 @@ export default function DamagePlanPanel({
 
       {d && d.totalAmountK != null && (
         <p className="mt-4 rounded-xl bg-emerald-50 px-4 py-3 text-[15px] text-stone-800">
-          {d.year ?? ""}の農作物被害は、合計
+          {d.year ?? ""}の{damageLabel(plan)}被害は、合計
           <strong className="mx-1 text-lg font-bold text-emerald-900">
             {formatAmountK(d.totalAmountK)}
           </strong>

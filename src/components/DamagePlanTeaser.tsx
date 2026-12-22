@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   areaWideLabel,
+  damageLabel,
   formatAmountK,
   isAreaWideJoint,
   speciesTotals,
@@ -11,7 +12,7 @@ import {
  * 市町村ページ (住民・農家向け) に置く、獣害の短い案内。
  *
  * 市町村ページは「クマの出没を確かめる場所」なので、ここは
- * 「この地域で農作物の被害が多い動物」をひとことと小さな棒で見せるだけにする。
+ * 「この地域で{damageLabel(plan)}の被害が多い動物」をひとことと小さな棒で見せるだけにする。
  * 計画の要点・生息域・近隣の計画は、別ページ (/place/{県}/{市}/wildlife) に置く。
  */
 export default function DamagePlanTeaser({
@@ -32,13 +33,13 @@ export default function DamagePlanTeaser({
   return (
     <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5">
       <h2 className="m-0 text-base font-bold text-stone-900">
-        {isAreaWideJoint(plan) ? `${muni}を含む地域` : muni}で農作物の被害が多い動物
+        {isAreaWideJoint(plan) ? `${muni}を含む地域` : muni}で{damageLabel(plan)}の被害が多い動物
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-stone-700">
         {isAreaWideJoint(plan)
           ? `${muni}が加わる鳥獣被害防止計画によると、${areaWideLabel(plan)}で、`
           : `${muni}の鳥獣被害防止計画によると、`}
-        {d?.year ? `${d.year}の` : ""}農作物の被害
+        {d?.year ? `${d.year}の` : ""}{damageLabel(plan)}の被害
         {d?.totalAmountK != null ? `は合計 ${formatAmountK(d.totalAmountK)}で、` : "が"}
         多いのは
         {/* 計画書には「ニホンジカ、カモシカ」のようなまとめた行がある。行の中は「・」、

@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -46,6 +46,9 @@ const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "ww
 const MANUAL_HOLD: Record<string, string> = {
   "04606": "被害表の動物名の欄が2行にまたがり、どの動物の値か目標表と対応が取れない",
   "04581": "被害表に農作物以外 (交通事故) の行があり、農作物被害の合計に混ざる",
+  "07501": "被害表の1種の額が表の合計を上回り、表どうしが食い違う",
+  "07521": "被害面積の合計が内訳の和と大きく違い、合計の印字が誤記の可能性が高い",
+  "07547": "合計は農作物だけで、内訳には合計より大きい水産物の行があり、表示が矛盾する",
 };
 
 /** PDF テキストを数字照合用に正規化 (全角→半角, カンマ・空白除去は数字の中だけ)。 */

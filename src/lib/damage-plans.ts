@@ -277,3 +277,17 @@ export function isPlanExpired(plan: DamagePlan, todayJst: string): boolean {
   const fiscalReiwa = (m >= 4 ? y : y - 1) - 2018;
   return end < fiscalReiwa;
 }
+
+/**
+ * 被害の表に水産物 (カワウによる魚の食害など) が入っているか。
+ * 入っている計画で「農作物の被害」と書くと、カワウが作物を荒らしたように読めるので、
+ * その時だけ「農林水産物」と呼ぶ。
+ */
+export function damageLabel(plan: DamagePlan): "農作物" | "農林水産物" {
+  const fish = (plan.damage?.rows ?? []).some(
+    (r) =>
+      /カワウ/.test(r.species) ||
+      /水産|魚|アユ|あゆ|鮎|ヤマメ|イワナ|マス|養殖|内水面/.test(r.crops ?? ""),
+  );
+  return fish ? "農林水産物" : "農作物";
+}
