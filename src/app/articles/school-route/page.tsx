@@ -74,7 +74,7 @@ export default function Page() {
         <li>商業施設やその駐車場でのクマ出現</li>
       </ul>
       <p>
-        都市部・郊外でも安心できない時代になっています。背景は <Link href="/articles/why-increasing">なぜ出没が増えているのか</Link> で詳述。
+        山あいの地域だけでなく、市街地や郊外でも備えが必要になっています。背景は <Link href="/articles/why-increasing">なぜ出没が増えているのか</Link> で詳述。
       </p>
 
       <h2 id="high-risk">通学路で危険なシチュエーション</h2>
@@ -137,8 +137,8 @@ export default function Page() {
         <li><strong>大声で叫ばない</strong>: 近距離では刺激になる</li>
         <li><strong>クマの方を見たまま、ゆっくり後ろに下がる</strong></li>
         <li><strong>近くの建物・お店・大人のいる場所に避難</strong></li>
+        <li><strong>襲われそうになったら防御姿勢</strong>: うつ伏せになって顔を地面に向け、両手を首の後ろで組んで首と頭を守る</li>
         <li><strong>安全な場所に移ってから、大人 (家族・学校) に知らせ、警察 (110 番) や市町村に通報する</strong></li>
-        <li><strong>襲われそうになったら防御姿勢</strong>: うつ伏せになり、両手を首の後ろで組んで顔・頭を守る</li>
       </ol>
       <p>
         詳細な距離別対処は <Link href="/articles/encounter">クマに遭遇したらどうする</Link> を参照してください。
@@ -192,6 +192,7 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：遭遇時の通報と防御姿勢の説明を環境省・自治体の指針に合わせ、根拠を確認できなかった時間帯・実施回数などの記述を改めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：遭遇時の防御姿勢の説明を、顔を地面に向けて両手で首と頭を守る形に正し、通報の手順の順番を整えました。</p>
     </ArticleShell>
   );
 }

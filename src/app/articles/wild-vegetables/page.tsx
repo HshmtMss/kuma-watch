@@ -136,7 +136,7 @@ export default function Page() {
           定期的にホイッスルを吹く・声を出すなど能動的な「人間サイン」を加える。
         </li>
         <li>
-          <strong>明るい色の衣類</strong>: 視認性が遠くから取れるもの。
+          <strong>明るい色の衣類</strong>: 遠くからでも人がいると分かる色。同行者や捜索する人からも見つけやすくなる。
         </li>
         <li>
           <strong>救急セット (止血パッド・三角巾)</strong>:
@@ -144,8 +144,8 @@ export default function Page() {
           <Link href="/articles/first-aid">応急処置と通報</Link>を参照。
         </li>
         <li>
-          <strong>携帯電話 (圏外メモを準備)</strong>:
-          山深い場所では圏外のことも多いので、家族への入山時刻・予定経路の事前共有を必須に。
+          <strong>携帯電話と予備バッテリー</strong>:
+          山深い場所では圏外のことも多いので、入山する場所・時刻・帰る予定を、出かける前に必ず家族に伝えておく。
         </li>
         <li>
           <strong>弁当・食べ物用の密閉容器</strong>:

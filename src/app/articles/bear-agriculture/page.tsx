@@ -192,7 +192,7 @@ export default function Page() {
         </li>
         <li>
           <strong>クマ鈴</strong>を携帯して作業（
-          <Link href="/articles/bear-bell">クマ鈴の選び方</Link>
+          <Link href="/articles/bear-bell">クマ鈴の効果と使い方</Link>
           ）
         </li>
       </ul>

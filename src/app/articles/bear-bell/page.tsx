@@ -177,8 +177,6 @@ export default function Page() {
         この三段構えがアウトドアでクマと共存するための基本です。
       </p>
 
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：環境省のマニュアル等と照らし合わせ、裏付けのない数字や言い切りを削り、沢沿いや山菜採りでの注意点などを公的な指針に合わせて修正しました。</p>
-
       <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
@@ -224,6 +222,8 @@ export default function Page() {
           },
         ]}
       />
+
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：環境省のマニュアル等と照らし合わせ、裏付けのない数字や言い切りを削り、沢沿いや山菜採りでの注意点などを公的な指針に合わせて修正しました。</p>
     </ArticleShell>
   );
 }

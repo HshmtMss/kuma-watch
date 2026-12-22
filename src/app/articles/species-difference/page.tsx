@@ -81,7 +81,7 @@ export default function Page() {
         </li>
         <li>
           <strong>ヒグマ</strong>: オスは体重 100〜250kg・体長 150〜200cm、メスは体重 60〜150kg・体長 140〜170cm 程度。
-          大型のオスでは 400kg 近くになることもある。肩の盛り上がり (筋肉) が目印。日本最大の陸上動物
+          大型のオスでは 400kg 近くになることもある。肩の盛り上がり (筋肉) が目印。日本の陸上にすむ哺乳類では最大
         </li>
       </ul>
       <p>
@@ -167,9 +167,6 @@ export default function Page() {
         <Link href="/articles/bear-bell">クマ鈴の効果</Link> を参照してください。
       </p>
 
-      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：体重・体長を環境省マニュアルの値に合わせ、ヒグマの分布・食性と九州のツキノワグマの扱いについての記述を資料に沿って改めました。</p>
-
       <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
@@ -215,6 +212,9 @@ export default function Page() {
           },
         ]}
       />
+
+      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：体重・体長を環境省マニュアルの値に合わせ、ヒグマの分布・食性と九州のツキノワグマの扱いについての記述を資料に沿って改めました。</p>
     </ArticleShell>
   );
 }

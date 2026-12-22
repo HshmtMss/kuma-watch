@@ -35,7 +35,7 @@ export default function Page() {
         <strong>ブナ・ミズナラの実の不作</strong>と重なります。
         ブナは数年に 1 度しか豊作にならず、しかも広い範囲で豊凶がそろう性質があるため、
         凶作年は複数の県で人里に出てくるクマが同時に増えやすいと考えられています。
-        2026 年の秋を見るうえでも、ブナの結実調査が重要な手がかりになります。
+        毎年の秋の出没を見通すうえで、ブナの結実調査は重要な手がかりになります。
       </p>
 
       <KeyPoints
@@ -280,13 +280,9 @@ export default function Page() {
           <Link href="/products?for=gov">自治体向けソリューション</Link>
           ）
         </li>
-        <li>
-          <Link href="/for-gov">くまウォッチとの情報連携</Link>
-          で住民・観光客への発信チャネル強化
-        </li>
       </ul>
       <p>
-        2026 年秋の見通しは{" "}
+        2026 年秋に向けて春に出した見通しは{" "}
         <Link href="/articles/autumn-forecast-2026">
           2026年 秋のクマ大量出没予報
         </Link>
@@ -295,9 +291,7 @@ export default function Page() {
         で詳しく解説しています。
       </p>
 
-      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：北海道のヒグマと中国地方の食べ物、着床の時期、件数の集計時点など、公的資料と照らして不正確だった記述を直しました。</p>
-
+      <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
           {
@@ -347,6 +341,9 @@ export default function Page() {
           },
         ]}
       />
+
+      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：北海道のヒグマと中国地方の食べ物、着床の時期、件数の集計時点など、公的資料と照らして不正確だった記述を直しました。</p>
     </ArticleShell>
   );
 }

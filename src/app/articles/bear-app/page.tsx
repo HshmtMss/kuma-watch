@@ -34,7 +34,7 @@ export default function Page() {
       <p className="lead">
         <strong>結論</strong>: クマの出没情報源は1つではなく、
         <strong>(1) 市町村の防災メール</strong>、<strong>(2) 都道府県の出没マップ</strong>、
-        <strong>(3) 民間アプリ・SNS</strong>の組み合わせが最強。
+        <strong>(3) 民間アプリ・SNS</strong>を組み合わせるのが確実です。
         それぞれ強みが違うので、自分の活動エリアと頻度に合わせて 2〜3 個並行運用するのが現実的です。
       </p>
 
@@ -42,7 +42,7 @@ export default function Page() {
         label="3行でわかる"
         items={[
           <>
-            出没情報源は1つではない。<strong>市町村防災メール＋都道府県マップ＋民間アプリ/SNS</strong>の組合せが最強。
+            出没情報源は1つではない。<strong>市町村防災メール＋都道府県マップ＋民間アプリ/SNS</strong>を組み合わせる。
           </>,
           <>
             それぞれ<strong>強みが違い、単独では穴がある</strong>。
@@ -128,6 +128,7 @@ export default function Page() {
           <strong>くまウォッチ (kuma-watch.jp)</strong>:
           全国の出没マップをブラウザで提供。
           <Link href="/submit">投稿フォーム</Link>からユーザーも追加可。市町村ページで地区別の出没件数が見られる。
+          地域を登録すると、出没情報を LINE やブラウザの通知で受け取れる（<Link href="/notify">通知の受け取り方</Link>）。
         </li>
         <li>
           <strong>登山系アプリ</strong> (YAMAP、ヤマレコ等):
@@ -229,7 +230,7 @@ export default function Page() {
           "SNS は速報性に強いが裏付けのない情報として扱う。",
           "通知はスマートウォッチ連携で気づきやすくする (圏外では届かない)。",
         ]}
-        footer="情報源は1つに絞らず、市町村 + 県 + 民間 + SNS の 4 段構えがおすすめです。"
+        footer="情報源は1つに絞らず、市町村・県・民間アプリ・SNS の強みを生かして 2〜3 個を組み合わせるのがおすすめです。"
       />
     </ArticleShell>
   );

@@ -124,6 +124,7 @@ export default function Page() {
         詳しい遭遇時の対応は <Link href="/articles/encounter">クマに遭遇したらどうする</Link> を参照。
       </p>
 
+      <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
           {

@@ -59,9 +59,9 @@ export default function Page() {
           { id: "overview", title: "西日本のクマ事情" },
           { id: "kii", title: "近畿 — 紀伊半島と近畿北部" },
           { id: "chugoku", title: "中国地方 — 東中国・西中国の個体群" },
-          { id: "shikoku", title: "四国 — 剣山系の絶滅寸前個体群" },
+          { id: "shikoku", title: "四国 — 剣山系にわずかに残る個体群" },
           { id: "kyushu", title: "九州 — すでに絶滅" },
-          { id: "what-to-do", title: "西日本でハイクするときの構え方" },
+          { id: "what-to-do", title: "西日本の山に入るときの心得" },
           { id: "faq", title: "よくある質問" },
         ]}
       />
@@ -118,7 +118,7 @@ export default function Page() {
         </li>
       </ul>
 
-      <h2 id="shikoku">四国 — 剣山系の絶滅寸前個体群</h2>
+      <h2 id="shikoku">四国 — 剣山系にわずかに残る個体群</h2>
       <ul>
         <li>
           <strong>分布</strong>:
@@ -157,7 +157,7 @@ export default function Page() {
         </li>
       </ul>
 
-      <h2 id="what-to-do">西日本でハイクするときの構え方</h2>
+      <h2 id="what-to-do">西日本の山に入るときの心得</h2>
       <p>
         遭遇を防ぐ方法も、遭遇したときの対処も、他の地域と同じです。
       </p>

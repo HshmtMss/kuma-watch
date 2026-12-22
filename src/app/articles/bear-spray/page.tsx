@@ -178,8 +178,6 @@ export default function Page() {
         遭遇したときの距離別対処は <Link href="/articles/encounter">クマに遭遇したらどうする</Link> で詳しく解説しています。
       </p>
 
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：環境省の推奨要件と消費者庁などの注意喚起に合わせ、噴射の秒数・風向き・携行や保管・使用期限・購入時の注意に関する記述を修正し、裏付けの取れない価格の目安などを削りました。</p>
-
       <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
@@ -235,6 +233,8 @@ export default function Page() {
           },
         ]}
       />
+
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：環境省の推奨要件と消費者庁などの注意喚起に合わせ、噴射の秒数・風向き・携行や保管・使用期限・購入時の注意に関する記述を修正し、裏付けの取れない価格の目安などを削りました。</p>
     </ArticleShell>
   );
 }

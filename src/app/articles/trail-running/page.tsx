@@ -55,7 +55,7 @@ export default function Page() {
 
       <ArticleToc
         items={[
-          { id: "why-risky", title: "なぜトレランは遭遇率が高いか" },
+          { id: "why-risky", title: "なぜトレランは出会い頭の遭遇が起きやすいか" },
           { id: "gear", title: "携行装備 — 軽さとの両立" },
           { id: "time", title: "時間帯の選び方" },
           { id: "route", title: "ルート選定 — 避けるべき条件" },
@@ -65,7 +65,7 @@ export default function Page() {
         ]}
       />
 
-      <h2 id="why-risky">なぜトレランは遭遇率が高いか</h2>
+      <h2 id="why-risky">なぜトレランは出会い頭の遭遇が起きやすいか</h2>
       <ul>
         <li>
           <strong>速度が速い</strong>:
@@ -106,8 +106,8 @@ export default function Page() {
         </li>
         <li>
           <strong>クマ鈴</strong>:
-          沢音や雨音で響かないこともあるが、無いよりはマシ。
-          <Link href="/articles/bear-bell">議論あり</Link>。
+          沢音や雨音で響かないこともあるが、人の存在を知らせる助けになる。
+          効果と限界は<Link href="/articles/bear-bell">クマ鈴の効果と使い方</Link>。
         </li>
         <li>
           <strong>携帯電話</strong>:
@@ -170,10 +170,6 @@ export default function Page() {
         <li>
           <strong>事故時の通報</strong>:
           単独で意識を失うと通報できない。
-        </li>
-        <li>
-          <strong>SNS グループ参加</strong>:
-          同じ山域のランナーをマッチングするコミュニティで仲間を探すのも有効。
         </li>
       </ul>
 

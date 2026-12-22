@@ -5,6 +5,7 @@ import { KeyPoints } from "@/components/ArticleCards";
 import ArticleToc from "@/components/ArticleToc";
 import ArticleFaq from "@/components/ArticleFaq";
 import { getArticle } from "@/lib/articles-meta";
+import { wildlifeDsUrl } from "@/lib/company-links";
 
 const meta = getArticle("autumn-forecast-2026")!;
 
@@ -141,7 +142,7 @@ export default function Page() {
       </ul>
       <p>
         ハイパーフェイジア期の詳細は{" "}
-        <Link href="/articles/autumn">秋のクマ対策 — なぜ秋が最も危険なのか</Link>
+        <Link href="/articles/autumn">秋のクマ対策 — 秋に出没が増える理由と備え</Link>
         を参照してください。
       </p>
 
@@ -235,7 +236,7 @@ export default function Page() {
           <Link href="/place/北海道">北海道の出没マップ →</Link>
         </li>
         <li>
-          <strong>富山県・群馬県・長野県</strong> — 中部山岳地域。スキー場・観光地周辺で例年通り注意
+          <strong>富山県・群馬県・長野県</strong> — 中部山岳地域。観光地・登山道の周辺で例年どおり注意
         </li>
       </ul>
       <p>
@@ -290,6 +291,9 @@ export default function Page() {
           猟友会・警察との三者連携体制を 8 月までに再確認
         </li>
         <li>
+          2025 年 9 月に始まった「緊急銃猟」（市街地などで市町村長の判断により銃猟ができる制度）を実際に行う場合の手順や、周辺住民の安全確保・周知の方法を確認しておく
+        </li>
+        <li>
           AI 検知カメラ・モンスターウルフ等の{" "}
           <Link href="/products?for=gov">自治体向け対策ソリューション</Link>
           の導入検討
@@ -298,9 +302,16 @@ export default function Page() {
           公式 HP の出没情報ページの更新運用を再点検（更新が止まると住民への通知が遅れる）
         </li>
         <li>
-          くまウォッチの{" "}
-          <Link href="/for-gov">自治体連携</Link>
-          で、住民・観光客に届く情報チャネルを確保
+          住民・観光客に出没情報が届く経路（防災メール・LINE・地図など）を確認しておく。
+          過去の出没データを地域の対策計画に生かす方法は、運営会社の{" "}
+          <a
+            href={wildlifeDsUrl("kumawatch", "article-autumn-forecast-2026")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            野生動物対策のデータサイエンス
+          </a>
+          {" "}でも紹介しています
         </li>
       </ul>
 

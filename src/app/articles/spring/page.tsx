@@ -53,7 +53,7 @@ export default function Page() {
 
       <ArticleToc
         items={[
-          { id: "why-spring", title: "なぜ春が危険なのか" },
+          { id: "why-spring", title: "春に注意が必要な理由" },
           { id: "mother-cub", title: "子連れの母グマには特に注意" },
           { id: "sansai", title: "山菜採りでの遭遇事故" },
           { id: "trail", title: "春の登山で気をつけること" },
@@ -63,7 +63,7 @@ export default function Page() {
         ]}
       />
 
-      <h2 id="why-spring">なぜ春が危険なのか</h2>
+      <h2 id="why-spring">春に注意が必要な理由</h2>
       <p>
         ツキノワグマ・ヒグマとも、3〜5 月ごろに冬眠から覚めて活動を再開します。
         冬眠中はほぼ何も食べずに過ごすため、冬眠明けのクマは体重を大きく減らしています。
@@ -87,7 +87,7 @@ export default function Page() {
 
       <h2 id="sansai">山菜採りでの遭遇事故</h2>
       <p>
-        クマの生息域内での人身被害で最も多いのが、山菜・キノコ採り中の事故です。理由は:
+        山菜・キノコ採り中の事故は、クマによる人身被害の中で例年多く報告されています。起きやすい理由は次のとおりです。
       </p>
       <ul>
         <li>クマもタケノコやフキなどの山菜を食べるので場所が重なる</li>
@@ -192,6 +192,7 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：春のクマの食べ物や山菜採りでの事故の説明、襲われたときの防御姿勢などを、環境省「クマ類の出没対応マニュアル」に合わせて修正し、裏付けの取れない数字や説明を削りました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：山菜・キノコ採り中の事故を「人身被害で最も多い」と言い切っていた記述を、近年の集計に合わせて「例年多く報告されている」に改めました。</p>
     </ArticleShell>
   );
 }

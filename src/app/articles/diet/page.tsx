@@ -134,8 +134,6 @@ export default function Page() {
         くまウォッチの地域ページで季節ごとの目撃傾向を確認しつつ、食性カレンダーを重ねて見ると予測精度が上がります。
       </p>
 
-      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
-      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：夏の果実の例や冬眠の時期、蜂の巣・サケに関する説明を環境省の資料に合わせて改め、出典で確かめられない記述を削りました。</p>
 
       <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
@@ -182,6 +180,9 @@ export default function Page() {
           },
         ]}
       />
+
+      <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：夏の果実の例や冬眠の時期、蜂の巣・サケに関する説明を環境省の資料に合わせて改め、出典で確かめられない記述を削りました。</p>
     </ArticleShell>
   );
 }

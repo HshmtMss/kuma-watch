@@ -148,7 +148,7 @@ export default function Page() {
         </li>
         <li>
           <strong>クマよけスプレー</strong>:
-          アラスカでの約 20 年分の使用事例の調査では、92% でクマの攻撃や食べ物あさりなどの行動を止めた
+          アラスカでの約 20 年分の使用事例の調査 (Smith ほか 2008) では、ヒグマに使った場面の約 92%、アメリカクロクマでは約 90% で、攻撃や食べ物あさりなどの行動を止めた
           (<Link href="/articles/bear-spray">クマよけスプレーの使い方</Link>)。
         </li>
         <li>
@@ -204,6 +204,7 @@ export default function Page() {
       />
 
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：出典で確かめられなかった数字や効果の断定を削り、環境省のマニュアルなど公的な指針に沿った内容に改めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：クマよけスプレーの効果の数字を、原論文どおりクマの種類ごとの値に改めました。</p>
 
       <ArticleSummary
         points={[

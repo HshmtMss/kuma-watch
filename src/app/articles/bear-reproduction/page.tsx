@@ -60,7 +60,7 @@ export default function Page() {
           { id: "birth", title: "冬眠中の出産" },
           { id: "newborn", title: "とても小さく生まれる子グマ" },
           { id: "mother-cub", title: "母子関係と子別れ" },
-          { id: "vet-implication", title: "保全・管理からの含意" },
+          { id: "vet-implication", title: "保全・管理で大切なこと" },
           { id: "faq", title: "よくある質問" },
         ]}
       />
@@ -135,7 +135,7 @@ export default function Page() {
         <li>子別れは繁殖期（初夏）と同じころに起きる</li>
         <li>
           親から離れた若いオスは、生まれた場所から離れて移動する（分散）。
-          これが春から夏に人の生活圏への出没が増える要因になる（環境省）
+          これが、春から夏に人の生活圏への出没が増える要因の一つとされる（環境省）
         </li>
       </ul>
       <p>
@@ -144,7 +144,7 @@ export default function Page() {
         <Link href="/articles/spring">春のクマ対策 — 母グマの保護本能</Link> も参照。
       </p>
 
-      <h2 id="vet-implication">保全・管理からの含意</h2>
+      <h2 id="vet-implication">保全・管理で大切なこと</h2>
       <ul>
         <li>
           <strong>栄養と繁殖</strong>: 秋の栄養状態が妊娠に影響すると考えられるため、

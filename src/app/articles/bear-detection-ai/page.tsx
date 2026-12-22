@@ -5,6 +5,7 @@ import { KeyPoints } from "@/components/ArticleCards";
 import ArticleToc from "@/components/ArticleToc";
 import ArticleFaq from "@/components/ArticleFaq";
 import { getArticle } from "@/lib/articles-meta";
+import { wildlifeDsUrl } from "@/lib/company-links";
 
 const meta = getArticle("bear-detection-ai")!;
 
@@ -31,18 +32,22 @@ export default function Page() {
   return (
     <ArticleShell meta={meta}>
       <p className="lead">
-        クマ検知 AI とは、監視カメラやドローンの映像からクマを自動で識別する技術です。
-        <strong>獣医工学ラボ (リサーチコーディネート株式会社)</strong> も、クマなど野生動物の対策や AI による画像認識の社会実装に取り組んでいます。
+        <strong>結論</strong>: クマ検知 AI は、カメラやドローンの映像からクマを自動で見分けて、人に早く知らせるための技術です。
+        24 時間見張れる一方で、夜や霧、木の陰では見落としや誤検知が起こります。
+        <strong>電気柵や誘引物の管理、人の見回りの「代わり」ではなく「補い」</strong>として使うのが基本です。
       </p>
 
       <KeyPoints
-        label="ポイント"
+        label="3行でわかる"
         items={[
           <>
-            クマ検知AIは<strong>監視カメラ・ドローン映像からクマを自動識別</strong>する技術。
+            クマ検知AIは<strong>カメラ・ドローンの映像からクマを自動で見分けて知らせる</strong>技術。
           </>,
           <>
-            獣医工学ラボも<strong>野生動物対策と AI 画像認識の社会実装</strong>に取り組んでいる。
+            夜間・霧・木の陰などでは<strong>見落としや誤検知</strong>がある。
+          </>,
+          <>
+            電気柵・誘引物の管理・見回りを<strong>置き換えるのではなく補う</strong>ものとして使う。
           </>,
         ]}
       />
@@ -50,7 +55,7 @@ export default function Page() {
       <ArticleToc
         items={[
           { id: "what-is", title: "クマ検知 AI とは" },
-          { id: "history", title: "開発の経緯" },
+          { id: "sources", title: "どんな映像に使えるか" },
           { id: "how-it-works", title: "仕組み — 映像から個体を検出する" },
           { id: "use-cases", title: "実装シーン — どこで使われているか" },
           { id: "limits", title: "AI の限界と注意点" },
@@ -71,15 +76,9 @@ export default function Page() {
         現地での警告音・回転灯などにつなげることで、出没を人に知らせるまでの時間を短縮できます。
       </p>
 
-      <h2 id="history">開発の経緯</h2>
+      <h2 id="sources">どんな映像に使えるか</h2>
       <p>
-        獣医工学ラボの運営母体である<strong>リサーチコーディネート株式会社</strong>は、
-        2017 年に獣医学的研究支援事業として創業、2018 年に法人化しました。
-        動物の行動解析から始まり、人の動作解析や生体情報の解析へと広げたのち、
-        クマなど野生動物の対策や AI による画像認識の社会実装に取り組んでいます。
-      </p>
-      <p>
-        クマ検知 AI の活用先としては、たとえば次のようなものがあります。
+        クマ検知 AI に読み込ませる映像には、たとえば次のようなものがあります。
       </p>
       <ul>
         <li>固定監視カメラ (集落・農地・登山口・キャンプ場の入口)</li>
@@ -165,14 +164,19 @@ export default function Page() {
       </p>
       <ul>
         <li>個体識別による「同一個体の追跡」と、行動パターンに基づく出没予測</li>
-        <li>気象・果実豊凶データと連動した出没確率の地域別予報 (くまウォッチの発展形)</li>
-        <li>ドローンによる自動巡回・追い払い (誘導は獣医師監修で慎重に)</li>
+        <li>気象やブナ・ミズナラの実りのデータと組み合わせた、地域ごとの出没予測</li>
+        <li>ドローンによる巡回や追い払い (動物や周りの人への影響に配慮して慎重に)</li>
         <li>住民投稿アプリからのリアルタイム取り込み</li>
       </ul>
 
       <p>
-        くまウォッチは、自治体などの公開データや住民からの投稿を集約して、誰もが無料で使える形に整えるプロジェクトです。
-        AI 単体ではなく、<strong>データ・現場・住民の 3 つを繋ぐ</strong>のが獣医工学ラボの基本姿勢です。
+        どの方向に進んでも、<strong>AI だけで出没を防げるわけではありません</strong>。
+        検知した情報を誰がどう受け取り、どう動くかという地域の仕組みとセットで考えることが大切です。
+      </p>
+      <p>
+        くまウォッチは、自治体などの公開データや住民からの投稿を集めて、誰でも無料で見られる形に整えています。
+        運営する獣医師のチームは、出没や被害の記録を地域の対策づくりに生かす取り組みも行っています
+        (<a href={wildlifeDsUrl("kumawatch", "article-bear-detection-ai")} target="_blank" rel="noopener noreferrer">野生動物対策のデータサイエンス</a>)。
       </p>
 
       <ArticleFaq
@@ -184,8 +188,8 @@ export default function Page() {
           },
           {
             q: "クマ検知 AI を導入したい自治体はどうすればいい？",
-            a: "獣医工学ラボにご相談ください。くまウォッチの「法人・自治体の方へ」ページからもご相談いただけます。",
-            aText: "獣医工学ラボにご相談ください。くまウォッチの「法人・自治体の方へ」ページからもご相談いただけます。",
+            a: "まず、検知した情報を誰が受け取り、どう動くか (見回り・住民への連絡・追い払いなど) を決めておくことが大切です。そのうえで、設置場所の電源・通信、誤検知を確認する手順を考えます。国や都道府県の鳥獣被害対策の交付金で ICT 機器を導入している例もあるので、担当部署や都道府県に相談するとよいでしょう。",
+            aText: "まず、検知した情報を誰が受け取り、どう動くか (見回り・住民への連絡・追い払いなど) を決めておくことが大切です。そのうえで、設置場所の電源・通信、誤検知を確認する手順を考えます。国や都道府県の鳥獣被害対策の交付金で ICT 機器を導入している例もあるので、担当部署や都道府県に相談するとよいでしょう。",
           },
           {
             q: "誤検知 (誤報) でパニックにならない？",
@@ -202,11 +206,12 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：会社の沿革を公式の会社概要に合わせ、確認できなかった開発時期・運用原則・導入事例・通知手段・研究応用の記述を、確かめられる内容に改めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：確認できない開発開始時期の記載をなくし、冒頭で AI 検知の使いどころと限界が分かるように構成を改め、自治体向けの質問への答えを導入の手順に沿った内容にしました。</p>
 
       <p className="mt-6">
         <strong>関連リンク:</strong>{" "}
-        <Link href="/research">獣医工学ラボの分析レポート</Link> /{" "}
-        <Link href="/for-gov">法人・自治体のご相談</Link> /{" "}
+        <Link href="/research">くまウォッチの分析レポート</Link> /{" "}
+        <Link href="/articles/electric-fence">電気柵の効果と補助金</Link> /{" "}
         <Link href="/articles/bear-app">クマ情報アプリ・防災メール</Link>
       </p>
     </ArticleShell>

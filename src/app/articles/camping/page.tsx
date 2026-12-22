@@ -82,7 +82,7 @@ export default function Page() {
       </p>
       <ul>
         <li><strong>整地された区画内</strong>: 場外・林の縁は避ける</li>
-        <li><strong>炊事場から少し離す</strong>: 食料の匂いがテントに残るリスクを下げる</li>
+        <li><strong>調理場所から離す</strong>: 食料の匂いがテントに残るのを防ぐ。環境省のマニュアルは、調理場所と寝る場所を 60m 以上、できれば 100m 離すことを目安にしている</li>
         <li><strong>水場・沢から離す</strong>: 沢沿いはクマが人の立てる音に気付きにくい</li>
         <li><strong>果樹のある場所は避ける</strong>: 落果がクマを誘引</li>
         <li><strong>夜間に明るい場所</strong>: トイレ・管理棟近くだと警戒できる</li>
@@ -107,11 +107,11 @@ export default function Page() {
         </li>
         <li>
           <strong>ベアハング</strong>:
-          地面から 4m 以上、幹から 2m 以上離した枝に食料を吊るす (バックパックキャンプ向け。詳しくは <Link href="/articles/bear-canister">フードコンテナとフードハング</Link>)
+          食料をできるだけ高く、幹や周りの枝から離して木に吊るす。米国の国立公園では「地上約 3m 以上・幹から約 1.2m 以上」などの基準がある (バックパックキャンプ向け。詳しくは <Link href="/articles/bear-canister">フードコンテナとフードハング</Link>)
         </li>
         <li>
-          <strong>食料・調味料・歯磨き粉・日焼け止め まで匂うもの全て</strong>:
-          これらをまとめて保管
+          <strong>匂いのするものは全部まとめて保管</strong>:
+          食料・調味料だけでなく、歯磨き粉・日焼け止めなども対象
         </li>
       </ul>
 
@@ -209,6 +209,7 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：テントの外でクマを見たときの対処を、大声を出さずに建物や車へ避難する公的指針に沿った内容に改め、裏付けの取れない表現を弱めました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：フードハングの高さと調理場所からの距離を、米国立公園の基準と環境省のマニュアルに沿った数字に改めました。</p>
     </ArticleShell>
   );
 }

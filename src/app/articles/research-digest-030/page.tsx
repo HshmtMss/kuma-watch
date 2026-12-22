@@ -266,6 +266,39 @@ export default function Page() {
             href: "https://doi.org/10.1016/j.tree.2016.05.006",
             linkText: "DOI: 10.1016/j.tree.2016.05.006 →",
           },
+          {
+            title: "Coexistence between wildlife and humans at fine spatial scales（チトワンのトラの例）",
+            citation: (
+              <>
+                Carter, N. H., Shrestha, B. K., Karki, J. B., Pradhan, N. M. B., &amp; Liu, J. (2012).{" "}
+                <em className="not-italic">PNAS</em> 109(38): 15360–15365.
+              </>
+            ),
+            href: "https://doi.org/10.1073/pnas.1210490109",
+            linkText: "DOI: 10.1073/pnas.1210490109 →",
+          },
+          {
+            title: "Adaptable Neighbours: Movement Patterns of GPS-Collared Leopards in Human Dominated Landscapes in India（インドのヒョウの例）",
+            citation: (
+              <>
+                Odden, M., Athreya, V., Rattan, S., &amp; Linnell, J. D. C. (2014).{" "}
+                <em className="not-italic">PLoS ONE</em> 9(11): e112044.
+              </>
+            ),
+            href: "https://doi.org/10.1371/journal.pone.0112044",
+            linkText: "DOI: 10.1371/journal.pone.0112044 →",
+          },
+          {
+            title: "Shoot, shovel and shut up: cryptic poaching slows restoration of a large carnivore in Europe（スカンジナビアのオオカミの例）",
+            citation: (
+              <>
+                Liberg, O., Chapron, G., Wabakken, P., Pedersen, H. C., Hobbs, N. T., &amp; Sand, H. (2012).{" "}
+                <em className="not-italic">Proceedings of the Royal Society B</em> 279(1730): 910–915.
+              </>
+            ),
+            href: "https://doi.org/10.1098/rspb.2011.1275",
+            linkText: "DOI: 10.1098/rspb.2011.1275 →",
+          },
         ]}
       />
 

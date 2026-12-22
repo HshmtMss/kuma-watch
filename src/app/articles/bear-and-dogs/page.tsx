@@ -241,11 +241,11 @@ export default function Page() {
                 電気柵など他の対策との併用が前提。犬だけでは犬が襲われるおそれがある
               </td>
             </tr>
-            <tr className="bg-red-50/40">
+            <tr className="bg-stone-50/40">
               <td className="px-3 py-2 font-semibold">登山・トレッキング</td>
-              <td className="px-3 py-2 text-red-700">✕ 推奨しない</td>
+              <td className="px-3 py-2 text-stone-600">△ 条件付き</td>
               <td className="px-3 py-2 text-stone-600">
-                リードなしの犬連れは襲撃リスクが上がる。リード必須
+                リードなしの犬連れはクマとのトラブルが増える。連れて行くならリード必須で、クマの多い山域は避ける
               </td>
             </tr>
             <tr className="bg-red-50/40">
@@ -282,7 +282,13 @@ export default function Page() {
           },
           {
             q: "犬連れで登山するとき、クマ鈴は必要ですか?",
-            a: "必要です。犬の声をクマよけとして当てにしないでください。クマ鈴を首輪に付けるか、登山者自身が携帯してください。詳細は《クマ鈴の効果と使い方》を参照。",
+            a: (
+              <>
+                必要です。犬の声をクマよけとして当てにしないでください。クマ鈴を首輪に付けるか、登山者自身が携帯してください。詳細は{" "}
+                <Link href="/articles/bear-bell">クマ鈴の効果と使い方</Link>
+                を参照してください。
+              </>
+            ),
             aText:
               "必要。犬の鳴き声をクマよけとして当てにしない。首輪に鈴または登山者が携帯。",
           },

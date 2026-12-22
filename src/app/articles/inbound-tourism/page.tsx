@@ -121,11 +121,6 @@ export default function Page() {
               <td className="px-3 py-2">ツキノワグマ</td>
             </tr>
             <tr>
-              <td className="px-3 py-2 font-semibold">屋久島</td>
-              <td className="px-3 py-2">鹿児島県</td>
-              <td className="px-3 py-2">なし</td>
-            </tr>
-            <tr>
               <td className="px-3 py-2 font-semibold">立山・剱岳</td>
               <td className="px-3 py-2">富山県</td>
               <td className="px-3 py-2">ツキノワグマ</td>
@@ -143,6 +138,10 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+      <p>
+        反対に、九州 (屋久島など) にはクマは生息していないとされます。
+        「日本の山ならどこにでもクマがいる」わけではないので、地域に合わせて伝え分けてください。
+      </p>
       <p>
         観光地別の出没傾向は{" "}
         <Link href="/spot">観光地ページ</Link>
@@ -204,7 +203,7 @@ export default function Page() {
           <strong>中国語（簡体字・繁体字）</strong> — 中国・台湾・香港からの訪日客が多い
         </li>
         <li>
-          <strong>韓国語</strong> — 2024 年の国・地域別訪日客数で 1 位
+          <strong>韓国語</strong> — 2024 年・2025 年の国・地域別訪日客数で 1 位 (JNTO)
         </li>
         <li>
           <strong>ベトナム語・タイ語</strong> — 東南アジア観光客の増加
@@ -264,6 +263,7 @@ export default function Page() {
         これらの取り組みは、日本のインバウンド観光地でも段階的に導入する価値があります。
       </p>
 
+      <h2 id="faq" className="!mt-12">よくある質問</h2>
       <ArticleFaq
         items={[
           {
@@ -301,6 +301,7 @@ export default function Page() {
 
       <p className="text-sm text-stone-500">2026 年 10 月 30 日 改訂：内容を出典と照らし合わせ、事実と異なっていた記述を修正しました。</p>
       <p className="text-sm text-stone-500">2026 年 12 月 3 日 改訂：観光地の所在地（知床・熊野古道）と 119 番の多言語対応の説明を正し、攻撃された場合の対応を環境省マニュアルに沿った内容にしました。</p>
+      <p className="text-sm text-stone-500">2026 年 12 月 11 日 改訂：クマの生息地の表から屋久島 (クマはいない) を外して説明を本文に移し、訪日客数の国・地域別順位を 2025 年の JNTO 発表に合わせて補いました。</p>
     </ArticleShell>
   );
 }
