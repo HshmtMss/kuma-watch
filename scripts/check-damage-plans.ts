@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp"]);
 
 /** PDF テキストを数字照合用に正規化 (全角→半角, カンマ・空白除去は数字の中だけ)。 */
 function normalizeText(t: string): string {
@@ -46,7 +46,9 @@ function normalizeText(t: string): string {
     .replace(/[，,]/g, "")
     .replace(/．/g, ".")
     // pdftotext が小数点の前に空白を入れることがある (「252 .3a」)
-    .replace(/([0-9])\s+\.([0-9])/g, "$1.$2");
+    .replace(/([0-9])\s+\.([0-9])/g, "$1.$2")
+    // 「1億 547万円」は千円単位の 105470 としても照合できるよう、後ろに書き足す
+    .replace(/([0-9]+)\s*億\s*([0-9]+)\s*万/g, (m, oku, man) => `${m} ${Number(oku) * 100000 + Number(man) * 10} `);
 }
 
 function numberAppears(text: string, n: number): boolean {

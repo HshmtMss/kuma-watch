@@ -1,9 +1,13 @@
 import { FileText } from "lucide-react";
+import { jstToday } from "@/lib/jst-date";
 import { wildlifeDsUrl } from "@/lib/company-links";
 import {
   formatAmountK,
   formatAreaA,
+  areaWideLabel,
+  isAreaWideJoint,
   isBearSpecies,
+  isPlanExpired,
   SAMPLE_REPORT,
   type DamagePlan,
 } from "@/lib/damage-plans";
@@ -81,6 +85,12 @@ export default function DamagePlanPanel({
         の内容を、原本の数字のまま整理しました。
         {plan.status === "joint" && plan.jointWith?.length
           ? `この計画は${plan.jointWith.join("・")}と共同で作られています。`
+          : ""}
+        {isAreaWideJoint(plan)
+          ? `被害の数字は${areaWideLabel(plan)}の値で、${plan.muni}だけの内訳は計画書にありません。`
+          : ""}
+        {isPlanExpired(plan, jstToday())
+          ? "この計画の期間は終わっていますが、新しい計画が公開されていないため、公開されている最新版を載せています。"
           : ""}
       </p>
 

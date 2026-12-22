@@ -7,7 +7,7 @@ import DistributionSection from "@/components/DistributionSection";
 import { getPlaceCell } from "@/lib/place-index";
 import {
   formatAmountK,
-  getDamagePlan,
+  getDamagePlanByName,
   getDistribution,
   neighborPlans,
   speciesTotals,
@@ -40,8 +40,7 @@ function decode(v: string): string {
 }
 
 function lookup(pref: string, muni: string) {
-  const hit = verifiedPlanMunis().find((m) => m.pref === pref && m.muni === muni);
-  return hit ? getDamagePlan(hit.cityCode) : null;
+  return getDamagePlanByName(pref, muni);
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

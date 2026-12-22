@@ -37,7 +37,7 @@ import BearGearAffiliate from "@/components/BearGearAffiliate";
 import GovContactCta from "@/components/GovContactCta";
 import { isGovCtaReleased } from "@/lib/gov-cta-flag";
 import DamagePlanTeaser from "@/components/DamagePlanTeaser";
-import { getDamagePlan } from "@/lib/damage-plans";
+import { getDamagePlan, getDamagePlanByName } from "@/lib/damage-plans";
 import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 import OenCard from "@/components/OenCard";
 import { isPushReleased } from "@/lib/push-flag";
@@ -266,7 +266,7 @@ export default async function MuniPage({ params }: Props) {
   // 自治体向けの別ページ (/wildlife) に置く。そこで担当者向けの案内をするので、
   // この市町村ページでは GovContactCta を重ねて出さない。
   const damagePlan = isDamagePlanReleased()
-    ? getDamagePlan(masterEntry?.cityCode)
+    ? (getDamagePlan(masterEntry?.cityCode) ?? getDamagePlanByName(pref, muni))
     : null;
 
   // データ取得対象の city 一覧。政令市の親は配下の区を合算する。

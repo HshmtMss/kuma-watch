@@ -1,6 +1,8 @@
 import Link from "next/link";
 import {
+  areaWideLabel,
   formatAmountK,
+  isAreaWideJoint,
   speciesTotals,
   type DamagePlan,
 } from "@/lib/damage-plans";
@@ -30,10 +32,12 @@ export default function DamagePlanTeaser({
   return (
     <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5">
       <h2 className="m-0 text-base font-bold text-stone-900">
-        {muni}で農作物の被害が多い動物
+        {isAreaWideJoint(plan) ? `${muni}を含む地域` : muni}で農作物の被害が多い動物
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-stone-700">
-        {muni}の鳥獣被害防止計画によると、
+        {isAreaWideJoint(plan)
+          ? `${muni}が加わる鳥獣被害防止計画によると、${areaWideLabel(plan)}で、`
+          : `${muni}の鳥獣被害防止計画によると、`}
         {d?.year ? `${d.year}の` : ""}農作物の被害
         {d?.totalAmountK != null ? `は合計 ${formatAmountK(d.totalAmountK)}で、` : "が"}
         多いのは

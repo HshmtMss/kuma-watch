@@ -2308,55 +2308,640 @@
   {
     "cityCode": "03207",
     "muni": "久慈市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "久慈市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.kuji.lg.jp/material/files/group/26/R7-R9kujisityoujuuhigaibousikeikaku.pdf",
+    "sourcePage": "https://www.city.kuji.iwate.jp/sangyokowankoyo/norinsuisangyo/nogyo/202403290923.html",
+    "createdFY": "令和７年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "ツキノワグマ",
+      "ニホンジカ",
+      "イノシシ",
+      "ハクビシン",
+      "カラス",
+      "ハト",
+      "カワウ",
+      "カモシカ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
-      "totalAmountK": null,
-      "totalAreaA": null,
-      "page": null
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "ツキノワグマ",
+          "crops": "飼料作物、野菜、果樹",
+          "areaA": 22,
+          "amountK": 371,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "稲",
+          "areaA": 2,
+          "amountK": 26,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲、飼料作物",
+          "areaA": 2,
+          "amountK": 20,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ハト",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カモシカ",
+          "crops": null,
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 417,
+      "totalAreaA": 26,
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "計画は公開されている(検索結果の抜粋: 久慈市鳥獣被害防止計画、計画作成年度 令和７年度、計画期間 令和７年度～令和９年度、担当 産業経済部農政課)が、PDF https://www.city.kuji.lg.jp/material/files/group/26/R7-R9kujisityoujuuhigaibousikeikaku.pdf と公表ページ https://www.city.kuji.iwate.jp/sangyokowankoyo/norinsuisangyo/nogyo/202403290923.html (旧ドメイン、現 city.kuji.lg.jp) はいずれもサーバ側の自動アクセス遮断(HTTP 403 Access Denied)で取得できず、表の数値は未確認。ブラウザで手動取得すれば抽出可能。数値は入れていない。",
+    "targets": [
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 371,
+        "currentYear": "令和５年度",
+        "target": 171,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 22,
+        "currentYear": "令和５年度",
+        "target": 14,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 26,
+        "currentYear": "令和５年度",
+        "target": 11,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和５年度",
+        "target": 1,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 20,
+        "currentYear": "令和５年度",
+        "target": 3.5,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和５年度",
+        "target": 1,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 120
+          },
+          {
+            "year": "令和８年度",
+            "heads": 120
+          },
+          {
+            "year": "令和９年度",
+            "heads": 120
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "カラス、ハト",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 70
+          },
+          {
+            "year": "令和８年度",
+            "heads": 70
+          },
+          {
+            "year": "令和９年度",
+            "heads": 70
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 35
+          },
+          {
+            "year": "令和８年度",
+            "heads": 35
+          },
+          {
+            "year": "令和９年度",
+            "heads": 35
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ツキノワグマ",
+        "note": "7～10月に飼料用デントコーンの食害が中心。生息域と生活圏が重なる山間部の農地で多い。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "稲や農作物に被害。被害・目撃件数とも増えており生息数も広がっている。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "飼料作物と畑作物の被害が増加。被害・目撃件数が増え生息域が広がっている。",
+        "page": 2
+      },
+      {
+        "species": "ハクビシン",
+        "note": "畑作物や家畜飼料に小規模な被害。建物の糞尿被害も増えている。",
+        "page": 3
+      },
+      {
+        "species": "カモシカ",
+        "note": "R5年頃から目撃・被害報告が増加。シカとの判別が難しく単独の被害量は計上していない。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "実施隊員の技術向上と新たな捕獲の担い手の確保・育成が必要",
+        "page": 3
+      },
+      {
+        "note": "捕獲個体の処理。焼却場の処理能力や夜間・休日の処理が狩猟者の負担",
+        "page": 3
+      },
+      {
+        "note": "ツキノワグマの市街地出没時の対応",
+        "page": 4
+      },
+      {
+        "note": "地域が広く防護柵の効果的な設置と維持管理が難しい",
+        "page": 4
+      }
+    ],
+    "extractNotes": "被害面積 ha→a換算(0.22ha→22a 等)、被害金額 円→千円換算(371,000円→371 等)。被害の現状表に「計」行あり(0.26ha・417,000円)をそのまま採用。軽減目標の面積も ha→a換算。カラス、ハトの捕獲計画は単位が「羽」(heads に羽数を記載)。ツキノワグマ・カモシカは捕獲計画「設定しない」、ハクビシンは「可能な限り捕獲する」、カワウは「被害状況に応じて捕獲頭数を計画する」で数値なし。前回は403で取得できなかったが2026-12-22に取得。公表ページURLは旧ドメイン表記(未再取得)。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03208",
     "muni": "遠野市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "single",
+    "planTitle": "遠野市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.tono.lg.jp/material/files/group/13/20240112-152512.pdf",
+    "sourcePage": "https://www.city.tono.lg.jp/sangyo-machizukuri/sangyoshinko/1/3/1675.html",
+    "createdFY": "令和５年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "ツキノワグマ",
+      "イノシシ",
+      "ハクビシン",
+      "カラス"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "稲",
+          "areaA": 3912,
+          "amountK": 51370,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "麦類",
+          "areaA": 21,
+          "amountK": 17,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "豆類",
+          "areaA": 110,
+          "amountK": 226,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "雑穀",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "果樹",
+          "areaA": 167,
+          "amountK": 9728,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "飼料作物",
+          "areaA": 4948,
+          "amountK": 29935,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜",
+          "areaA": 244,
+          "amountK": 11420,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "いも類",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "工芸作物",
+          "areaA": 58,
+          "amountK": 2777,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "その他",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "配合飼料",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "稲",
+          "areaA": 32,
+          "amountK": 417,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "果樹",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "野菜",
+          "areaA": 2,
+          "amountK": 28,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲",
+          "areaA": 8,
+          "amountK": 104,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "その他",
+          "areaA": 1,
+          "amountK": 83,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "稲",
+          "areaA": 11,
+          "amountK": 139,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "豆類",
+          "areaA": 19,
+          "amountK": 39,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹",
+          "areaA": 1,
+          "amountK": 10,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜",
+          "areaA": 117,
+          "amountK": 2688,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "稲",
+          "areaA": 8,
+          "amountK": 96,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "野菜",
+          "areaA": 14,
+          "amountK": 178,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "市の鳥獣被害防止計画PDFを見つけられなかった。Web検索(「遠野市 鳥獣被害防止計画」等、city.tono.lg.jp/city.tono.iwate.jp 限定検索を含む)で該当なし。市公式サイト https://www.city.tono.iwate.jp/ (→ https://www.city.tono.lg.jp/) は自動アクセスに HTTP 403 を返し、サイト内をたどれなかった。県資料(https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/025/184/r8.6_tyoujyuuhigaibousitaisakusuisin.pdf)に遠野市の被害金額減少の言及はあるが計画本体ではない。",
-    "hasDiscrepancy": false,
-    "verified": false,
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 105470,
+        "currentYear": "令和４年度",
+        "target": 95970,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 9460,
+        "currentYear": "令和４年度",
+        "target": 8600,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 450,
+        "currentYear": "令和４年度",
+        "target": 400,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 30,
+        "currentYear": "令和４年度",
+        "target": 20,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 190,
+        "currentYear": "令和４年度",
+        "target": 170,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和４年度",
+        "target": null,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 2880,
+        "currentYear": "令和４年度",
+        "target": 2620,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 150,
+        "currentYear": "令和４年度",
+        "target": 130,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": 270,
+        "currentYear": "令和４年度",
+        "target": 240,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": 20,
+        "currentYear": "令和４年度",
+        "target": 10,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 50
+          },
+          {
+            "year": "令和６年度",
+            "heads": 50
+          },
+          {
+            "year": "令和７年度",
+            "heads": 50
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 30
+          },
+          {
+            "year": "令和６年度",
+            "heads": 30
+          },
+          {
+            "year": "令和７年度",
+            "heads": 30
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 500
+          },
+          {
+            "year": "令和６年度",
+            "heads": 500
+          },
+          {
+            "year": "令和７年度",
+            "heads": 500
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンジカ",
+        "note": "被害額は稲・牧草・野菜の順。面積は減ったが被害額はH30以降増加。生息域は市内全域。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "農作物被害は減少傾向。水稲やトウモロコシの食害、日中の農地居座りや人家周辺の出没がある。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "R2に市内で初捕獲。以後目撃・被害情報が増え、水稲の食害や押し倒しがある。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "市内全域に生息とみられ、野菜・果樹の食害や住居での糞尿被害がある。",
+        "page": 3
+      },
+      {
+        "species": "カラス",
+        "note": "水稲・野菜の食害に加え、牛の背中を傷付ける家畜被害や糞害もある。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "シカの捕獲頭数は増えたが被害額の改善に至っていない",
+        "page": 3
+      },
+      {
+        "note": "捕獲個体の処理負担が大きく、捕獲機材も不足",
+        "page": 3
+      },
+      {
+        "note": "捕獲の担い手確保と捕獲技術の向上・習得",
+        "page": 3
+      },
+      {
+        "note": "柵の未設置地域への被害の移りがあり、広域的な柵の新設・再編の検討が必要",
+        "page": 4
+      }
+    ],
+    "extractNotes": "市の有害鳥獣対策ページに掲載の最新版は令和5年度～令和7年度の計画(令和8年度以降の版は2026-12-22時点で同ページに未掲載)。被害の現状表は鳥獣×品目の内訳のみで鳥獣別・全体の合計行なし(total は null)。面積 ha→a換算。軽減目標は万円→千円(×10)、ha→a(×100)換算。シカ現状値「１億547万円」=105,470千円で、品目内訳を足すと105,473千円(端数処理による差とみられる)。イノシシの被害面積は現状・目標とも「0.1㏊未満」のため null。目標は「各年度３％減」との注記あり。捕獲計画: ニホンジカは「上限なし」、ツキノワグマは「設定しない」で数値なし。イノシシ50・ハクビシン30・カラス500は単位の記載なし。侵入防止柵整備計画(シカ・イノシシ)は各年度10km(p6)。",
+    "hasDiscrepancy": true,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -2836,64 +3421,1156 @@
   {
     "cityCode": "03210",
     "muni": "陸前高田市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
-    "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった計画ページ(未取得): https://www.city.rikuzentakata.iwate.jp/shisei_shinokeikaku/shinokeikaku/4693.html (タイトル「鳥獣被害防止計画／陸前高田市ホームページ」)。",
+    "status": "single",
+    "planTitle": "陸前高田市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.rikuzentakata.iwate.jp/material/files/group/31/higaibousikeikaku810.pdf",
+    "sourcePage": "https://www.city.rikuzentakata.iwate.jp/shisei_shinokeikaku/shinokeikaku/4693.html",
+    "createdFY": "令和８年度",
+    "period": "令和８年度～令和10年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "カモシカ",
+      "ツキノワグマ",
+      "イノシシ",
+      "ニホンザル",
+      "ハクビシン",
+      "キツネ",
+      "タヌキ",
+      "アナグマ",
+      "スズメ",
+      "カラス",
+      "カルガモ",
+      "ムクドリ",
+      "ヒヨドリ",
+      "キジバト",
+      "カワウ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "水稲、豆類、飼料作物、野菜、いも類",
+          "areaA": 106,
+          "amountK": 1769,
+          "page": 2
+        },
+        {
+          "species": "カモシカ",
+          "crops": "水稲、果樹",
+          "areaA": 10,
+          "amountK": 253,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "被害報告なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "被害報告なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "被害報告なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン、キツネ、タヌキ、アナグマ",
+          "crops": "野菜",
+          "areaA": 7,
+          "amountK": 101,
+          "page": 2
+        },
+        {
+          "species": "スズメ、カラス、カルガモ、ムクドリ、ヒヨドリ、キジバト",
+          "crops": "水稲、果樹、野菜",
+          "areaA": 24,
+          "amountK": 1217,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "淡水魚(稚アユ、アユ)",
+          "areaA": null,
+          "amountK": 1956,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [
+      {
+        "species": "全体",
+        "points": [
+          {
+            "year": "R4",
+            "amountK": 1495,
+            "areaA": 470
+          },
+          {
+            "year": "R5",
+            "amountK": 3318,
+            "areaA": 214
+          },
+          {
+            "year": "R6",
+            "amountK": 3514,
+            "areaA": 148
+          }
+        ],
+        "page": 3
+      },
+      {
+        "species": "カワウ",
+        "points": [
+          {
+            "year": "R4",
+            "amountK": 1650,
+            "areaA": null
+          },
+          {
+            "year": "R5",
+            "amountK": 1208,
+            "areaA": null
+          },
+          {
+            "year": "R6",
+            "amountK": 1956,
+            "areaA": null
+          }
+        ],
+        "page": 3
+      }
+    ],
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 106,
+        "currentYear": "令和６年度",
+        "target": 95,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 1769,
+        "currentYear": "令和６年度",
+        "target": 1592,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害面積",
+        "current": 10,
+        "currentYear": "令和６年度",
+        "target": 9,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害金額",
+        "current": 253,
+        "currentYear": "令和６年度",
+        "target": 228,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン、キツネ、タヌキ、アナグマ",
+        "indicator": "被害面積",
+        "current": 7,
+        "currentYear": "令和６年度",
+        "target": 6,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン、キツネ、タヌキ、アナグマ",
+        "indicator": "被害金額",
+        "current": 101,
+        "currentYear": "令和６年度",
+        "target": 91,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "スズメ、カラス、カルガモ、ムクドリ、ヒヨドリ、キジバト",
+        "indicator": "被害面積",
+        "current": 24,
+        "currentYear": "令和６年度",
+        "target": 22,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "スズメ、カラス、カルガモ、ムクドリ、ヒヨドリ、キジバト",
+        "indicator": "被害金額",
+        "current": 1217,
+        "currentYear": "令和６年度",
+        "target": 1095,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "カワウ",
+        "indicator": "被害金額",
+        "current": 1956,
+        "currentYear": "令和６年度",
+        "target": 1760,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和９年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 1000
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 40
+          },
+          {
+            "year": "令和９年度",
+            "heads": 40
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 40
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ハクビシン、キツネ、タヌキ、アナグマ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 300
+          },
+          {
+            "year": "令和９年度",
+            "heads": 300
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 300
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "スズメ、カラス、カルガモ、ムクドリ、ヒヨドリ、キジバト",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 200
+          },
+          {
+            "year": "令和９年度",
+            "heads": 200
+          },
+          {
+            "year": "令和１０年度",
+            "heads": 200
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンジカ",
+        "note": "被害が最も大きく、平坦地を除くほぼ全域で発生。中山間地で耕作放棄が増えている。",
+        "page": 3
+      },
+      {
+        "species": "カラス",
+        "note": "鳥類ではカラスによる果樹被害が目立ち、駆除の相談・要望が多い。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "被害報告はないが、市内各地で果樹や畦畔の被害情報がある。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "被害報告はないが市内全域で目撃があり、未然防止の対策が必要。",
+        "page": 3
+      },
+      {
+        "species": "カワウ",
+        "note": "カワウによる水産被害が増加傾向。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "従事者(狩猟者)の高齢化と担い手の確保",
+        "page": 4
+      },
+      {
+        "note": "防護柵の設置後の点検・補修",
+        "page": 4
+      },
+      {
+        "note": "小動物や鳥類の被害が市内全域から報告され対策に苦慮",
+        "page": 5
+      }
+    ],
+    "extractNotes": "PDFの印字ページ番号は物理ページより1小さい(page は物理ページ)。被害の現状表は鳥獣別(小動物・鳥類はグループ)の「計」行を rows に採用し、品目内訳は crops に列挙。全体の合計行なし(total は null)。カワウは淡水魚(稚アユ516千円・アユ1,440千円、計1,956千円)で面積なし。過去3年の農作物被害(R6: 3,514千円・148a)は現状表の各計の和(3,340千円・147a)と一致しない(参考値として trend に原文どおり記載)。捕獲計画: ニホンジカ「1,000頭以上」、イノシシ「40頭以上」(heads は下限値)。小動物300・鳥類200は単位記載なし。カモシカ・ツキノワグマ・ニホンザル・カワウは「設定しない」。今後の取組方針で計画最終年度に1割の被害軽減を目標とする。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03211",
     "muni": "釜石市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "釜石市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.kamaishi.iwate.jp/docs/2017110100078/file_contents/R5higaibousikeikaku.pdf",
+    "sourcePage": "https://www.city.kamaishi.iwate.jp/docs/2017110100078/",
+    "createdFY": "令和5年度",
+    "period": "令和5年度～令和7年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "ツキノワグマ",
+      "ニホンザル",
+      "ハクビシン",
+      "アナグマ",
+      "カモシカ",
+      "カラス",
+      "スズメ",
+      "カルガモ",
+      "イノシシ"
+    ],
+    "damage": {
+      "year": "令和4年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "稲、豆類、飼料作物（牧場含む）、野菜、いも類",
+          "areaA": 1697,
+          "amountK": 11175,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "果樹",
+          "areaA": 2,
+          "amountK": 134,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "稲、果樹、いも類",
+          "areaA": 2,
+          "amountK": 26,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹、野菜、工芸作物",
+          "areaA": 8,
+          "amountK": 435,
+          "page": 2
+        },
+        {
+          "species": "アナグマ",
+          "crops": "野菜",
+          "areaA": 1,
+          "amountK": 31,
+          "page": 2
+        },
+        {
+          "species": "カモシカ",
+          "crops": "稲、野菜",
+          "areaA": 1,
+          "amountK": 11,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "果樹、飼料作物、野菜",
+          "areaA": 2,
+          "amountK": 106,
+          "page": 2
+        },
+        {
+          "species": "スズメ",
+          "crops": "稲",
+          "areaA": 12,
+          "amountK": 157,
+          "page": 2
+        },
+        {
+          "species": "カルガモ",
+          "crops": "稲",
+          "areaA": 1,
+          "amountK": 1,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.city.kamaishi.iwate.jp/docs/2017110100078/ 、PDF https://www.city.kamaishi.iwate.jp/docs/2017110100078/file_contents/R5higaibousikeikaku.pdf (検索結果の見出しは「計画作成年度 令和5年度」。期間は令和5～7年度とみられ、新しい版がある可能性あり)。",
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 1697,
+        "currentYear": "令和４年度",
+        "target": 1490,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 11175,
+        "currentYear": "令和４年度",
+        "target": 9458,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ(うち公共牧場内被害)",
+        "indicator": "被害面積",
+        "current": 1600,
+        "currentYear": "令和４年度",
+        "target": 1440,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ(うち公共牧場内被害)",
+        "indicator": "被害金額",
+        "current": 9676,
+        "currentYear": "令和４年度",
+        "target": 8708,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 134,
+        "currentYear": "令和４年度",
+        "target": 67,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 26,
+        "currentYear": "令和４年度",
+        "target": 13,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 8,
+        "currentYear": "令和４年度",
+        "target": 4,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 435,
+        "currentYear": "令和４年度",
+        "target": 218,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "アナグマ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "アナグマ",
+        "indicator": "被害金額",
+        "current": 31,
+        "currentYear": "令和４年度",
+        "target": 16,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害金額",
+        "current": 11,
+        "currentYear": "令和４年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": 106,
+        "currentYear": "令和４年度",
+        "target": 53,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "スズメ",
+        "indicator": "被害面積",
+        "current": 12,
+        "currentYear": "令和４年度",
+        "target": 6,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "スズメ",
+        "indicator": "被害金額",
+        "current": 157,
+        "currentYear": "令和４年度",
+        "target": 79,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "カルガモ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "カルガモ",
+        "indicator": "被害金額",
+        "current": 1,
+        "currentYear": "令和４年度",
+        "target": 1,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和４年度",
+        "target": 0,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和４年度",
+        "target": 0,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1650
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和７年度",
+            "heads": 1750
+          }
+        ],
+        "page": 9
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 15
+          },
+          {
+            "year": "令和６年度",
+            "heads": 50
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          }
+        ],
+        "page": 10
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "全体",
+        "note": "空き家・空き地や放置果樹の増加で鳥獣が生活圏に入り、住民も慣れてきている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "市内全域に生息し里ジカの世代交代が進む。農林業被害のほか庭木食害や車・列車との衝突も。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "生活圏付近の放置果樹を目当てに春～秋に出没。人身被害は年1～2件。出没は年により変動。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "群れは甲子町大橋～洞泉地区。群れの頭数は増加傾向で、屋根伝いの移動など生活被害も。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "市内各所で目撃が増え人里付近でも捕獲され始めた。自家用作物に被害。",
+        "page": 5
+      }
+    ],
+    "issues": [
+      {
+        "note": "狩猟者の減少と高齢化",
+        "page": 6
+      },
+      {
+        "note": "里ジカの捕獲・追い払い方法と住民による追い払いの実施",
+        "page": 6
+      },
+      {
+        "note": "既設の柵はイノシシを防げず再編整備が必要",
+        "page": 6
+      },
+      {
+        "note": "ニホンザルは群れ全体の捕獲ができず追い払いに終わりがない",
+        "page": 6
+      },
+      {
+        "note": "放置果樹の所有者が不明",
+        "page": 6
+      }
+    ],
+    "extractNotes": "市の計画ページ(更新日2024-03-26)に掲載の版は令和5～7年度で、2026-12-22時点で新しい版は同ページに未掲載(計画期間は終了済み)。被害の現状表に合計行なし(total は null)。面積 ha→a換算。イノシシの被害金額は原文「0円」→0千円。軽減目標のニホンジカは内数として公共牧場内被害(16.00ha・9,676千円→14.40ha・8,708千円)あり、別scopeで記載。捕獲計画のニホンジカは全捕獲頭数。ツキノワグマ「必要数」、ニホンザル「必要最小数」、ハクビシン・アナグマ「可能な限り」、カモシカは管理実施計画策定後の許可頭数内、カラス・スズメ「可能な限り(1人当たり200羽以内)」、カルガモ「同50羽以内」で数値計画なし。p7本文に「ツキノワグ」の脱字あり。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03213",
     "muni": "二戸市",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "二戸市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.ninohe.lg.jp/div/nourin/pdf/chouzyu/tyoujyuhigaibousikeikaku.pdf",
+    "sourcePage": "https://www.city.ninohe.lg.jp/Info/3728",
+    "createdFY": "令和６年度",
+    "period": "令和６年度～令和８年度",
+    "targetSpecies": [
+      "ツキノワグマ",
+      "カラス",
+      "スズメ",
+      "カワウ",
+      "ゴイサギ",
+      "カルガモ",
+      "キジバト",
+      "ヒヨドリ",
+      "ニュウナイスズメ",
+      "ムクドリ",
+      "ドバト",
+      "ノウサギ",
+      "タヌキ",
+      "キツネ",
+      "ハクビシン",
+      "アナグマ",
+      "イノシシ",
+      "ニホンジカ"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "ツキノワグマ",
+          "crops": "飼料作物（デントコーン等）、野菜（トウモロコシ等）、果樹（リンゴ等）、雑穀（そば等）",
+          "areaA": 105,
+          "amountK": 4232,
+          "page": 2
+        },
+        {
+          "species": "カラス、スズメ、カワウ、ゴイサギ、カルガモ、キジバト、ヒヨドリ、ニュウナイスズメ、ムクドリ、ドバト",
+          "crops": "果樹（リンゴ等）",
+          "areaA": 25,
+          "amountK": 1535,
+          "page": 2
+        },
+        {
+          "species": "ノウサギ、タヌキ、キツネ、ハクビシン、アナグマ",
+          "crops": "果樹（成木、若木）",
+          "areaA": 1,
+          "amountK": 53,
+          "page": 2
+        },
+        {
+          "species": "イノシシ、ニホンジカ",
+          "crops": "果樹（リンゴ等）、野菜（イモ類）、水稲、飼料作物、花卉（りんどう等）",
+          "areaA": 203,
+          "amountK": 5848,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): https://www.city.ninohe.lg.jp/info/3718 (「岩手県二戸市鳥獣被害対策」。検索要約では計画期間 令和6～8年度とされるが未確認)。",
+    "targets": [
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 105,
+        "currentYear": "令和５年度",
+        "target": 90,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害数量",
+        "current": 21115,
+        "currentYear": "令和５年度",
+        "target": 19000,
+        "targetYear": "令和８年度",
+        "unit": "kg",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 4232,
+        "currentYear": "令和５年度",
+        "target": 3800,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "カラス、スズメ、カワウ、ゴイサギ、カルガモ、キジバト、ヒヨドリ、ニュウナイスズメ、ムクドリ、ドバト",
+        "indicator": "被害面積",
+        "current": 25,
+        "currentYear": "令和５年度",
+        "target": 20,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "カラス、スズメ、カワウ、ゴイサギ、カルガモ、キジバト、ヒヨドリ、ニュウナイスズメ、ムクドリ、ドバト",
+        "indicator": "被害数量",
+        "current": 5000,
+        "currentYear": "令和５年度",
+        "target": 4500,
+        "targetYear": "令和８年度",
+        "unit": "kg",
+        "page": 4
+      },
+      {
+        "scope": "カラス、スズメ、カワウ、ゴイサギ、カルガモ、キジバト、ヒヨドリ、ニュウナイスズメ、ムクドリ、ドバト",
+        "indicator": "被害金額",
+        "current": 1535,
+        "currentYear": "令和５年度",
+        "target": 1000,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ノウサギ、タヌキ、キツネ、ハクビシン、アナグマ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和５年度",
+        "target": 1,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ノウサギ、タヌキ、キツネ、ハクビシン、アナグマ",
+        "indicator": "被害数量",
+        "current": 20,
+        "currentYear": "令和５年度",
+        "target": 20,
+        "targetYear": "令和８年度",
+        "unit": "kg",
+        "page": 4
+      },
+      {
+        "scope": "ノウサギ、タヌキ、キツネ、ハクビシン、アナグマ",
+        "indicator": "被害金額",
+        "current": 53,
+        "currentYear": "令和５年度",
+        "target": 50,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ、ニホンジカ",
+        "indicator": "被害面積",
+        "current": 203,
+        "currentYear": "令和５年度",
+        "target": 180,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ、ニホンジカ",
+        "indicator": "被害数量",
+        "current": 35848,
+        "currentYear": "令和５年度",
+        "target": 33000,
+        "targetYear": "令和８年度",
+        "unit": "kg",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ、ニホンジカ",
+        "indicator": "被害金額",
+        "current": 5848,
+        "currentYear": "令和５年度",
+        "target": 5000,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 4
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 120
+          },
+          {
+            "year": "令和７年度",
+            "heads": 200
+          },
+          {
+            "year": "令和８年度",
+            "heads": 250
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ノウサギ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 100
+          },
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 5
+          },
+          {
+            "year": "令和７年度",
+            "heads": 10
+          },
+          {
+            "year": "令和８年度",
+            "heads": 20
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "タヌキ、ハクビシン、アナグマ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 50
+          },
+          {
+            "year": "令和７年度",
+            "heads": 50
+          },
+          {
+            "year": "令和８年度",
+            "heads": 50
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ、ニホンジカ",
+        "points": [
+          {
+            "year": "令和６年度",
+            "heads": 60
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ツキノワグマ",
+        "note": "7月下旬～10月上旬に果樹・トウモロコシ・デントコーンの食害が毎年多い。ほぼ全域で目撃がある。",
+        "page": 3
+      },
+      {
+        "species": "カラス",
+        "note": "9～11月に果樹の食害が続き、カラスの被害は広範囲で収穫期に集中。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "ハクビシンやタヌキによる野菜・果樹の食害が増加傾向。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "R1年度頃から目撃され、複数地区で水稲・イモ類の被害が確認されている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "金田一・仁左平地区でリンゴの新芽や大豆の食害が増加傾向。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "生息域拡大と猟友会会員の高齢化で捕獲に影響。新たな担い手の確保・育成が必要",
+        "page": 4
+      },
+      {
+        "note": "被害地域や鳥獣に応じた効果的な捕獲方法が整理されていない",
+        "page": 4
+      },
+      {
+        "note": "電気柵は補助を使っても高額で、除草など管理の負担が大きい",
+        "page": 5
+      },
+      {
+        "note": "爆音機はクマ等が慣れて効果が薄れている",
+        "page": 5
+      },
+      {
+        "note": "緩衝帯設置や放任果樹除去などの対策が住民に浸透していない",
+        "page": 5
+      }
+    ],
+    "extractNotes": "PDFの印字ページ番号は物理ページより1小さい(page は物理ページ)。被害の現状表は鳥獣グループ単位(クマ/鳥類10種/小動物5種/イノシシ・ニホンジカ)で、被害数量(kg)も記載(クマ21,115kg・鳥類5,000kg・小動物20kg・イノシシ/シカ35,848kg)。全体の合計行なし(total は null)。品目と鳥獣の対応は表の並び上グループ全体にかかる。捕獲計画: ツキノワグマ「必要最低限」、鳥類(カラス除く)「積極的捕獲」で数値なし。カラス・ノウサギは単位「羽」、キツネ・タヌキ等・イノシシ/シカは「頭」。公表ページのリンクは /Link/Pdf/6262 から本PDFへ転送。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -3200,7 +4877,7 @@
     "capturePlan": [],
     "trendNotes": [],
     "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索では計画PDFを特定できず。関連ページ(未取得): https://www.city.oshu.iwate.jp/soshiki/5/chouju/yuugaichoujuu/index.html 。農水省資料に「奥州市鳥獣被害防止総合対策協議会」の名がある。",
+    "extractNotes": "2026-12-22再調査: 市サイトは今回は取得可能(403解消)。有害鳥獣ページ https://www.city.oshu.iwate.jp/soshiki/5/chouju/yuugaichoujuu/index.html と鳥獣被害対策室ページ https://www.city.oshu.iwate.jp/soshiki/5/chouju/index.html を確認したが計画PDFの掲載なし(下位は助成・捕獲許可・被害対策・生態の各ページ)。Web検索(市ドメイン限定含む)でも計画本体は見つからず、市HPのカラスのページ等に『奥州市鳥獣被害防止計画』の名称が出るのみ。農水省資料に『奥州市鳥獣被害防止総合対策協議会』の名あり。計画はWeb未公開とみられる。",
     "hasDiscrepancy": false,
     "verified": false,
     "checkedAt": "2026-12-22"
@@ -3670,43 +5347,739 @@
   {
     "cityCode": "03301",
     "muni": "雫石町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "雫石町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.shizukuishi.iwate.jp/docs/2025062600010/file_contents/R7-9keikaku.pdf",
+    "sourcePage": "https://www.town.shizukuishi.iwate.jp/docs/2025062600010/",
+    "createdFY": "令和６年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "ツキノワグマ",
+      "ニホンジカ",
+      "タヌキ",
+      "ハクビシン",
+      "カラス",
+      "アオサギ",
+      "カワウ",
+      "イノシシ",
+      "ニホンザル",
+      "アライグマ",
+      "キツネ",
+      "アナグマ"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "ツキノワグマ",
+          "crops": "水稲",
+          "areaA": 18,
+          "amountK": 236,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "豆類",
+          "areaA": 3,
+          "amountK": 6,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "雑穀",
+          "areaA": 1449,
+          "amountK": 1160,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "野菜等",
+          "areaA": 10,
+          "amountK": 220,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "果樹等",
+          "areaA": 3,
+          "amountK": 76,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "飼料作物",
+          "areaA": 82,
+          "amountK": 557,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "濃厚飼料",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "牧草ロール",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "水稲",
+          "areaA": 2,
+          "amountK": 26,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "飼料作物",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "豆類",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜",
+          "areaA": 5,
+          "amountK": 74,
+          "page": 2
+        },
+        {
+          "species": "タヌキ・ハクビシン",
+          "crops": "野菜等",
+          "areaA": 1.5,
+          "amountK": 21,
+          "page": 2
+        },
+        {
+          "species": "タヌキ・ハクビシン",
+          "crops": "果樹等",
+          "areaA": 0.5,
+          "amountK": 21,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "野菜等",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アオサギ・カワウ",
+          "crops": "水稲",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "アオサギ・カワウ",
+          "crops": "アユ・ヤマメ・ギンザケ",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 66,
+          "amountK": 865,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "麦類",
+          "areaA": 3,
+          "amountK": 3,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "豆類",
+          "areaA": 6,
+          "amountK": 12,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "雑穀",
+          "areaA": 725,
+          "amountK": 580,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "飼料作物",
+          "areaA": 156,
+          "amountK": 910,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "野菜等",
+          "areaA": 3,
+          "amountK": 49,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "イモ類",
+          "areaA": 11,
+          "amountK": 115,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "花卉類（ユリの根）",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "芝生",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "野菜等",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "アライグマ",
+          "crops": "被害なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "キツネ",
+          "crops": "被害なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        },
+        {
+          "species": "アナグマ",
+          "crops": "被害なし",
+          "areaA": null,
+          "amountK": null,
+          "page": 3
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.town.shizukuishi.iwate.jp/docs/2025062600010/ (「雫石町鳥獣被害防止計画」の更新について（令和７年度～令和９年度）)、PDF https://www.town.shizukuishi.iwate.jp/docs/2025062600010/file_contents/R7-9keikaku.pdf 。",
+    "targets": [
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 2255,
+        "currentYear": "令和5年度",
+        "target": 1804,
+        "targetYear": "令和9年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 1565,
+        "currentYear": "令和5年度",
+        "target": 1252,
+        "targetYear": "令和9年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 100,
+        "currentYear": "令和5年度",
+        "target": 80,
+        "targetYear": "令和9年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 7,
+        "currentYear": "令和5年度",
+        "target": 5.6,
+        "targetYear": "令和9年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "タヌキ・ハクビシン",
+        "indicator": "被害金額",
+        "current": 42,
+        "currentYear": "令和5年度",
+        "target": 33,
+        "targetYear": "令和9年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "タヌキ・ハクビシン",
+        "indicator": "被害面積",
+        "current": 2,
+        "currentYear": "令和5年度",
+        "target": 1.6,
+        "targetYear": "令和9年度",
+        "unit": "a",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 2534,
+        "currentYear": "令和5年度",
+        "target": 2027,
+        "targetYear": "令和9年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 970,
+        "currentYear": "令和5年度",
+        "target": 776,
+        "targetYear": "令和9年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 30
+          },
+          {
+            "year": "令和8年度",
+            "heads": 30
+          },
+          {
+            "year": "令和9年度",
+            "heads": 30
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "タヌキ・ハクビシン",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 50
+          },
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 150
+          },
+          {
+            "year": "令和8年度",
+            "heads": 150
+          },
+          {
+            "year": "令和9年度",
+            "heads": 150
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "アオサギ・カワウ(各)",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 30
+          },
+          {
+            "year": "令和8年度",
+            "heads": 30
+          },
+          {
+            "year": "令和9年度",
+            "heads": 30
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 100
+          },
+          {
+            "year": "令和8年度",
+            "heads": 100
+          },
+          {
+            "year": "令和9年度",
+            "heads": 100
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "アライグマ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 10
+          },
+          {
+            "year": "令和8年度",
+            "heads": 10
+          },
+          {
+            "year": "令和9年度",
+            "heads": 10
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 10
+          },
+          {
+            "year": "令和8年度",
+            "heads": 10
+          },
+          {
+            "year": "令和9年度",
+            "heads": 10
+          }
+        ],
+        "page": 11
+      },
+      {
+        "species": "アナグマ",
+        "points": [
+          {
+            "year": "令和7年度",
+            "heads": 10
+          },
+          {
+            "year": "令和8年度",
+            "heads": 10
+          },
+          {
+            "year": "令和9年度",
+            "heads": 10
+          }
+        ],
+        "page": 11
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ツキノワグマ",
+        "note": "5～9月に人里近くに現れ、牛の飼料・作物・養蜂箱の被害。出没は隔年で増減し市街地の農地でも痕跡。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "水稲の生育期～収穫期の食害や収穫前の豆類の食害。生息域は町内全域に広がっている。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "H28年2月に初確認後、御所地区から町内全域へ被害が拡大。水稲の踏み荒しで稲刈りできない圃場も。",
+        "page": 4
+      },
+      {
+        "species": "アライグマ",
+        "note": "ハクビシンの果樹被害とされていたものにアライグマの可能性がある。",
+        "page": 4
+      },
+      {
+        "species": "アナグマ",
+        "note": "果樹・野菜の被害が出ており、農地周辺での目撃が続いている。",
+        "page": 4
+      }
+    ],
+    "issues": [
+      {
+        "note": "鳥獣の学習でわな捕獲が難しくなり、銃器による捕獲を進める必要",
+        "page": 7
+      },
+      {
+        "note": "ベテランから若手隊員への捕獲技術の継承が急務",
+        "page": 7
+      },
+      {
+        "note": "農家自身や地域ぐるみでの被害対策の取り組みが必要",
+        "page": 7
+      },
+      {
+        "note": "緩衝帯づくり・耕作放棄地解消・不要果樹の伐採を電気柵と並行して行う必要",
+        "page": 7
+      }
+    ],
+    "extractNotes": "表紙の計画作成年度は「令和６年度」、計画期間は令和７年度～令和９年度(公表ページ題名も令和７～９年度)。PDFの印字ページ番号は物理ページより1小さい(page は物理ページ)。被害の現状表は鳥獣×品目の内訳のみで合計行なし(total は null)。「-」は null。鳥獣別合計は軽減目標表の現状値にあり(クマ2,255千円・1565.0a、シカ100千円・7.0a、タヌキ・ハクビシン42千円・2.0a、イノシシ2,534千円・970.0a)で、品目内訳の和と一致。目標は概ね20％減。カラス・アオサギ・カワウ・ニホンザル・アライグマ・キツネ・アナグマの目標は「―」。捕獲計画: ツキノワグマ・ニホンザルは「※頭」(数値なし)。カラス150羽、アオサギ・カワウは各30羽(単位 羽)、他は頭。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03302",
     "muni": "葛巻町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "葛巻町鳥獣被害防止計画（第５次）",
+    "sourceUrl": "https://www.town.kuzumaki.lg.jp/docs/2023090800020/file_contents/kuzumaki_choujuuhigai_boushi_keikaku.pdf",
+    "sourcePage": "https://www.town.kuzumaki.lg.jp/docs/2023090800020/",
+    "createdFY": "令和６年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "ツキノワグマ",
+      "ニホンジカ",
+      "カラス",
+      "ハクビシン",
+      "カワウ",
+      "イノシシ"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "ツキノワグマ",
+          "crops": "コーン等（デントコーン、スイートコーン）",
+          "areaA": 1000,
+          "amountK": 3806,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "飼料用サイレージ、ロールサイレージ",
+          "areaA": null,
+          "amountK": 867,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "牧草、雑穀",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "デントコーン、ロールサイレージ",
+          "areaA": 120,
+          "amountK": 1243,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜、果樹、飼料作物",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "放流魚",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "飼料作物、サイレージ、水稲",
+          "areaA": null,
+          "amountK": 168,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。トップページ・計画PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索(町ドメイン指定含む)では計画ページ・PDFとも見つからず。サイトも403で内部をたどれず。",
+    "targets": [
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 4673,
+        "currentYear": "令和５年度",
+        "target": 3738,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 1000,
+        "currentYear": "令和５年度",
+        "target": 800,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害数量",
+        "current": 248900,
+        "currentYear": "令和５年度",
+        "target": 199100,
+        "targetYear": "令和９年度",
+        "unit": "kg",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": 1243,
+        "currentYear": "令和５年度",
+        "target": 994,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": 120,
+        "currentYear": "令和５年度",
+        "target": 96,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害数量",
+        "current": 57000,
+        "currentYear": "令和５年度",
+        "target": 45600,
+        "targetYear": "令和９年度",
+        "unit": "kg",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 168,
+        "currentYear": "令和５年度",
+        "target": 134,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害数量",
+        "current": 5600,
+        "currentYear": "令和５年度",
+        "target": 4400,
+        "targetYear": "令和９年度",
+        "unit": "kg",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 200
+          },
+          {
+            "year": "令和８年度",
+            "heads": 200
+          },
+          {
+            "year": "令和９年度",
+            "heads": 200
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ツキノワグマ",
+        "note": "4月上旬から10月中旬までコーンやサイレージの被害が続き、人家近くでも被害がある。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "町内全域に生息し牧草地の食害が拡大傾向。住宅地での出没もある。",
+        "page": 2
+      },
+      {
+        "species": "カラス",
+        "note": "コーン被害のほか、ロールのラップに穴を開けたり牛舎で牛を傷つける被害がある。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "デントコーンやサイレージの被害に加え、牧草地の掘り起こしが起きている。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "猟友会員の高齢化と担い手不足で捕獲体制の維持が課題",
+        "page": 3
+      },
+      {
+        "note": "電気柵設置後の維持管理と未設置農地への設置促進",
+        "page": 3
+      },
+      {
+        "note": "新規狩猟免許取得者の確保と捕獲技術の向上",
+        "page": 3
+      }
+    ],
+    "extractNotes": "ha→a換算(被害面積: クマ10.0ha→1000a、カラス1.2ha→120a、目標表も同様)。被害の現状表はツキノワグマが品目2行(コーン等3,806千円・10.0ha・220,000kg/サイレージ867千円・28,900kg)に分かれており、そのまま2行で記載。合計行なし。軽減目標表のクマ現状値4,673千円・248,900kgは表記載値(2行の和に一致)。カラスの被害数量57,000kgは軽減目標表にのみ記載(現状表には無い)。ニホンジカ・ハクビシン・カワウは被害数値『－』。捕獲計画はカラス200羽/年のみ数値、他は『可能な限り捕獲』『設定しない（必要最小限）』。PDFは全9ページ。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -4636,107 +7009,1948 @@
   {
     "cityCode": "03366",
     "muni": "西和賀町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "西和賀町鳥獣被害防止計画（第五期 令和５年度～令和７年度）",
+    "sourceUrl": "https://www.town.nishiwaga.lg.jp/material/files/group/25/keikaku.pdf",
+    "sourcePage": "https://www.town.nishiwaga.lg.jp/gyosei_shigoto_sangyo/seisaku_keikaku/3/4422.html",
+    "createdFY": "令和７年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "ハクビシン",
+      "ツキノワグマ",
+      "ノウサギ",
+      "キツネ",
+      "タヌキ",
+      "カラス",
+      "ニホンジカ",
+      "イノシシ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "ハクビシン",
+          "crops": "被害なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "水稲",
+          "areaA": 228,
+          "amountK": 2462,
+          "page": 2
+        },
+        {
+          "species": "ノウサギ、キツネ、タヌキ",
+          "crops": "被害なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "被害なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "被害なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲・飼料作物",
+          "areaA": 39,
+          "amountK": 264,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。計画ページ・PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。Web検索(town.nishiwaga.lg.jp 限定を含む)でも計画本体・掲載ページは見つからなかった。関連の手がかりのみ: 町の農林担当ページ https://www.town.nishiwaga.lg.jp/soshikikarasagasu/nourin/2/1/index.html 、広報にしわが2020年7月号(ハクビシン箱わな貸出、有害鳥獣駆除の窓口は林業振興課)。",
-    "hasDiscrepancy": false,
-    "verified": false,
+    "targets": [
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 4257,
+        "currentYear": "令和６年度",
+        "target": 394,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 365,
+        "currentYear": "令和６年度",
+        "target": 30,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ノウサギ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ノウサギ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "キツネ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "キツネ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和６年度",
+        "target": 5,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 840,
+        "currentYear": "令和６年度",
+        "target": 1918,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 124,
+        "currentYear": "令和６年度",
+        "target": 200,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 5097,
+        "currentYear": "令和６年度",
+        "target": 2337,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 489,
+        "currentYear": "令和６年度",
+        "target": 255,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ノウサギ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 3
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 3
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 10
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 15
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ツキノワグマ",
+        "note": "R5年度のブナ大凶作で栄養不足の個体がR6年度に水田へ出て被害が増えたとみられる。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "目撃・被害報告は年々増加。R6は飼料作物が主で面積は前年より減少。7～9月、町内全域。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "目撃や住居侵入、自家野菜の被害報告はあるが農業被害の報告は無い。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "クマは農作物被害の拡大と人身被害の発生があり対策の強化が必要",
+        "page": 4
+      },
+      {
+        "note": "イノシシは被害が拡大しているが、わなでの捕獲実績がまだ無い",
+        "page": 4
+      },
+      {
+        "note": "被害が町内全域に及び防護柵の整備が追い付かず、面積の広い水稲は柵で守りにくい",
+        "page": 4
+      }
+    ],
+    "extractNotes": "町の掲載ページは『令和8年度から令和10年度までの新たな計画は現在策定中』(2026-12-03更新)で、公開されている最新版は第五期(令和5～7年度)。表紙の計画作成年度は令和７年度(期間中の改訂版とみられ、被害の現状はR6年度)。【食い違い】被害の現状表(p2)はツキノワグマ2,462千円・228a、イノシシ264千円・39aだが、軽減目標表(p3)の現状値(令和６年度)はツキノワグマ4,257千円(365a)、イノシシ840千円(124a)、合計5,097千円(489a)で一致しない。damage.rowsはp2の値、targetsはp3の値をそのまま採用。合計はp2に無く、p3の合計もp2と合わないためdamage.totalはnull。目標表でイノシシの目標値(1,918千円・200a)が現状値より大きい(原文どおり)。ノウサギ・キツネ・タヌキはp2で1行にまとめて記載。捕獲計画はR7目標のみcapturePlanに記載(ツキノワグマは『設定しない』)。同表の実績: R5ハクビシン4・クマ30・ノウサギ0・カラス29・キツネ2・タヌキ14・シカ0・イノシシ2、R6ハクビシン0・ノウサギ1・カラス28・キツネ3・タヌキ9・シカ4・イノシシ6。電気柵 R5実績3,944m・R6実績7,653m・R7目標5,000m(p8)。",
+    "hasDiscrepancy": true,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03381",
     "muni": "金ケ崎町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "金ケ崎町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.kanegasaki.iwate.jp/docs/2023092800035/file_contents/higaiboushikeikakuR3-R5.pdf",
+    "sourcePage": "https://www.town.kanegasaki.iwate.jp/docs/2023092800035/",
+    "createdFY": "令和３年度",
+    "period": "令和３年度～令和５年度",
+    "targetSpecies": [
+      "鳥類（ハシブトカラス及びハシボソカラス、ドバト、カルガモ、ゴイサギ、アオサギ）",
+      "ツキノワグマ",
+      "ハクビシン",
+      "カワウ",
+      "ニホンジカ",
+      "イノシシ"
+    ],
+    "damage": {
+      "year": "令和２年度",
+      "rows": [
+        {
+          "species": "鳥類",
+          "crops": "水稲、果樹、野菜、飼料作物等",
+          "areaA": 177,
+          "amountK": 239,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "水稲、果樹、野菜、飼料作物等",
+          "areaA": 863,
+          "amountK": 6713,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹、野菜",
+          "areaA": 21,
+          "amountK": 149,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "アユ、ヤマメ、イワナ",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "水稲、豆類、飼料作物等",
+          "areaA": 1559,
+          "amountK": 8296,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲、飼料作物等",
+          "areaA": 500,
+          "amountK": 4064,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。計画ページ・PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.town.kanegasaki.iwate.jp/docs/2023092800035/ (「金ケ崎町鳥獣被害防止計画について」、検索抜粋では『計画期間：令和３年～』、PDF名にR3-R5。農業・林業カテゴリ上は2025-03-17更新(農林課)とあり、新しい版に差し替わっている可能性があるが未確認)。",
+    "targets": [
+      {
+        "scope": "鳥類",
+        "indicator": "被害面積",
+        "current": 177,
+        "currentYear": "令和２年度",
+        "target": 150,
+        "targetYear": "令和５年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "鳥類",
+        "indicator": "被害金額",
+        "current": 239,
+        "currentYear": "令和２年度",
+        "target": 200,
+        "targetYear": "令和５年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 863,
+        "currentYear": "令和２年度",
+        "target": 700,
+        "targetYear": "令和５年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 6713,
+        "currentYear": "令和２年度",
+        "target": 5500,
+        "targetYear": "令和５年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 21,
+        "currentYear": "令和２年度",
+        "target": 15,
+        "targetYear": "令和５年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 149,
+        "currentYear": "令和２年度",
+        "target": 110,
+        "targetYear": "令和５年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 1559,
+        "currentYear": "令和２年度",
+        "target": 1300,
+        "targetYear": "令和５年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 8296,
+        "currentYear": "令和２年度",
+        "target": 7000,
+        "targetYear": "令和５年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 500,
+        "currentYear": "令和２年度",
+        "target": 450,
+        "targetYear": "令和５年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 4064,
+        "currentYear": "令和２年度",
+        "target": 3500,
+        "targetYear": "令和５年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "鳥類",
+        "points": [
+          {
+            "year": "令和３年度",
+            "heads": 700
+          },
+          {
+            "year": "令和４年度",
+            "heads": 700
+          },
+          {
+            "year": "令和５年度",
+            "heads": 700
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和３年度",
+            "heads": 20
+          },
+          {
+            "year": "令和４年度",
+            "heads": 20
+          },
+          {
+            "year": "令和５年度",
+            "heads": 20
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和３年度",
+            "heads": 20
+          },
+          {
+            "year": "令和４年度",
+            "heads": 25
+          },
+          {
+            "year": "令和５年度",
+            "heads": 25
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和３年度",
+            "heads": 10
+          },
+          {
+            "year": "令和４年度",
+            "heads": 15
+          },
+          {
+            "year": "令和５年度",
+            "heads": 20
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "鳥類",
+        "note": "町全域で農業被害があり生息数も増加。住宅近くの営巣による騒音・糞の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "毎年5～11月に果樹・デントコーン・飼料の被害が多く、町西部の酪農地帯に集中。市街地への出没情報も増加。",
+        "page": 3
+      },
+      {
+        "species": "カワウ",
+        "note": "生息数が増え、北上市との境に大規模な営巣が確認されている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "目撃が町西部の酪農地帯から町全域に広がり、件数も年々増えている。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "町の南部・西部・北部で頻繁に目撃。R1年度に初捕獲、R2年度は3頭。水稲の食害や畦畔の掘り起こし。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "高齢化等による捕獲従事者・わな猟免許保持者の不足",
+        "page": 4
+      },
+      {
+        "note": "クマ・イノシシ等の個体数増加と生息域拡大に捕獲数が追いつかない",
+        "page": 4
+      },
+      {
+        "note": "電気柵設置後の管理が不十分で効果が出ていない例がある",
+        "page": 4
+      }
+    ],
+    "extractNotes": "町の掲載ページ(公開・更新2023-09-29)で公表されているのは令和3～5年度の計画のみで、期間は終了している。後継計画(令和6年度以降)は町サイトで公表を確認できず、これが公開中の最新版。ha→a換算(被害面積・目標の面積すべて)。カワウの被害額は『－』(具体的な調査・捕獲実績なしと注記)。合計行なし。捕獲計画表は単位の記載なし(鳥類700など、数値のみ転記)、ツキノワグマは県の管理計画の捕獲上限によるため町単独では設定しない、カワウは『―』。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03402",
     "muni": "平泉町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "平泉町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.hiraizumi.iwate.jp/%E5%B9%B3%E6%B3%89%E7%94%BA%E9%B3%A5%E7%8D%A3%E8%A2%AB%E5%AE%B3%E9%98%B2%E6%AD%A2%E8%A8%88%E7%94%BB-22441/",
+    "sourcePage": "https://www.town.hiraizumi.iwate.jp/%E5%B9%B3%E6%B3%89%E7%94%BA%E9%B3%A5%E7%8D%A3%E8%A2%AB%E5%AE%B3%E9%98%B2%E6%AD%A2%E8%A8%88%E7%94%BB-22441/",
+    "createdFY": "令和７年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "カラス",
+      "スズメ",
+      "ヒヨドリ",
+      "カルガモ",
+      "サギ類（アオサギ、ダイサギ、チュウサギ、コサギ、アマサギ、ゴイサギ）",
+      "カワウ",
+      "タヌキ",
+      "ハクビシン",
+      "キツネ",
+      "アナグマ",
+      "アライグマ",
+      "ニホンジカ",
+      "カモシカ",
+      "イノシシ",
+      "ツキノワグマ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "カラス、スズメ、ヒヨドリ、カルガモ、サギ類、カワウ",
+          "crops": "令和６年度は被害報告なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "タヌキ、ハクビシン、キツネ、その他小動物（アナグマ・アライグマ）",
+          "crops": "野菜（スイートコーン等）",
+          "areaA": 31,
+          "amountK": 579,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ、カモシカ",
+          "crops": "水稲、麦類（小麦）、豆類（大豆）、果樹（りんご）、野菜（ブロッコリー等）、いも類（さつまいも）",
+          "areaA": 202,
+          "amountK": 8729,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲、飼料作物（牧草）",
+          "areaA": 138,
+          "amountK": 1527,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "令和６年度は被害報告なし",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。計画ページ・PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.town.hiraizumi.iwate.jp/平泉町鳥獣被害防止計画-22441/ (検索要約では令和7～9年度の計画に更新済み、未確認)。",
+    "targets": [
+      {
+        "scope": "鳥類（カラス、スズメ、ヒヨドリ、カルガモ、サギ類、カワウ）",
+        "indicator": "被害面積",
+        "current": 5,
+        "currentYear": "令和６年度",
+        "target": 4,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "鳥類（カラス、スズメ、ヒヨドリ、カルガモ、サギ類、カワウ）",
+        "indicator": "被害金額",
+        "current": 230,
+        "currentYear": "令和６年度",
+        "target": 195.5,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "小型獣（タヌキ、ハクビシン、キツネ、その他小動物）",
+        "indicator": "被害面積",
+        "current": 31,
+        "currentYear": "令和６年度",
+        "target": 26,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "小型獣（タヌキ、ハクビシン、キツネ、その他小動物）",
+        "indicator": "被害金額",
+        "current": 579,
+        "currentYear": "令和６年度",
+        "target": 492.15,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ニホンジカ、カモシカ",
+        "indicator": "被害面積",
+        "current": 202,
+        "currentYear": "令和６年度",
+        "target": 172,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ニホンジカ、カモシカ",
+        "indicator": "被害金額",
+        "current": 8729,
+        "currentYear": "令和６年度",
+        "target": 7419.65,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 138,
+        "currentYear": "令和６年度",
+        "target": 124,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 1527,
+        "currentYear": "令和６年度",
+        "target": 1374.3,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 4
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 200
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "スズメ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "ヒヨドリ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 20
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "カルガモ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 20
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "サギ類",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 20
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "カワウ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 20
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 80
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 40
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 30
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "アナグマ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 30
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "アライグマ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 30
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 50
+          }
+        ],
+        "page": 8
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度～令和９年度",
+            "heads": 70
+          }
+        ],
+        "page": 9
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "鳥類",
+        "note": "以前は田植え直後の水稲被害が多かったが近年は減少傾向。R6年度は報告なし。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "野菜の被害に加え、庭の柿・栗を餌に人家に棲みつき騒音や糞尿の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "町内全域で目撃。H27年度以降水稲の食害。カモシカとともに長島地区で幅広い作物に被害。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "H24年度に初目撃後、被害地域が年々拡大。平泉地区中心だが長島地区でも被害が出ている。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "目撃情報は多いが、R2～R6年度の5年間は農作物の被害報告なし。捕獲数は一定程度で推移。",
+        "page": 3
+      },
+      {
+        "species": "全体",
+        "note": "電気柵を設置した戸河内・山岸地区では被害が減っている。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "小型獣・大型獣とも通年で捕獲しているが被害額の大幅な減少に至っていない",
+        "page": 5
+      },
+      {
+        "note": "高齢化等で捕獲従事者が不足し、捕獲個体の処分の負担も増えている",
+        "page": 5
+      },
+      {
+        "note": "被害が地域規模に広がり、地域一体での防除が必要",
+        "page": 6
+      }
+    ],
+    "extractNotes": "PDFは町公式ページ(sourcePage)からリンクされているが、ファイル実体はAmazon S3(hi-hp-production.s3.ap-northeast-1.amazonaws.com …/平泉町鳥獣被害防止計画（修正）.pdf)に置かれており自治体ドメインではないため、sourceUrlには町公式の掲載ページURLを入れた。円→千円換算(÷1000、目標値に小数が出るものは原文どおり: 195,500円→195.5など)、ha→a換算。被害の現状・軽減目標は鳥類/小型獣/シカ・カモシカがまとめて1行。軽減目標の鳥類の現状値(0.05ha・230,000円)はR6被害報告が無いためR2～R6の5か年平均と注記あり(被害の現状表の0とは基準が異なる)。ツキノワグマはR2～R6年度に被害報告なし。合計行なし。捕獲計画は『令和７年度～令和９年度』の1列のみで年あたりか期間計か明記なし(原文どおり)。カモシカは捕獲計画表に行なし、ツキノワグマは『岩手県の許可頭数内にて捕獲』。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03441",
     "muni": "住田町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "住田町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.sumita.iwate.jp/docs/2015030200199/files/tyoujuuhigaibousikeikaku.pdf",
+    "sourcePage": "https://www.town.sumita.iwate.jp/docs/2015030200199/",
+    "createdFY": "令和８年度",
+    "period": "令和８年度～令和10年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "カモシカ",
+      "ハクビシン",
+      "アナグマ",
+      "ツキノワグマ",
+      "イノシシ",
+      "ニホンザル",
+      "スズメ",
+      "キジバト",
+      "カルガモ",
+      "カラス",
+      "ヒヨドリ",
+      "カワウ",
+      "カモメ"
+    ],
+    "damage": {
+      "year": "令和７年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "稲、豆類、雑穀、果樹、飼料作物、野菜（ﾊｸｻｲ、ﾈｷﾞ他）、いも類",
+          "areaA": 196,
+          "amountK": 2598,
+          "page": 2
+        },
+        {
+          "species": "カモシカ",
+          "crops": "稲、豆類、果樹、飼料作物、野菜（ﾎｳﾚﾝｿｳ、ｶﾎﾞﾁｬ他）、いも類",
+          "areaA": 92,
+          "amountK": 1768,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "果樹、野菜（ﾄﾏﾄ、ｽｲｶ他）",
+          "areaA": 23,
+          "amountK": 1233,
+          "page": 2
+        },
+        {
+          "species": "アナグマ",
+          "crops": "稲、豆類、野菜（ﾈｷﾞ、ﾄﾏﾄ他）、いも類",
+          "areaA": 55,
+          "amountK": 1048,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "果樹、飼料作物",
+          "areaA": 11,
+          "amountK": 52,
+          "page": 3
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲、飼料作物、野菜（ｶﾎﾞﾁｬ、ﾄｳﾓﾛｺｼ他）、いも類、その他",
+          "areaA": 161,
+          "amountK": 3376,
+          "page": 3
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "豆類、果樹、野菜（ｶﾎﾞﾁｬ、ﾀﾏﾈｷﾞ他）、いも類",
+          "areaA": 173,
+          "amountK": 4097,
+          "page": 3
+        },
+        {
+          "species": "スズメ、キジバト、カルガモ、カラス、ヒヨドリ、カワウ、カモメ",
+          "crops": "稲、野菜（ﾄｳﾓﾛｺｼ、ｷｭｳﾘ他）",
+          "areaA": 48,
+          "amountK": 534,
+          "page": 3
+        }
+      ],
+      "totalAmountK": 14706,
+      "totalAreaA": 759,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。計画ページ・PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.town.sumita.iwate.jp/docs/2015030200199/ (「住田町鳥獣被害防止計画の策定について」)、PDF https://www.town.sumita.iwate.jp/docs/2015030200199/files/higaiboushikeikaku.pdf (検索抜粋: 計画作成年度 令和５年度、担当 住田町農政課)。次期計画は案のみ: 住田町鳥獣害防止総合対策協議会の総会資料 https://www.town.sumita.iwate.jp/docs/2025090400026/files/260821_soukaisiryou3.pdf (議案第３号『住田町鳥獣被害防止計画（案）』計画作成年度 令和８年度、検索要約では令和8～10年度)。確定版の公表有無は未確認。",
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 2598,
+        "currentYear": "令和７年度",
+        "target": 1974,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 196,
+        "currentYear": "令和７年度",
+        "target": 194,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害金額",
+        "current": 1768,
+        "currentYear": "令和７年度",
+        "target": 589,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "カモシカ",
+        "indicator": "被害面積",
+        "current": 92,
+        "currentYear": "令和７年度",
+        "target": 33,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 1233,
+        "currentYear": "令和７年度",
+        "target": 754,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 23,
+        "currentYear": "令和７年度",
+        "target": 16,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "アナグマ",
+        "indicator": "被害金額",
+        "current": 1048,
+        "currentYear": "令和７年度",
+        "target": 328,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "アナグマ",
+        "indicator": "被害面積",
+        "current": 55,
+        "currentYear": "令和７年度",
+        "target": 18,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 52,
+        "currentYear": "令和７年度",
+        "target": 26,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 11,
+        "currentYear": "令和７年度",
+        "target": 8,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 3376,
+        "currentYear": "令和７年度",
+        "target": 2830,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 161,
+        "currentYear": "令和７年度",
+        "target": 152,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 4097,
+        "currentYear": "令和７年度",
+        "target": 2723,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 173,
+        "currentYear": "令和７年度",
+        "target": 162,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "スズメ、キジバト、カルガモ、カラス、ヒヨドリ、カワウ、カモメ",
+        "indicator": "被害金額",
+        "current": 534,
+        "currentYear": "令和７年度",
+        "target": 388,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 4
+      },
+      {
+        "scope": "スズメ、キジバト、カルガモ、カラス、ヒヨドリ、カワウ、カモメ",
+        "indicator": "被害面積",
+        "current": 48,
+        "currentYear": "令和７年度",
+        "target": 28,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 4
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 14706,
+        "currentYear": "令和７年度",
+        "target": 9614,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 759,
+        "currentYear": "令和７年度",
+        "target": 611,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ニホンジカ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 1200
+          },
+          {
+            "year": "令和９年度",
+            "heads": 1200
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1200
+          }
+        ],
+        "page": 9
+      },
+      {
+        "species": "ハクビシン、アナグマ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          },
+          {
+            "year": "令和10年度",
+            "heads": 100
+          }
+        ],
+        "page": 9
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          },
+          {
+            "year": "令和10年度",
+            "heads": 100
+          }
+        ],
+        "page": 9
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンジカ",
+        "note": "柵の無い圃場に入り、田植え直後や収穫前の水稲、葉物・根菜類の被害が多い。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "アナグマとともにトマト・スイカ等の被害。防護網をよじ登って侵入。人家の屋根裏に棲みつく例も。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "牧草の食害のほか人家近くの放任果樹に寄ってくる。R7年度に人身被害が発生。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "いも類の食害や水田の踏み荒らし。捕獲が難しく被害軽減に至っていない。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "生息域が急に広がり被害額が大きい。県の絶滅危惧種で捕獲が難しく、追い払いへの慣れも出ている。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "猟友会員の高齢化が進み、新たな狩猟者の確保が急がれる",
+        "page": 5
+      },
+      {
+        "note": "防護柵など既設資材の老朽化",
+        "page": 5
+      },
+      {
+        "note": "サル等を引き寄せる放任果樹の除去と、獣種別の防除知識の普及",
+        "page": 5
+      }
+    ],
+    "extractNotes": "令和8～10年度の確定版(町の掲載ページ『住田町鳥獣被害防止計画の策定について』2026-10-30、『公表します』と記載)。協議会総会資料の案ではなくこの公表版を採用。被害の現状表は獣種ごとに品目別の行と『計』行があり、rowsには獣種ごとの『計』の値を入れ、cropsは品目を列挙。合計行(14,706千円・759a)は原文の値。鳥類7種はまとめて1行。捕獲計画のニホンジカは『1,200頭以上』(下限値として1200を記載)、ハクビシン・アナグマは合算で100頭。カモシカ・ツキノワグマ・ニホンザル・鳥類は『設定しない』。参考: 捕獲実績 ニホンジカR5:885頭・R6:991頭・R7:1,078頭、ハクビシンR5:83・R6:54・R7:79頭(p5)。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "03461",
     "muni": "大槌町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "single",
+    "planTitle": "大槌町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.otsuchi.iwate.jp/fs/2/7/3/4/4/6/_/R7_R9____________.pdf",
+    "sourcePage": "https://www.town.otsuchi.iwate.jp/gyosei/docs/447063.html",
+    "createdFY": "令和７年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "ニホンジカ",
+      "ツキノワグマ",
+      "ハクビシン",
+      "ニホンザル",
+      "イノシシ",
+      "アナグマ",
+      "タヌキ",
+      "キツネ",
+      "ハシブトガラス",
+      "ハシボソガラス",
+      "カルガモ",
+      "スズメ",
+      "ゴイサギ",
+      "カワラバト（ドバト）"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "ニホンジカ",
+          "crops": "稲",
+          "areaA": 270,
+          "amountK": 3522,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "豆類",
+          "areaA": 4,
+          "amountK": 8,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "雑穀",
+          "areaA": 120,
+          "amountK": 234,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "飼料作物",
+          "areaA": 14,
+          "amountK": 88,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "野菜",
+          "areaA": 65,
+          "amountK": 3505,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "いも類",
+          "areaA": 12,
+          "amountK": 239,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "工芸作物",
+          "areaA": 2,
+          "amountK": 94,
+          "page": 2
+        },
+        {
+          "species": "ツキノワグマ",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ハクビシン",
+          "crops": "野菜",
+          "areaA": 15,
+          "amountK": 353,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "いも類",
+          "areaA": 23,
+          "amountK": 342,
+          "page": 2
+        },
+        {
+          "species": "アナグマ",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "タヌキ",
+          "crops": "野菜",
+          "areaA": 1,
+          "amountK": 14,
+          "page": 2
+        },
+        {
+          "species": "キツネ",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ハシブトガラス",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "ハシボソガラス",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "カルガモ",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "スズメ",
+          "crops": "稲",
+          "areaA": 1,
+          "amountK": 7,
+          "page": 2
+        },
+        {
+          "species": "ゴイサギ",
+          "crops": "無し",
+          "areaA": 0,
+          "amountK": 0,
+          "page": 2
+        },
+        {
+          "species": "カワラバト",
+          "crops": "飼料作物",
+          "areaA": 30,
+          "amountK": 198,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "公式サイトがこの作業環境からのアクセスを拒否(HTTP 403 Access Denied、Akamai。WebFetchも403)。計画ページ・PDFとも取得できず、PDFの中身は未確認のため値は空。日本国内の回線から再取得が必要。検索で見つかった候補(未取得): 計画ページ https://www.town.otsuchi.iwate.jp/gyosei/docs/447063.html (「大槌町鳥獣被害防止計画」、検索抜粋に『R7~R9 大槌町鳥獣被害防止計画 (PDF 418KB)』)。PDFのURLはページ未取得のため不明。",
+    "targets": [
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害金額",
+        "current": 7690,
+        "currentYear": "令和６年度",
+        "target": 6537,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害金額",
+        "current": 353,
+        "currentYear": "令和６年度",
+        "target": 300,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 342,
+        "currentYear": "令和６年度",
+        "target": 291,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害金額",
+        "current": 14,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "アナグマ、キツネ",
+        "indicator": "被害金額",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハシブトガラス、ハシボソガラス、カルガモ、スズメ、ゴイサギ、カワラバト",
+        "indicator": "被害金額",
+        "current": 205,
+        "currentYear": "令和６年度",
+        "target": 174,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ニホンジカ",
+        "indicator": "被害面積",
+        "current": 487,
+        "currentYear": "令和６年度",
+        "target": 414,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ツキノワグマ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハクビシン",
+        "indicator": "被害面積",
+        "current": 15,
+        "currentYear": "令和６年度",
+        "target": 13,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ニホンザル",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 23,
+        "currentYear": "令和６年度",
+        "target": 20,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "タヌキ",
+        "indicator": "被害面積",
+        "current": 1,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "アナグマ、キツネ",
+        "indicator": "被害面積",
+        "current": 0,
+        "currentYear": "令和６年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ハシブトガラス、ハシボソガラス、カルガモ、スズメ、ゴイサギ、カワラバト",
+        "indicator": "被害面積",
+        "current": 31,
+        "currentYear": "令和６年度",
+        "target": 26,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ハクビシン",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "アナグマ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "タヌキ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "キツネ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ハシブトガラス",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ハシボソガラス",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "カルガモ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "スズメ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ゴイサギ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "カワラバト",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ニホンジカ",
+        "note": "町の中心部を除く全域に生息域が広がり、5～10月に野菜・水稲の食害や稲の押し倒しが多い。",
+        "page": 3
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "中山間地全域に生息。トウモロコシや米の食害、米糠目当ての小屋・精米機の破損が毎年ある。",
+        "page": 3
+      },
+      {
+        "species": "ハクビシン",
+        "note": "H19年頃から目撃され町内全域に拡大。野菜被害のほか住居に棲みつく被害が広がっている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "近年目撃が散見され、ビニールハウスに穴を開ける被害がある。",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "近年目撃・被害報告が増え、いも類の食害や水稲の押し倒しがある。",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "市町村をまたぐ移動が予想され、広域での連携強化が必要",
+        "page": 4
+      },
+      {
+        "note": "銃器が使えない農地周辺等での捕獲の一層の実施が必要",
+        "page": 4
+      },
+      {
+        "note": "電気柵の故障や柵だけでは防げない例があり、実態調査と柔軟な対応が必要",
+        "page": 4
+      },
+      {
+        "note": "緩衝帯整備・放任果樹撤去の実施箇所が少ない",
+        "page": 4
+      }
+    ],
+    "extractNotes": "PDFはスキャン画像で文字層なし。ページ画像を目視して転記(数値はすべて画像から読み取り、ニホンジカの品目別合計7,690千円・487a、鳥類合計205千円・31aが軽減目標表の現状値と一致することを確認)。被害の現状表は合計行なし(ニホンジカは品目別7行で記載)。軽減目標表は備考に『合計15%減』、タヌキは『皆減』。鳥類6種とアナグマ・キツネは目標表でまとめて1行。捕獲計画: ニホンジカ・イノシシは『上限なし』、ツキノワグマ・ニホンザルは『―』(緊急時等以外は捕獲しない)、ハクビシン～カワラバトの10種は『各100』(単位の記載なし)。PDFは全11ページ、page番号は物理ページ(本文ページ番号『-1-』は物理2ページ目)。",
     "hasDiscrepancy": false,
-    "verified": false,
-    "checkedAt": "2026-12-22"
+    "verified": false
   },
   {
     "cityCode": "03482",

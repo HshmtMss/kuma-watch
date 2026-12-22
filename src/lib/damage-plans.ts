@@ -14,12 +14,17 @@
  *
  * データは src/data/damage-plans/<都道府県コード>.json に都道府県ごとに置く。
  */
+import aomori from "@/data/damage-plans/02.json";
 import iwate from "@/data/damage-plans/03.json";
+import miyagi from "@/data/damage-plans/04.json";
 import akita from "@/data/damage-plans/05.json";
+import yamagata from "@/data/damage-plans/06.json";
+import fukushima from "@/data/damage-plans/07.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
 import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
+import { PREF_CODE_TO_NAME } from "@/lib/prefectures";
 
 export type DamageRow = {
   species: string;
@@ -84,8 +89,12 @@ export type DamagePlan = {
 
 // 都道府県を足すときは、ここに import を 1 行足す。
 const ALL: DamagePlan[] = [
+  ...(aomori as DamagePlan[]),
   ...(iwate as DamagePlan[]),
+  ...(miyagi as DamagePlan[]),
   ...(akita as DamagePlan[]),
+  ...(yamagata as DamagePlan[]),
+  ...(fukushima as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
@@ -214,8 +223,57 @@ function haversineKm(
 
 /** 計画がある (表示してよい) 市町村のマスター項目。自治体向けページの静的生成に使う。 */
 export function verifiedPlanMunis(): { pref: string; muni: string; cityCode: string }[] {
-  return ALL.filter((p) => p.verified && p.status !== "not_found" && p.sourceUrl)
-    .map((p) => JAPAN_MUNICIPALITIES.find((m) => m.cityCode === p.cityCode))
-    .filter((m): m is NonNullable<typeof m> => !!m)
-    .map((m) => ({ pref: m.prefName, muni: m.cityName, cityCode: m.cityCode }));
+  return ALL.filter((p) => p.verified && p.status !== "not_found" && p.sourceUrl).flatMap((p) => {
+    const m = JAPAN_MUNICIPALITIES.find((x) => x.cityCode === p.cityCode);
+    if (m) return [{ pref: m.prefName, muni: m.cityName, cityCode: m.cityCode }];
+    // 政令市の市全体の計画 (例: 仙台市 04100)。マスターは区単位なので、
+    // 市のページ (/place/宮城県/仙台市) に名前で結び付ける。
+    const pref = PREF_CODE_TO_NAME[p.cityCode.slice(0, 2)];
+    return pref ? [{ pref, muni: p.muni, cityCode: p.cityCode }] : [];
+  });
+}
+
+/** 県名・市町村名 (ページの URL 上の表記) から、表示してよい計画を引く。 */
+export function getDamagePlanByName(pref: string, muni: string): DamagePlan | null {
+  const hit = verifiedPlanMunis().find((m) => m.pref === pref && m.muni === muni);
+  return hit ? getDamagePlan(hit.cityCode) : null;
+}
+
+/**
+ * 共同計画で、被害の数字が「地域全体」の値しかない (構成市町村ごとの内訳がない) か。
+ * 例: 下北半島の計画は 5 市町村とも同じ表。日野郡の計画は町ごとの値があるので該当しない。
+ * 該当する時は「〇〇町の被害」と読めないように、地域全体の値だと明記する。
+ */
+export function isAreaWideJoint(plan: DamagePlan): boolean {
+  if (plan.status !== "joint" || !plan.sourceUrl) return false;
+  const key = JSON.stringify(plan.damage?.rows ?? []);
+  return ALL.some(
+    (p) =>
+      p.cityCode !== plan.cityCode &&
+      p.sourceUrl === plan.sourceUrl &&
+      JSON.stringify(p.damage?.rows ?? []) === key,
+  );
+}
+
+/** 地域全体の値の時に添える言い方 (例: 「むつ市・大間町など 5 市町村の共同計画全体」)。 */
+export function areaWideLabel(plan: DamagePlan): string {
+  const members = [plan.muni, ...(plan.jointWith ?? [])];
+  return `${members.slice(0, 2).join("・")}など ${members.length} 市町村の共同計画全体`;
+}
+
+/**
+ * 計画期間が終わっているか (公開されている最新版が古い自治体がある)。
+ * 期間の末尾の「令和N年度」を、今日の年度 (4 月始まり) と比べる。読めなければ false。
+ */
+export function isPlanExpired(plan: DamagePlan, todayJst: string): boolean {
+  const toHalf = (s: string) =>
+    s.replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
+  const years = [...toHalf(plan.period ?? "").matchAll(/令和\s*([0-9]+)/g)].map((m) => Number(m[1]));
+  // 「令和8年度～10年度」のように後ろの元号が省略される書き方もある
+  const tail = toHalf(plan.period ?? "").match(/[～~〜\-－]\s*(?:令和)?\s*([0-9]+)\s*年/);
+  const end = tail ? Number(tail[1]) : years.at(-1);
+  if (!end) return false;
+  const [y, m] = todayJst.split("-").map(Number);
+  const fiscalReiwa = (m >= 4 ? y : y - 1) - 2018;
+  return end < fiscalReiwa;
 }
