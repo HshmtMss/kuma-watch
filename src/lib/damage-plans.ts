@@ -15,6 +15,8 @@
  * データは src/data/damage-plans/<都道府県コード>.json に都道府県ごとに置く。
  */
 import tottori from "@/data/damage-plans/31.json";
+import dist31201 from "@/data/damage-plans/distribution/31201.json";
+import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
 
 export type DamageRow = {
   species: string;
@@ -113,4 +115,84 @@ export function formatAreaA(a: number): string {
     return `${(a / 100).toLocaleString(undefined, { maximumFractionDigits: 1 })}ha`;
   }
   return `${a.toLocaleString()}a`;
+}
+
+// ─── 生息域の広がり (環境省 自然環境保全基礎調査、約 5km 区画) ───
+// 調査回ごとに区画の大きさ・調べ方が違うので、約 5km 区画どうしだけを持つ。
+
+export type Distribution = {
+  cityCode: string;
+  totalCells5km: number;
+  bySpecies: Record<string, { year: string; presentCells5km: number }[]>;
+  sources: { title: string; url: string }[];
+  maps: Record<string, string>;
+};
+
+const DISTRIBUTIONS = new Map<string, Distribution>(
+  [dist31201 as Distribution].map((d) => [d.cityCode, d]),
+);
+
+export function getDistribution(cityCode: string | undefined): Distribution | null {
+  return (cityCode && DISTRIBUTIONS.get(cityCode)) || null;
+}
+
+/** 動物ごとの被害額 (同じ動物の行は合算)。多い順。 */
+export function speciesTotals(plan: DamagePlan): { species: string; amountK: number }[] {
+  const m = new Map<string, number>();
+  for (const r of plan.damage?.rows ?? []) {
+    if (r.amountK == null || r.amountK <= 0) continue;
+    m.set(r.species, (m.get(r.species) ?? 0) + r.amountK);
+  }
+  return [...m.entries()]
+    .map(([species, amountK]) => ({ species, amountK }))
+    .sort((a, b) => b.amountK - a.amountK);
+}
+
+/** 「ツキノワグマ」は濁音、「アナグマ」はクマではない。 */
+export function isBearSpecies(s: string): boolean {
+  return /クマ|グマ|熊/.test(s) && !/アナグマ/.test(s);
+}
+
+/** 公開している見本レポート (問い合わせの参考に見せる)。 */
+export const SAMPLE_REPORT = {
+  href: "/reports/sample-31201.html",
+  muni: "鳥取市",
+};
+
+/** 同じ都道府県で、中心から maxKm 以内の市町村の計画 (近い順。順位ではない)。 */
+export function neighborPlans(
+  cityCode: string,
+  maxKm = 35,
+): { plan: DamagePlan; km: number }[] {
+  const self = JAPAN_MUNICIPALITIES.find((m) => m.cityCode === cityCode);
+  if (!self) return [];
+  const out: { plan: DamagePlan; km: number }[] = [];
+  for (const p of ALL) {
+    if (!p.verified || p.status === "not_found" || p.cityCode === cityCode) continue;
+    const m = JAPAN_MUNICIPALITIES.find((x) => x.cityCode === p.cityCode);
+    if (!m || m.prefName !== self.prefName) continue;
+    const km = haversineKm(self, m);
+    if (km <= maxKm) out.push({ plan: p, km });
+  }
+  return out.sort((a, b) => a.km - b.km);
+}
+
+function haversineKm(
+  a: { lat: number; lon: number },
+  b: { lat: number; lon: number },
+): number {
+  const R = 6371;
+  const rad = (d: number) => (d * Math.PI) / 180;
+  const x =
+    Math.sin(rad(b.lat - a.lat) / 2) ** 2 +
+    Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lon - a.lon) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+
+/** 計画がある (表示してよい) 市町村のマスター項目。自治体向けページの静的生成に使う。 */
+export function verifiedPlanMunis(): { pref: string; muni: string; cityCode: string }[] {
+  return ALL.filter((p) => p.verified && p.status !== "not_found" && p.sourceUrl)
+    .map((p) => JAPAN_MUNICIPALITIES.find((m) => m.cityCode === p.cityCode))
+    .filter((m): m is NonNullable<typeof m> => !!m)
+    .map((m) => ({ pref: m.prefName, muni: m.cityName, cityCode: m.cityCode }));
 }

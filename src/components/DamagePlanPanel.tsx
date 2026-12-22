@@ -3,6 +3,8 @@ import { wildlifeDsUrl } from "@/lib/company-links";
 import {
   formatAmountK,
   formatAreaA,
+  isBearSpecies,
+  SAMPLE_REPORT,
   type DamagePlan,
 } from "@/lib/damage-plans";
 
@@ -66,9 +68,7 @@ export default function DamagePlanPanel({
     : plan.targets;
 
   // 「ツキノワグマ」は濁音、「アナグマ」はクマではない。
-  const hasBearRow = (d?.rows ?? []).some(
-    (r) => /クマ|グマ|熊/.test(r.species) && !/アナグマ/.test(r.species),
-  );
+  const hasBearRow = (d?.rows ?? []).some((r) => isBearSpecies(r.species));
 
   return (
     <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-6">
@@ -221,7 +221,7 @@ export default function DamagePlanPanel({
 
       {hasBearRow && bearCount365d > 0 && (
         <p className="mt-4 text-sm text-stone-600">
-          クマについては、このページ上部の地図と出没データ（直近 1 年{" "}
+          クマについては、{muni}のページの地図と出没データ（直近 1 年{" "}
           {bearCount365d.toLocaleString()} 件）もあわせてご覧ください。
         </p>
       )}
@@ -263,6 +263,16 @@ export default function DamagePlanPanel({
         >
           地域の分析について相談する ↗
         </a>
+        <p className="mt-3 mb-0 text-[13px] text-stone-600">
+          <a
+            href={SAMPLE_REPORT.href}
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-emerald-800 underline underline-offset-2"
+          >
+            分析レポートの見本（{SAMPLE_REPORT.muni}）を見る
+          </a>
+        </p>
       </div>
     </section>
   );

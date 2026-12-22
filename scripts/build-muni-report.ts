@@ -63,6 +63,8 @@ const PREF = args.get("pref") ?? "";
 const MUNI = args.get("muni") ?? "";
 // 環境省の分布調査を集計した JSON (任意)。あれば第3部に「生息域の広がり」を足す。
 const DIST = args.get("dist");
+// 公開する見本として出力する (検索除外・「依頼によるものではない」旨の注記)。
+const SAMPLE = args.get("sample") === "1"; // --sample=1
 const OUT_DIR = args.get("out") ?? join(process.cwd(), ".cache", "muni-reports");
 if (!PREF || !MUNI) {
   console.error("使い方: npx tsx scripts/build-muni-report.ts --pref=秋田県 --muni=秋田市 [--out=DIR]");
@@ -278,6 +280,7 @@ const html = `<!DOCTYPE html>
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${SAMPLE ? '<meta name="robots" content="noindex, follow">' : ""}
 <title>${esc(title)}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
@@ -358,6 +361,11 @@ const html = `<!DOCTYPE html>
   <h1>${esc(title)}</h1>
   <p class="meta">${plan ? `鳥獣被害防止計画（${esc(plan.period ?? "")}）／` : ""}クマ出没記録 ${num(muni.length)} 件（${esc(firstDate)} 〜 ${esc(lastDate)}）／作成日 ${esc(today)}<br>作成: くまウォッチ（獣医師開発のクマ警戒レベルマップ）</p>
 </div>
+${
+  SAMPLE
+    ? `<div class="note" style="margin-top:22px;border-left-color:var(--accent)"><b>見本</b>：自治体の皆さまに分析の内容をご覧いただくための見本です。公開されている情報だけから作成したもので、${esc(MUNI)}からの依頼によるものではありません。</div>`
+    : ""
+}
 ${
   planCtx
     ? `<div class="note" style="margin-top:22px"><b>このレポートについて</b>：${esc(MUNI)}が公表している鳥獣被害防止計画と、くまウォッチが収集した公開の出没記録だけを使って作成しました。第1部で計画の要点を整理し、第2部でクマの出没を地区・時期まで分析し、第3部で計画書の記述とデータを照らし合わせます。最後に、${esc(MUNI)}の記録をお預かりした場合に分かることをまとめています。</div>

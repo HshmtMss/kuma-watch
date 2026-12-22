@@ -36,7 +36,7 @@ import NotifyBlock from "@/components/NotifyBlock";
 import BearGearAffiliate from "@/components/BearGearAffiliate";
 import GovContactCta from "@/components/GovContactCta";
 import { isGovCtaReleased } from "@/lib/gov-cta-flag";
-import DamagePlanPanel from "@/components/DamagePlanPanel";
+import DamagePlanTeaser from "@/components/DamagePlanTeaser";
 import { getDamagePlan } from "@/lib/damage-plans";
 import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 import OenCard from "@/components/OenCard";
@@ -262,8 +262,9 @@ export default async function MuniPage({ params }: Props) {
 
   const cellFromIndex = await getPlaceCell(pref, muni);
 
-  // 鳥獣被害防止計画の要点 (原本と照合済みのものだけ)。パネルを出す時は
-  // 担当者向けの案内をパネル内に含めるので、GovContactCta は重ねて出さない。
+  // 鳥獣被害防止計画の短い案内 (原本と照合済みのものだけ)。詳しい中身は
+  // 自治体向けの別ページ (/wildlife) に置く。そこで担当者向けの案内をするので、
+  // この市町村ページでは GovContactCta を重ねて出さない。
   const damagePlan = isDamagePlanReleased()
     ? getDamagePlan(masterEntry?.cityCode)
     : null;
@@ -1039,14 +1040,10 @@ export default async function MuniPage({ params }: Props) {
         </div>
       </details>
 
-      {/* 野生動物による農作物被害 — その自治体が公表している鳥獣被害防止計画の要点。
-          原本の数字のまま出し、地区別の分析は相談へ案内する。フラグで段階公開。 */}
+      {/* 農作物の被害が多い動物 — 住民・農家向けの短い案内。計画の要点・生息域・
+          近隣の計画は /place/{県}/{市}/wildlife (自治体向け) へ。フラグで段階公開。 */}
       {damagePlan && (
-        <DamagePlanPanel
-          plan={damagePlan}
-          muni={muni}
-          bearCount365d={cell.count365d}
-        />
+        <DamagePlanTeaser plan={damagePlan} pref={pref} muni={muni} />
       )}
 
       {/* 自治体公式情報 — Claude エージェントが収集した自治体公式 HP /

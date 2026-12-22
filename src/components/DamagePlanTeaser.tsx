@@ -1,0 +1,65 @@
+import Link from "next/link";
+import {
+  formatAmountK,
+  speciesTotals,
+  type DamagePlan,
+} from "@/lib/damage-plans";
+
+/**
+ * 市町村ページ (住民・農家向け) に置く、獣害の短い案内。
+ *
+ * 市町村ページは「クマの出没を確かめる場所」なので、ここは
+ * 「この地域で農作物の被害が多い動物」をひとことと小さな棒で見せるだけにする。
+ * 計画の要点・生息域・近隣の計画は、別ページ (/place/{県}/{市}/wildlife) に置く。
+ */
+export default function DamagePlanTeaser({
+  plan,
+  pref,
+  muni,
+}: {
+  plan: DamagePlan;
+  pref: string;
+  muni: string;
+}) {
+  const top = speciesTotals(plan).slice(0, 3);
+  if (top.length === 0) return null;
+  const max = top[0].amountK;
+  const d = plan.damage;
+  const href = `/place/${encodeURIComponent(pref)}/${encodeURIComponent(muni)}/wildlife`;
+
+  return (
+    <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5">
+      <h2 className="m-0 text-base font-bold text-stone-900">
+        {muni}で農作物の被害が多い動物
+      </h2>
+      <p className="mt-2 text-sm leading-relaxed text-stone-700">
+        {muni}の鳥獣被害防止計画によると、
+        {d?.year ? `${d.year}の` : ""}農作物の被害
+        {d?.totalAmountK != null ? `は合計 ${formatAmountK(d.totalAmountK)}で、` : "が"}
+        多いのは{top.map((t) => t.species).join("・")}です。
+      </p>
+      <ul className="mt-3 space-y-1.5">
+        {top.map((t) => (
+          <li key={t.species} className="flex items-center gap-3 text-sm">
+            <span className="w-24 shrink-0 font-semibold text-stone-800">{t.species}</span>
+            <span className="h-2 flex-1 rounded-full bg-stone-100">
+              <span
+                className="block h-2 rounded-full bg-emerald-600"
+                style={{ width: `${Math.max(3, (t.amountK / max) * 100)}%` }}
+              />
+            </span>
+            <span className="w-24 shrink-0 text-right tabular-nums text-stone-600">
+              {formatAmountK(t.amountK)}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <Link
+        href={href}
+        className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-emerald-800 underline-offset-2 hover:underline"
+      >
+        被害の推移・生息域の変化・近隣の状況を見る →
+      </Link>
+    </section>
+  );
+}
