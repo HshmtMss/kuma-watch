@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -53,6 +53,11 @@ const MANUAL_HOLD: Record<string, string> = {
   "17206": "被害表の年度の見出しが本文・目標表の年度と食い違い、表示する年度が誤りになる",
   "17211": "被害表の年度の見出しが本文・目標表の年度と食い違い、表示する年度が誤りになる",
   "17324": "被害表の年度の見出しが本文・目標表の年度と食い違い、表示する年度が誤りになる",
+  "10206": "被害表の品目欄が数値的な被害なしとしながら金額が入り、表の中で食い違う",
+  "10384": "軽減目標表で2種の値が入れ替わっているとみられ、表のままでは誤った値になる",
+  "10522": "軽減目標表の現状値が被害表と一致せず、表どうしが食い違う",
+  "20361": "被害表の金額の単位の見出しが円で、千円として読むには解釈が要る",
+  "20362": "被害表の動物名の欄が結合され、品目がどの動物の値か原文から決まらない",
 };
 
 /** PDF テキストを数字照合用に正規化 (全角→半角, カンマ・空白除去は数字の中だけ)。 */

@@ -20,10 +20,13 @@ import miyagi from "@/data/damage-plans/04.json";
 import akita from "@/data/damage-plans/05.json";
 import yamagata from "@/data/damage-plans/06.json";
 import fukushima from "@/data/damage-plans/07.json";
+import tochigi from "@/data/damage-plans/09.json";
+import gunma from "@/data/damage-plans/10.json";
 import niigata from "@/data/damage-plans/15.json";
 import toyama from "@/data/damage-plans/16.json";
 import ishikawa from "@/data/damage-plans/17.json";
 import fukui from "@/data/damage-plans/18.json";
+import nagano from "@/data/damage-plans/20.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -99,10 +102,13 @@ const ALL: DamagePlan[] = [
   ...(akita as DamagePlan[]),
   ...(yamagata as DamagePlan[]),
   ...(fukushima as DamagePlan[]),
+  ...(tochigi as DamagePlan[]),
+  ...(gunma as DamagePlan[]),
   ...(niigata as DamagePlan[]),
   ...(toyama as DamagePlan[]),
   ...(ishikawa as DamagePlan[]),
   ...(fukui as DamagePlan[]),
+  ...(nagano as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
@@ -302,11 +308,16 @@ export function isPlanExpired(plan: DamagePlan, todayJst: string): boolean {
  * 入っている計画で「農作物の被害」と書くと、カワウが作物を荒らしたように読めるので、
  * その時だけ「農林水産物」と呼ぶ。
  */
-export function damageLabel(plan: DamagePlan): "農作物" | "農林水産物" {
-  const fish = (plan.damage?.rows ?? []).some(
+export function damageLabel(plan: DamagePlan): "農作物" | "農林産物" | "農林水産物" {
+  const rows = plan.damage?.rows ?? [];
+  const fish = rows.some(
     (r) =>
       /カワウ/.test(r.species) ||
       /水産|魚|アユ|あゆ|鮎|ヤマメ|イワナ|マス|養殖|内水面/.test(r.crops ?? ""),
   );
-  return fish ? "農林水産物" : "農作物";
+  if (fish) return "農林水産物";
+  const forest = rows.some((r) =>
+    /林業|林産|森林|造林|植林|樹木|幼齢木|スギ|杉|ヒノキ|カラマツ|立木/.test(`${r.species} ${r.crops ?? ""}`),
+  );
+  return forest ? "農林産物" : "農作物";
 }
