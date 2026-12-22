@@ -1211,24 +1211,157 @@
     "checkedAt": "2026-12-22"
   },
   {
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
-    "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
     "cityCode": "17205",
     "muni": "珠洲市",
-    "extractNotes": "検索未実施(WebSearchは「珠洲市 鳥獣被害防止計画」等2回のみ実施し県資料しかヒットせず、以後は検索上限で再検索不可)。curlで確認した場所: https://www.city.suzu.lg.jp/sitemap.html , https://www.city.suzu.lg.jp/life/1/12/68/ (害獣・害虫: 掲載情報なし), https://www.city.suzu.lg.jp/life/1/20/94/ (農業), https://www.city.suzu.lg.jp/life/2/23/109/ (農業・林業: 掲載情報なし), https://www.city.suzu.lg.jp/soshiki/7/ (産業振興課)。いずれも計画の掲載なし。県資料では県内全19市町が計画を作成済みとされるため、存在はするがWeb未掲載の可能性。",
+    "status": "single",
+    "planTitle": "珠洲市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.suzu.lg.jp/uploaded/attachment/2037.pdf",
+    "sourcePage": null,
+    "createdFY": "令和元年度",
+    "period": "令和２年度～令和４年度",
+    "targetSpecies": [
+      "大型獣類（イノシシ）",
+      "中型獣類（キツネ、アナグマ、ハクビシン）",
+      "鳥類（カラス、ヒヨドリ）"
+    ],
+    "damage": {
+      "year": "令和元年度",
+      "rows": [
+        {
+          "species": "大型獣類（イノシシ）",
+          "crops": "水稲",
+          "areaA": 95.5,
+          "amountK": 968,
+          "page": 2
+        },
+        {
+          "species": "中型獣類（キツネ、アナグマ、ハクビシン）",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "鳥類（カラス、ヒヨドリ）",
+          "crops": "野菜",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "大型獣類（イノシシ）",
+        "indicator": "被害面積",
+        "current": 95.5,
+        "currentYear": "令和元年度",
+        "target": 66.8,
+        "targetYear": "令和４年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "大型獣類（イノシシ）",
+        "indicator": "被害金額",
+        "current": 968,
+        "currentYear": "令和元年度",
+        "target": 677,
+        "targetYear": "令和４年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "大型獣類（イノシシ）",
+        "points": [
+          {
+            "year": "令和２年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和３年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和４年度",
+            "heads": 1000
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "中型獣類（キツネ、アナグマ、ハクビシン）",
+        "points": [
+          {
+            "year": "令和２年度",
+            "heads": 5
+          },
+          {
+            "year": "令和３年度",
+            "heads": 5
+          },
+          {
+            "year": "令和４年度",
+            "heads": 5
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "鳥類（カラス、ヒヨドリ）（羽）",
+        "points": [
+          {
+            "year": "令和２年度",
+            "heads": 5
+          },
+          {
+            "year": "令和３年度",
+            "heads": 5
+          },
+          {
+            "year": "令和４年度",
+            "heads": 5
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "電気柵で中山間地の被害は減ってきたが、生息数の増加で平野部にも出て被害が出ている。",
+        "page": 2
+      },
+      {
+        "species": "中型獣類",
+        "note": "市内全域の家庭菜園の一部で被害があるが、対策を講じるほどではない。",
+        "page": 2
+      },
+      {
+        "species": "鳥類",
+        "note": "市内全域の家庭菜園の一部で被害があるが、対策を講じるほどではない。",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲後の鳥獣の処理方法と、侵入防止柵の維持管理",
+        "page": 3
+      },
+      {
+        "note": "捕獲イノシシの大半を捕獲者が埋設しており、その労力が大きな負担",
+        "page": 3
+      }
+    ],
+    "extractNotes": "2026-12-22 再検索で発見(WebSearch site:city.suzu.lg.jp『鳥獣被害防止計画』)。市サイト掲載の計画は令和元年度作成・計画期間 令和２年度～令和４年度(PDF作成2020-09)で、期間は終了済みの古い版。後継計画(令和５年度～)の有無は、本エージェントの追加検索がセッションの検索上限に達したため未確認。sourcePage(掲載HTMLページ)も未確認。被害の現状: 中型獣類・鳥類は『家庭菜園のみの為未集計』のため null。被害表に合計行なし。軽減目標の中型獣類・鳥類は現状『未集計』目標『現状維持』で数値なしのため targets から除外。捕獲計画の鳥類の単位は羽。侵入防止柵は電気柵 R2 30,100m・R3 25,000m・R4 20,000m(大型・中型獣類)。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -1507,24 +1640,192 @@
     "verified": false
   },
   {
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
-    "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
     "cityCode": "17207",
     "muni": "羽咋市",
-    "extractNotes": "検索未実施(WebSearchは「羽咋市 鳥獣被害防止計画」1回のみ実施し県資料しかヒットせず、以後は検索上限で再検索不可)。curlで確認した場所: https://www.city.hakui.lg.jp/sitemap.html , https://www.city.hakui.lg.jp/sangyou_business/sangyou/5/index.html (農林水産業: 計画なし、「羽咋市イノシシ捕獲奨励金交付要綱」のみ), https://www.city.hakui.lg.jp/sumai_kankyou_anzen/gomi_kankyou_recycle_doubutsu/3/index.html (害虫・鳥獣・植物: 計画なし)。共同計画(邑知地区等)に含まれる可能性も未確認。",
+    "status": "joint",
+    "jointWith": [
+      "志賀町",
+      "宝達志水町"
+    ],
+    "planTitle": "羽咋郡市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.hakui.lg.jp/material/files/group/12/tyoujuuhigaibousikeikaku_R5-R7.pdf",
+    "sourcePage": "https://www.city.hakui.lg.jp/soshiki/sangyoukensetsubu/nourinsuisan/1/1/10490.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "カラス",
+      "ツキノワグマ",
+      "イノシシ",
+      "タヌキ",
+      "ハクビシン",
+      "ニホンジカ"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "カラス",
+          "crops": "スイカ",
+          "areaA": 1000,
+          "amountK": 1416,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 137,
+          "amountK": 1151,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害面積",
+        "current": 1000,
+        "currentYear": "Ｒ５年度",
+        "target": 700,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害金額",
+        "current": 1416,
+        "currentYear": "Ｒ５年度",
+        "target": 991,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害面積",
+        "current": 149,
+        "currentYear": "Ｒ５年度",
+        "target": 104,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害金額",
+        "current": 1151,
+        "currentYear": "Ｒ５年度",
+        "target": 805,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス（羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 600
+          },
+          {
+            "year": "令和６年度",
+            "heads": 600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 600
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ツキノワグマ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 3
+          },
+          {
+            "year": "令和６年度",
+            "heads": 3
+          },
+          {
+            "year": "令和７年度",
+            "heads": 3
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1300
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 2000
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス",
+        "note": "市町全域で主に家庭菜園に被害。生息数は増加傾向で営農作物への拡大が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "令和4年度時点で目立った被害報告は無いが、平野部でも目撃が増えている。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "山間部で被害が広がり、一部では人家近くでも被害が出ている。",
+        "page": 2
+      },
+      {
+        "species": "ハクビシン、タヌキ",
+        "note": "生息数は増加傾向とみられ、現在は家庭菜園の被害が中心。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "平成30年度から目撃が続き、畑作物・林業への被害が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ、ニホンジカ",
+        "note": "豚熱で一時減ったとみられるが、令和4年12月時点の捕獲数は前年度の約2倍。",
+        "page": 4
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲員の育成・確保と、檻設置等の知識・技術の向上",
+        "page": 3
+      },
+      {
+        "note": "柵や緩衝帯の除草など維持管理の徹底と、集落ぐるみの活動",
+        "page": 3
+      }
+    ],
+    "extractNotes": "羽咋市・志賀町・宝達志水町(代表)の共同計画(羽咋郡市有害鳥獣対策協議会)。羽咋市サイト掲載(ページ更新日2023年08月21日)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点の羽咋市ページに後継計画(令和８年度～)の掲載は無い。被害の現状・目標・捕獲計画とも3市町合計で市町別内訳なし。被害表に合計行なし(totalはnull)。被害表は『被害なし』の行(カラス水稲、クマ、イノシシのスイカ、ハクビシン等)を省略。疑義: 軽減目標表の現状値の見出しは『Ｒ５年度』だが被害の現状は令和４年度。またイノシシ水稲の被害面積が被害の現状表137a、軽減目標表の現状値149aで食い違う(金額1,151千円は一致)。値はそれぞれの表のまま。捕獲計画表はカラス・ツキノワグマ・イノシシのみ(ニホンジカ・ハクビシン・タヌキの数値なし)。カラスの単位は羽。2026-12-22 再検索: WebSearch site:city.hakui.lg.jp『鳥獣被害防止計画』でヒット。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
@@ -3888,55 +4189,379 @@
   {
     "cityCode": "17384",
     "muni": "志賀町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "joint",
+    "jointWith": [
+      "羽咋市",
+      "宝達志水町"
+    ],
+    "planTitle": "羽咋郡市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.hakui.lg.jp/material/files/group/12/tyoujuuhigaibousikeikaku_R5-R7.pdf",
+    "sourcePage": "https://www.city.hakui.lg.jp/soshiki/sangyoukensetsubu/nourinsuisan/1/1/10490.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "カラス",
+      "ツキノワグマ",
+      "イノシシ",
+      "タヌキ",
+      "ハクビシン",
+      "ニホンジカ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "カラス",
+          "crops": "スイカ",
+          "areaA": 1000,
+          "amountK": 1416,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 137,
+          "amountK": 1151,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "WebSearch「志賀町 鳥獣被害防止計画 石川県」(1回)で県の管理計画のみヒット、町の計画は無し。町名単独の追加検索は上限で未実施。町サイトを確認: https://www.town.shika.lg.jp/life/5/19/71/ (農林業一覧)、https://www.town.shika.lg.jp/page/2178.html (イノシシ注意・チラシのみ)、https://www.town.shika.lg.jp/life/1/8/32/ (鳥獣・害虫)、https://www.town.shika.lg.jp/soshiki/12/ (農林水産課)、https://www.town.shika.lg.jp/sitemap.html 。羽咋市(共同計画の可能性)の https://www.city.hakui.lg.jp/sangyou_business/sangyou/5/index.html にも掲載なし。",
+    "targets": [
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害面積",
+        "current": 1000,
+        "currentYear": "Ｒ５年度",
+        "target": 700,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害金額",
+        "current": 1416,
+        "currentYear": "Ｒ５年度",
+        "target": 991,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害面積",
+        "current": 149,
+        "currentYear": "Ｒ５年度",
+        "target": 104,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害金額",
+        "current": 1151,
+        "currentYear": "Ｒ５年度",
+        "target": 805,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス（羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 600
+          },
+          {
+            "year": "令和６年度",
+            "heads": 600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 600
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ツキノワグマ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 3
+          },
+          {
+            "year": "令和６年度",
+            "heads": 3
+          },
+          {
+            "year": "令和７年度",
+            "heads": 3
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1300
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 2000
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス",
+        "note": "市町全域で主に家庭菜園に被害。生息数は増加傾向で営農作物への拡大が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "令和4年度時点で目立った被害報告は無いが、平野部でも目撃が増えている。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "山間部で被害が広がり、一部では人家近くでも被害が出ている。",
+        "page": 2
+      },
+      {
+        "species": "ハクビシン、タヌキ",
+        "note": "生息数は増加傾向とみられ、現在は家庭菜園の被害が中心。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "平成30年度から目撃が続き、畑作物・林業への被害が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ、ニホンジカ",
+        "note": "豚熱で一時減ったとみられるが、令和4年12月時点の捕獲数は前年度の約2倍。",
+        "page": 4
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲員の育成・確保と、檻設置等の知識・技術の向上",
+        "page": 3
+      },
+      {
+        "note": "柵や緩衝帯の除草など維持管理の徹底と、集落ぐるみの活動",
+        "page": 3
+      }
+    ],
+    "extractNotes": "羽咋市・志賀町・宝達志水町(代表)の共同計画(羽咋郡市有害鳥獣対策協議会)。羽咋市サイト掲載(ページ更新日2023年08月21日)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点の羽咋市ページに後継計画(令和８年度～)の掲載は無い。被害の現状・目標・捕獲計画とも3市町合計で市町別内訳なし。被害表に合計行なし(totalはnull)。被害表は『被害なし』の行(カラス水稲、クマ、イノシシのスイカ、ハクビシン等)を省略。疑義: 軽減目標表の現状値の見出しは『Ｒ５年度』だが被害の現状は令和４年度。またイノシシ水稲の被害面積が被害の現状表137a、軽減目標表の現状値149aで食い違う(金額1,151千円は一致)。値はそれぞれの表のまま。捕獲計画表はカラス・ツキノワグマ・イノシシのみ(ニホンジカ・ハクビシン・タヌキの数値なし)。カラスの単位は羽。2026-12-22 再検索: WebSearch site:city.hakui.lg.jp『鳥獣被害防止計画』でヒット。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "17386",
     "muni": "宝達志水町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
+    "status": "joint",
+    "jointWith": [
+      "羽咋市",
+      "志賀町"
+    ],
+    "planTitle": "羽咋郡市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.hakui.lg.jp/material/files/group/12/tyoujuuhigaibousikeikaku_R5-R7.pdf",
+    "sourcePage": "https://www.city.hakui.lg.jp/soshiki/sangyoukensetsubu/nourinsuisan/1/1/10490.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "カラス",
+      "ツキノワグマ",
+      "イノシシ",
+      "タヌキ",
+      "ハクビシン",
+      "ニホンジカ"
+    ],
     "damage": {
-      "year": null,
-      "rows": [],
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "カラス",
+          "crops": "スイカ",
+          "areaA": 1000,
+          "amountK": 1416,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 137,
+          "amountK": 1151,
+          "page": 2
+        }
+      ],
       "totalAmountK": null,
       "totalAreaA": null,
-      "page": null
+      "page": 2
     },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "WebSearch「宝達志水町 鳥獣被害防止計画」(1回)で町の計画は無し。町サイトを確認: https://www.hodatsushimizu.jp/gyosei/shigoto_sangyo/4/2/index.html (農業・林業・水産業一覧、クマ目撃情報のみ)、https://www.hodatsushimizu.jp/sitemap.html 。羽咋市(共同計画の可能性)の https://www.city.hakui.lg.jp/sangyou_business/sangyou/5/index.html にも掲載なし。",
+    "targets": [
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害面積",
+        "current": 1000,
+        "currentYear": "Ｒ５年度",
+        "target": 700,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス（スイカ）",
+        "indicator": "被害金額",
+        "current": 1416,
+        "currentYear": "Ｒ５年度",
+        "target": 991,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害面積",
+        "current": 149,
+        "currentYear": "Ｒ５年度",
+        "target": 104,
+        "targetYear": "Ｒ７年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ（水稲）",
+        "indicator": "被害金額",
+        "current": 1151,
+        "currentYear": "Ｒ５年度",
+        "target": 805,
+        "targetYear": "Ｒ７年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス（羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 600
+          },
+          {
+            "year": "令和６年度",
+            "heads": 600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 600
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "ツキノワグマ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 3
+          },
+          {
+            "year": "令和６年度",
+            "heads": 3
+          },
+          {
+            "year": "令和７年度",
+            "heads": 3
+          }
+        ],
+        "page": 5
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1300
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1600
+          },
+          {
+            "year": "令和７年度",
+            "heads": 2000
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス",
+        "note": "市町全域で主に家庭菜園に被害。生息数は増加傾向で営農作物への拡大が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "ツキノワグマ",
+        "note": "令和4年度時点で目立った被害報告は無いが、平野部でも目撃が増えている。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "山間部で被害が広がり、一部では人家近くでも被害が出ている。",
+        "page": 2
+      },
+      {
+        "species": "ハクビシン、タヌキ",
+        "note": "生息数は増加傾向とみられ、現在は家庭菜園の被害が中心。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "平成30年度から目撃が続き、畑作物・林業への被害が見込まれる。",
+        "page": 2
+      },
+      {
+        "species": "イノシシ、ニホンジカ",
+        "note": "豚熱で一時減ったとみられるが、令和4年12月時点の捕獲数は前年度の約2倍。",
+        "page": 4
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲員の育成・確保と、檻設置等の知識・技術の向上",
+        "page": 3
+      },
+      {
+        "note": "柵や緩衝帯の除草など維持管理の徹底と、集落ぐるみの活動",
+        "page": 3
+      }
+    ],
+    "extractNotes": "羽咋市・志賀町・宝達志水町(代表)の共同計画(羽咋郡市有害鳥獣対策協議会)。羽咋市サイト掲載(ページ更新日2023年08月21日)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点の羽咋市ページに後継計画(令和８年度～)の掲載は無い。被害の現状・目標・捕獲計画とも3市町合計で市町別内訳なし。被害表に合計行なし(totalはnull)。被害表は『被害なし』の行(カラス水稲、クマ、イノシシのスイカ、ハクビシン等)を省略。疑義: 軽減目標表の現状値の見出しは『Ｒ５年度』だが被害の現状は令和４年度。またイノシシ水稲の被害面積が被害の現状表137a、軽減目標表の現状値149aで食い違う(金額1,151千円は一致)。値はそれぞれの表のまま。捕獲計画表はカラス・ツキノワグマ・イノシシのみ(ニホンジカ・ハクビシン・タヌキの数値なし)。カラスの単位は羽。2026-12-22 再検索: WebSearch site:city.hakui.lg.jp『鳥獣被害防止計画』でヒット。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {

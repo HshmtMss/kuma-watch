@@ -2885,85 +2885,933 @@
   {
     "cityCode": "18442",
     "muni": "美浜町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "joint",
+    "jointWith": [
+      "敦賀市",
+      "小浜市",
+      "高浜町",
+      "おおい町",
+      "若狭町"
+    ],
+    "planTitle": "嶺南地域鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.tsuruga.lg.jp/uploaded/attachment/6445.pdf",
+    "sourcePage": "https://www.city.tsuruga.lg.jp/page/3608.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "ニホンザル",
+      "中獣類（ハクビシン、アライグマ、ヌートリア、アナグマ、その他狩猟獣）",
+      "カラス類（ハシブトガラス、ハシボソガラス）",
+      "カワウ",
+      "アオサギ"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "イネ、他",
+          "areaA": 1547,
+          "amountK": 13883,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "イネ、他",
+          "areaA": 402,
+          "amountK": 3983,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "イネ、他",
+          "areaA": 168,
+          "amountK": 5053,
+          "page": 2
+        },
+        {
+          "species": "複合",
+          "crops": "イネ、他",
+          "areaA": 1554,
+          "amountK": 16007,
+          "page": 2
+        },
+        {
+          "species": "その他",
+          "crops": "果樹、他",
+          "areaA": 29,
+          "amountK": 236,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 39163,
+      "totalAreaA": 3703,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(site:指定の検索は回数上限で未実施。一般検索「美浜町 鳥獣被害防止計画」1回はヒット無し)。巡回: https://www.town.fukui-mihama.lg.jp/sitemap.html , /life/4/22/94/(農業・林業・水産業), /life/1/7/38/(害獣・害虫。記事一覧はHTMLに無し), /life/6/36/155/(町の計画・ビジョン) に計画の掲載無し。 福井県 https://www.pref.fukui.lg.jp/doc/021500/choujyugai/cyoujyuugai.html にも市町計画へのリンク無し。",
+    "targets": [
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害金額",
+        "current": 39163,
+        "currentYear": "令和４年度",
+        "target": 27414,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害面積",
+        "current": 3703,
+        "currentYear": "令和４年度",
+        "target": 2592,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 400
+          },
+          {
+            "year": "令和６年度",
+            "heads": 400
+          },
+          {
+            "year": "令和７年度",
+            "heads": 400
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンジカ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和７年度",
+            "heads": 1700
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンザル（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 80
+          },
+          {
+            "year": "令和６年度",
+            "heads": 80
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "中獣類（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 60
+          },
+          {
+            "year": "令和６年度",
+            "heads": 60
+          },
+          {
+            "year": "令和７年度",
+            "heads": 60
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "鳥類（敦賀市分、羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 10
+          },
+          {
+            "year": "令和６年度",
+            "heads": 170
+          },
+          {
+            "year": "令和７年度",
+            "heads": 170
+          }
+        ],
+        "page": 18
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "山際で稲の食害・倒伏や畦の掘り返し。金網柵の損傷や隙間から入る被害もある。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "金網柵や継続的な捕獲を行っているが、被害は減らず横ばいが続いている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "近年増えていたがサル用電気柵で減少。市街地への出没や家庭菜園の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "中獣類",
+        "note": "ハクビシンによる農作物被害や家屋侵入が続いている。",
+        "page": 4
+      },
+      {
+        "species": "その他鳥獣",
+        "note": "初夏に営巣地付近でカラス類の生活環境被害が多い。市街地にアライグマが出ることがある。",
+        "page": 5
+      }
+    ],
+    "issues": [
+      {
+        "note": "6市町とも有害鳥獣の捕獲従事者の高齢化が顕著",
+        "page": 5
+      },
+      {
+        "note": "捕獲した鳥獣は埋設か焼却で、利活用ができていない",
+        "page": 6
+      },
+      {
+        "note": "人手不足や管理負担の懸念で、必要な地域でも金網柵を整備できない",
+        "page": 9
+      },
+      {
+        "note": "柵は点検・草刈りの有無で効果が分かれ、管理していない集落で被害が続く",
+        "page": 9
+      }
+    ],
+    "extractNotes": "敦賀市(18202)の嶺南地域共同計画を写したもの。美浜町は計画の構成市町。敦賀市サイト掲載の同計画(令和6年9月改訂版)。小浜市サイト掲載版(z-63.pdf)とテキストは同一。嶺南6市町(敦賀市・小浜市・美浜町・高浜町・おおい町・若狭町)の共同計画。代表は小浜市。表紙: 計画作成年度 令和４年度・計画変更年度 令和６年度(R6改訂版)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点で市サイトに後継計画(令和８年度～)の掲載は見当たらない。被害の現状・軽減目標は6市町合計の値で市町別の内訳はない(ha→a換算×100)。totalAmountK/totalAreaAは被害表の合計行。捕獲計画数(p17-18)は市町別の値のみ自市分をcapturePlanに入れた。表の小計に食い違い: ニホンジカ小計は各年度6,650だが令和6・7年度は市町値の和が6,950(高浜町が500→800)、ニホンザル小計は令和5年度940(市町値の和920)、令和6・7年度960(和1,040)。値は表のまま。PDFの物理ページ番号は印字ページ番号+1。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "18481",
     "muni": "高浜町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "joint",
+    "jointWith": [
+      "敦賀市",
+      "小浜市",
+      "美浜町",
+      "おおい町",
+      "若狭町"
+    ],
+    "planTitle": "嶺南地域鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.tsuruga.lg.jp/uploaded/attachment/6445.pdf",
+    "sourcePage": "https://www.city.tsuruga.lg.jp/page/3608.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "ニホンザル",
+      "中獣類（ハクビシン、アライグマ、ヌートリア、アナグマ、その他狩猟獣）",
+      "カラス類（ハシブトガラス、ハシボソガラス）",
+      "カワウ",
+      "アオサギ"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "イネ、他",
+          "areaA": 1547,
+          "amountK": 13883,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "イネ、他",
+          "areaA": 402,
+          "amountK": 3983,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "イネ、他",
+          "areaA": 168,
+          "amountK": 5053,
+          "page": 2
+        },
+        {
+          "species": "複合",
+          "crops": "イネ、他",
+          "areaA": 1554,
+          "amountK": 16007,
+          "page": 2
+        },
+        {
+          "species": "その他",
+          "crops": "果樹、他",
+          "areaA": 29,
+          "amountK": 236,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 39163,
+      "totalAreaA": 3703,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(site:指定の検索は回数上限で未実施。一般検索「高浜町 鳥獣被害防止計画」1回はヒット無し)。巡回: https://www.town.takahama.fukui.jp/sitemap.html , /industry/chojugai/index.html(鳥獣害), /page/sanngyousinnkou/p007483.html(たかはま獣害ZERO、PDFは啓発資料) に計画の掲載無し。 福井県 https://www.pref.fukui.lg.jp/doc/021500/choujyugai/cyoujyuugai.html にも市町計画へのリンク無し。",
+    "targets": [
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害金額",
+        "current": 39163,
+        "currentYear": "令和４年度",
+        "target": 27414,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害面積",
+        "current": 3703,
+        "currentYear": "令和４年度",
+        "target": 2592,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 400
+          },
+          {
+            "year": "令和６年度",
+            "heads": 400
+          },
+          {
+            "year": "令和７年度",
+            "heads": 400
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンジカ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和７年度",
+            "heads": 1700
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンザル（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 80
+          },
+          {
+            "year": "令和６年度",
+            "heads": 80
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "中獣類（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 60
+          },
+          {
+            "year": "令和６年度",
+            "heads": 60
+          },
+          {
+            "year": "令和７年度",
+            "heads": 60
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "鳥類（敦賀市分、羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 10
+          },
+          {
+            "year": "令和６年度",
+            "heads": 170
+          },
+          {
+            "year": "令和７年度",
+            "heads": 170
+          }
+        ],
+        "page": 18
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "山際で稲の食害・倒伏や畦の掘り返し。金網柵の損傷や隙間から入る被害もある。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "金網柵や継続的な捕獲を行っているが、被害は減らず横ばいが続いている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "近年増えていたがサル用電気柵で減少。市街地への出没や家庭菜園の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "中獣類",
+        "note": "ハクビシンによる農作物被害や家屋侵入が続いている。",
+        "page": 4
+      },
+      {
+        "species": "その他鳥獣",
+        "note": "初夏に営巣地付近でカラス類の生活環境被害が多い。市街地にアライグマが出ることがある。",
+        "page": 5
+      }
+    ],
+    "issues": [
+      {
+        "note": "6市町とも有害鳥獣の捕獲従事者の高齢化が顕著",
+        "page": 5
+      },
+      {
+        "note": "捕獲した鳥獣は埋設か焼却で、利活用ができていない",
+        "page": 6
+      },
+      {
+        "note": "人手不足や管理負担の懸念で、必要な地域でも金網柵を整備できない",
+        "page": 9
+      },
+      {
+        "note": "柵は点検・草刈りの有無で効果が分かれ、管理していない集落で被害が続く",
+        "page": 9
+      }
+    ],
+    "extractNotes": "敦賀市(18202)の嶺南地域共同計画を写したもの。高浜町は計画の構成市町。敦賀市サイト掲載の同計画(令和6年9月改訂版)。小浜市サイト掲載版(z-63.pdf)とテキストは同一。嶺南6市町(敦賀市・小浜市・美浜町・高浜町・おおい町・若狭町)の共同計画。代表は小浜市。表紙: 計画作成年度 令和４年度・計画変更年度 令和６年度(R6改訂版)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点で市サイトに後継計画(令和８年度～)の掲載は見当たらない。被害の現状・軽減目標は6市町合計の値で市町別の内訳はない(ha→a換算×100)。totalAmountK/totalAreaAは被害表の合計行。捕獲計画数(p17-18)は市町別の値のみ自市分をcapturePlanに入れた。表の小計に食い違い: ニホンジカ小計は各年度6,650だが令和6・7年度は市町値の和が6,950(高浜町が500→800)、ニホンザル小計は令和5年度940(市町値の和920)、令和6・7年度960(和1,040)。値は表のまま。PDFの物理ページ番号は印字ページ番号+1。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "18483",
     "muni": "おおい町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "joint",
+    "jointWith": [
+      "敦賀市",
+      "小浜市",
+      "美浜町",
+      "高浜町",
+      "若狭町"
+    ],
+    "planTitle": "嶺南地域鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.tsuruga.lg.jp/uploaded/attachment/6445.pdf",
+    "sourcePage": "https://www.city.tsuruga.lg.jp/page/3608.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "ニホンザル",
+      "中獣類（ハクビシン、アライグマ、ヌートリア、アナグマ、その他狩猟獣）",
+      "カラス類（ハシブトガラス、ハシボソガラス）",
+      "カワウ",
+      "アオサギ"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "イネ、他",
+          "areaA": 1547,
+          "amountK": 13883,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "イネ、他",
+          "areaA": 402,
+          "amountK": 3983,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "イネ、他",
+          "areaA": 168,
+          "amountK": 5053,
+          "page": 2
+        },
+        {
+          "species": "複合",
+          "crops": "イネ、他",
+          "areaA": 1554,
+          "amountK": 16007,
+          "page": 2
+        },
+        {
+          "species": "その他",
+          "crops": "果樹、他",
+          "areaA": 29,
+          "amountK": 236,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 39163,
+      "totalAreaA": 3703,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(site:指定の検索は回数上限で未実施。一般検索「おおい町 鳥獣被害防止計画」1回はヒット無し)。公式サイトは www.town.ohi.fukui.jp (town.ohi.lg.jp は応答無し)。巡回: /sitemap.html , /dept/ooicyou/nousui/index.html(農林水産課), /1002/1209/100/index.html(町の計画), /object/object05/index.html に計画の掲載無し。 福井県 https://www.pref.fukui.lg.jp/doc/021500/choujyugai/cyoujyuugai.html にも市町計画へのリンク無し。",
+    "targets": [
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害金額",
+        "current": 39163,
+        "currentYear": "令和４年度",
+        "target": 27414,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害面積",
+        "current": 3703,
+        "currentYear": "令和４年度",
+        "target": 2592,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 400
+          },
+          {
+            "year": "令和６年度",
+            "heads": 400
+          },
+          {
+            "year": "令和７年度",
+            "heads": 400
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンジカ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和７年度",
+            "heads": 1700
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンザル（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 80
+          },
+          {
+            "year": "令和６年度",
+            "heads": 80
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "中獣類（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 60
+          },
+          {
+            "year": "令和６年度",
+            "heads": 60
+          },
+          {
+            "year": "令和７年度",
+            "heads": 60
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "鳥類（敦賀市分、羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 10
+          },
+          {
+            "year": "令和６年度",
+            "heads": 170
+          },
+          {
+            "year": "令和７年度",
+            "heads": 170
+          }
+        ],
+        "page": 18
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "山際で稲の食害・倒伏や畦の掘り返し。金網柵の損傷や隙間から入る被害もある。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "金網柵や継続的な捕獲を行っているが、被害は減らず横ばいが続いている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "近年増えていたがサル用電気柵で減少。市街地への出没や家庭菜園の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "中獣類",
+        "note": "ハクビシンによる農作物被害や家屋侵入が続いている。",
+        "page": 4
+      },
+      {
+        "species": "その他鳥獣",
+        "note": "初夏に営巣地付近でカラス類の生活環境被害が多い。市街地にアライグマが出ることがある。",
+        "page": 5
+      }
+    ],
+    "issues": [
+      {
+        "note": "6市町とも有害鳥獣の捕獲従事者の高齢化が顕著",
+        "page": 5
+      },
+      {
+        "note": "捕獲した鳥獣は埋設か焼却で、利活用ができていない",
+        "page": 6
+      },
+      {
+        "note": "人手不足や管理負担の懸念で、必要な地域でも金網柵を整備できない",
+        "page": 9
+      },
+      {
+        "note": "柵は点検・草刈りの有無で効果が分かれ、管理していない集落で被害が続く",
+        "page": 9
+      }
+    ],
+    "extractNotes": "敦賀市(18202)の嶺南地域共同計画を写したもの。おおい町は計画の構成市町。敦賀市サイト掲載の同計画(令和6年9月改訂版)。小浜市サイト掲載版(z-63.pdf)とテキストは同一。嶺南6市町(敦賀市・小浜市・美浜町・高浜町・おおい町・若狭町)の共同計画。代表は小浜市。表紙: 計画作成年度 令和４年度・計画変更年度 令和６年度(R6改訂版)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点で市サイトに後継計画(令和８年度～)の掲載は見当たらない。被害の現状・軽減目標は6市町合計の値で市町別の内訳はない(ha→a換算×100)。totalAmountK/totalAreaAは被害表の合計行。捕獲計画数(p17-18)は市町別の値のみ自市分をcapturePlanに入れた。表の小計に食い違い: ニホンジカ小計は各年度6,650だが令和6・7年度は市町値の和が6,950(高浜町が500→800)、ニホンザル小計は令和5年度940(市町値の和920)、令和6・7年度960(和1,040)。値は表のまま。PDFの物理ページ番号は印字ページ番号+1。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   },
   {
     "cityCode": "18501",
     "muni": "若狭町",
-    "status": "not_found",
-    "planTitle": null,
-    "sourceUrl": null,
-    "sourcePage": null,
-    "createdFY": null,
-    "period": null,
-    "targetSpecies": [],
-    "damage": null,
+    "status": "joint",
+    "jointWith": [
+      "敦賀市",
+      "小浜市",
+      "美浜町",
+      "高浜町",
+      "おおい町"
+    ],
+    "planTitle": "嶺南地域鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.tsuruga.lg.jp/uploaded/attachment/6445.pdf",
+    "sourcePage": "https://www.city.tsuruga.lg.jp/page/3608.html",
+    "createdFY": "令和４年度",
+    "period": "令和５年度～令和７年度",
+    "targetSpecies": [
+      "イノシシ",
+      "ニホンジカ",
+      "ニホンザル",
+      "中獣類（ハクビシン、アライグマ、ヌートリア、アナグマ、その他狩猟獣）",
+      "カラス類（ハシブトガラス、ハシボソガラス）",
+      "カワウ",
+      "アオサギ"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "イネ、他",
+          "areaA": 1547,
+          "amountK": 13883,
+          "page": 2
+        },
+        {
+          "species": "ニホンジカ",
+          "crops": "イネ、他",
+          "areaA": 402,
+          "amountK": 3983,
+          "page": 2
+        },
+        {
+          "species": "ニホンザル",
+          "crops": "イネ、他",
+          "areaA": 168,
+          "amountK": 5053,
+          "page": 2
+        },
+        {
+          "species": "複合",
+          "crops": "イネ、他",
+          "areaA": 1554,
+          "amountK": 16007,
+          "page": 2
+        },
+        {
+          "species": "その他",
+          "crops": "果樹、他",
+          "areaA": 29,
+          "amountK": 236,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 39163,
+      "totalAreaA": 3703,
+      "page": 2
+    },
     "trend": [],
-    "targets": [],
-    "capturePlan": [],
-    "trendNotes": [],
-    "issues": [],
-    "extractNotes": "検索未実施(site:指定の検索は回数上限で未実施。一般検索「若狭町 鳥獣被害防止計画」1回はヒット無し)。巡回: https://www.town.fukui-wakasa.lg.jp/sitemap.html , /shigoto_sangyo/index.html, /shigoto_sangyo/nogyo_ringyo_suisangyo/1216.html(有害鳥獣に対する取組み) に計画の掲載無し。 福井県 https://www.pref.fukui.lg.jp/doc/021500/choujyugai/cyoujyuugai.html にも市町計画へのリンク無し。",
+    "targets": [
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害金額",
+        "current": 39163,
+        "currentYear": "令和４年度",
+        "target": 27414,
+        "targetYear": "令和７年度",
+        "unit": "千円",
+        "page": 5
+      },
+      {
+        "scope": "全体（嶺南6市町）",
+        "indicator": "被害面積",
+        "current": 3703,
+        "currentYear": "令和４年度",
+        "target": 2592,
+        "targetYear": "令和７年度",
+        "unit": "a",
+        "page": 5
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 400
+          },
+          {
+            "year": "令和６年度",
+            "heads": 400
+          },
+          {
+            "year": "令和７年度",
+            "heads": 400
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンジカ（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和６年度",
+            "heads": 1700
+          },
+          {
+            "year": "令和７年度",
+            "heads": 1700
+          }
+        ],
+        "page": 17
+      },
+      {
+        "species": "ニホンザル（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 80
+          },
+          {
+            "year": "令和６年度",
+            "heads": 80
+          },
+          {
+            "year": "令和７年度",
+            "heads": 80
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "中獣類（敦賀市分）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 60
+          },
+          {
+            "year": "令和６年度",
+            "heads": 60
+          },
+          {
+            "year": "令和７年度",
+            "heads": 60
+          }
+        ],
+        "page": 18
+      },
+      {
+        "species": "鳥類（敦賀市分、羽）",
+        "points": [
+          {
+            "year": "令和５年度",
+            "heads": 10
+          },
+          {
+            "year": "令和６年度",
+            "heads": 170
+          },
+          {
+            "year": "令和７年度",
+            "heads": 170
+          }
+        ],
+        "page": 18
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "山際で稲の食害・倒伏や畦の掘り返し。金網柵の損傷や隙間から入る被害もある。",
+        "page": 2
+      },
+      {
+        "species": "ニホンジカ",
+        "note": "金網柵や継続的な捕獲を行っているが、被害は減らず横ばいが続いている。",
+        "page": 3
+      },
+      {
+        "species": "ニホンザル",
+        "note": "近年増えていたがサル用電気柵で減少。市街地への出没や家庭菜園の被害もある。",
+        "page": 3
+      },
+      {
+        "species": "中獣類",
+        "note": "ハクビシンによる農作物被害や家屋侵入が続いている。",
+        "page": 4
+      },
+      {
+        "species": "その他鳥獣",
+        "note": "初夏に営巣地付近でカラス類の生活環境被害が多い。市街地にアライグマが出ることがある。",
+        "page": 5
+      }
+    ],
+    "issues": [
+      {
+        "note": "6市町とも有害鳥獣の捕獲従事者の高齢化が顕著",
+        "page": 5
+      },
+      {
+        "note": "捕獲した鳥獣は埋設か焼却で、利活用ができていない",
+        "page": 6
+      },
+      {
+        "note": "人手不足や管理負担の懸念で、必要な地域でも金網柵を整備できない",
+        "page": 9
+      },
+      {
+        "note": "柵は点検・草刈りの有無で効果が分かれ、管理していない集落で被害が続く",
+        "page": 9
+      }
+    ],
+    "extractNotes": "敦賀市(18202)の嶺南地域共同計画を写したもの。若狭町は計画の構成市町。敦賀市サイト掲載の同計画(令和6年9月改訂版)。小浜市サイト掲載版(z-63.pdf)とテキストは同一。嶺南6市町(敦賀市・小浜市・美浜町・高浜町・おおい町・若狭町)の共同計画。代表は小浜市。表紙: 計画作成年度 令和４年度・計画変更年度 令和６年度(R6改訂版)。計画期間は令和５年度～令和７年度で既に終了しているが、2026-12-22時点で市サイトに後継計画(令和８年度～)の掲載は見当たらない。被害の現状・軽減目標は6市町合計の値で市町別の内訳はない(ha→a換算×100)。totalAmountK/totalAreaAは被害表の合計行。捕獲計画数(p17-18)は市町別の値のみ自市分をcapturePlanに入れた。表の小計に食い違い: ニホンジカ小計は各年度6,650だが令和6・7年度は市町値の和が6,950(高浜町が500→800)、ニホンザル小計は令和5年度940(市町値の和920)、令和6・7年度960(和1,040)。値は表のまま。PDFの物理ページ番号は印字ページ番号+1。",
     "hasDiscrepancy": false,
-    "verified": false,
+    "verified": true,
     "checkedAt": "2026-12-22"
   }
 ]

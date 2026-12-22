@@ -26,7 +26,10 @@ import niigata from "@/data/damage-plans/15.json";
 import toyama from "@/data/damage-plans/16.json";
 import ishikawa from "@/data/damage-plans/17.json";
 import fukui from "@/data/damage-plans/18.json";
+import yamanashi from "@/data/damage-plans/19.json";
 import nagano from "@/data/damage-plans/20.json";
+import gifu from "@/data/damage-plans/21.json";
+import shizuoka from "@/data/damage-plans/22.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -108,7 +111,10 @@ const ALL: DamagePlan[] = [
   ...(toyama as DamagePlan[]),
   ...(ishikawa as DamagePlan[]),
   ...(fukui as DamagePlan[]),
+  ...(yamanashi as DamagePlan[]),
   ...(nagano as DamagePlan[]),
+  ...(gifu as DamagePlan[]),
+  ...(shizuoka as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
