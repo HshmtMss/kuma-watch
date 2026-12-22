@@ -37,7 +37,7 @@ if (!JSON_DIR || !PREF) {
 
 const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a-z0-9-]+\.[a-z0-9.-]+\.jp$/;
 // 上の形に当てはまらない自治体の公式ドメイン (公式サイトであることを人が確認したもの)。
-const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp", "www.kamikatsu.jp", "www.kitagawamura.jp", "www.info.city.tsu.mie.jp", "www2.town.komono.mie.jp", "www.odaitown.jp", "www.city-nakatsu.jp", "www.bungo-ohno.jp", "www.hyugacity.jp", "www.town-takachiho.jp", "www.city.okayama.jp", "www.city-matsuura.jp"]);
+const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp", "www.kamikatsu.jp", "www.kitagawamura.jp", "www.info.city.tsu.mie.jp", "www2.town.komono.mie.jp", "www.odaitown.jp", "www.city-nakatsu.jp", "www.bungo-ohno.jp", "www.hyugacity.jp", "www.town-takachiho.jp", "www.city.okayama.jp", "www.city-matsuura.jp", "www.city.sapporo.jp", "www.e-rumoi.jp", "mombetsu.jp", "www.hokkaido-esashi.jp", "www.town-kyogoku.jp", "www.akaigawa.com", "www.nakijin.jp", "www.iejima.org"]);
 
 /**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
@@ -138,6 +138,21 @@ const MANUAL_HOLD: Record<string, string> = {
   "41346": "被害表の金額に小数点か桁区切りか決まらない表記があり、値が決まらない",
   "41424": "被害表と目標表で同じ動物の値が食い違い、どちらの値か原文から決まらない",
   "41441": "被害表と目標表で同じ動物の値が食い違い、どちらの値か原文から決まらない",
+  "01634": "被害の小計に農作物以外の被害が含まれ、農作物の被害として示せない",
+  "01643": "被害の小計に農作物以外の被害が含まれ、農作物の被害として示せない",
+  "01647": "被害表に単位の異なる行が混在し、合計の範囲が原文から決まらない",
+  "01645": "合計にどの動物の被害が含まれるか原文から決まらない",
+  "01693": "被害表と目標表で単位が食い違い、単位が決まらない",
+  "01637": "計画書の表紙に案の表記が残り、確定版かどうか原文から分からない",
+  "47214": "被害の単位が戸数や1日あたりの値と混在し、他の市町村と同じ形で示せない",
+  "47201": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47210": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47212": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47215": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47348": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47350": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47362": "品目ごとの金額の和が計画の合計と合わず、どちらの値か原文から決まらない",
+  "47328": "計画書がスキャン画像で、記載内容を原文テキストと照合できない",
   "20361": "被害表の金額の単位の見出しが円で、千円として読むには解釈が要る",
   "20362": "被害表の動物名の欄が結合され、品目がどの動物の値か原文から決まらない",
 };

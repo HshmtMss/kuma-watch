@@ -1,1 +1,3443 @@
-[]
+[
+  {
+    "cityCode": "47201",
+    "muni": "那覇市",
+    "status": "joint",
+    "jointWith": [
+      "豊見城市",
+      "糸満市",
+      "南城市",
+      "八重瀬町",
+      "南風原町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/003/622/20261130tyoujyu2.pdf",
+    "sourcePage": "https://www.city.naha.okinawa.jp/business/sangyou/1003620/1003622.html",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": true,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47205",
+    "muni": "宜野湾市",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.city.ginowan.lg.jp/ https://www.city.ginowan.lg.jp/sitemap.html https://www.city.ginowan.lg.jp/shisei/shisaku_keikaku/index.html https://www.city.ginowan.lg.jp/soshiki/keizai/index.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47207",
+    "muni": "石垣市",
+    "status": "single",
+    "planTitle": "石垣市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.ishigaki.okinawa.jp/material/files/group/23/tyoujuhigaiboushikeikaku.pdf",
+    "sourcePage": "https://www.city.ishigaki.okinawa.jp/kurashi_gyosei/shigoto_sangyo/norincjikusuisangyo/2/2278.html",
+    "createdFY": "令和 6 年度",
+    "period": "令和 6 年度 ～ 令和 8 年度",
+    "targetSpecies": [
+      "ハシブトガラス",
+      "イノシシ",
+      "コウライキジ",
+      "インドクジャク",
+      "カモ類",
+      "キジバト",
+      "野鼠",
+      "野生化牛"
+    ],
+    "damage": {
+      "year": "令和４年度",
+      "rows": [
+        {
+          "species": "ハシブトガラス",
+          "crops": "パインアップル",
+          "areaA": 4.4,
+          "amountK": 268.488,
+          "page": 2
+        },
+        {
+          "species": "ハシブトガラス",
+          "crops": "その他",
+          "areaA": 1.06,
+          "amountK": 14.463,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "サトウキビ",
+          "areaA": 156.2,
+          "amountK": 2082.813,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "パインアップル",
+          "areaA": 51.84,
+          "amountK": 3163.277,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "水稲",
+          "areaA": 4.9,
+          "amountK": 56.92,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "その他",
+          "areaA": 2.86,
+          "amountK": 73.541,
+          "page": 2
+        },
+        {
+          "species": "コウライキジ",
+          "crops": "パインアップル",
+          "areaA": 1.6,
+          "amountK": 97.632,
+          "page": 2
+        },
+        {
+          "species": "コウライキジ",
+          "crops": "水稲",
+          "areaA": 3.25,
+          "amountK": 26.78,
+          "page": 2
+        },
+        {
+          "species": "インドクジャク",
+          "crops": "野菜類",
+          "areaA": 16.15,
+          "amountK": 455.417,
+          "page": 2
+        },
+        {
+          "species": "インドクジャク",
+          "crops": "水稲",
+          "areaA": 0.9,
+          "amountK": 7.41,
+          "page": 2
+        },
+        {
+          "species": "カモ類",
+          "crops": "水稲",
+          "areaA": 37.4,
+          "amountK": 308.23,
+          "page": 2
+        },
+        {
+          "species": "キジバト",
+          "crops": "水稲",
+          "areaA": 10,
+          "amountK": 82.42,
+          "page": 2
+        },
+        {
+          "species": "野生化牛",
+          "crops": "牧草",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6637.391,
+      "totalAreaA": 290.56,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "ハシブトガラス",
+        "indicator": "被害額",
+        "current": 282.951,
+        "currentYear": "令和４年度",
+        "target": 226,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハシブトガラス",
+        "indicator": "被害面積",
+        "current": 5.46,
+        "currentYear": "令和４年度",
+        "target": 4,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害額",
+        "current": 5376.551,
+        "currentYear": "令和４年度",
+        "target": 4301,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 215.8,
+        "currentYear": "令和４年度",
+        "target": 172,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "コウライキジ",
+        "indicator": "被害額",
+        "current": 124.412,
+        "currentYear": "令和４年度",
+        "target": 99,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "コウライキジ",
+        "indicator": "被害面積",
+        "current": 4.85,
+        "currentYear": "令和４年度",
+        "target": 3,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "インドクジャク",
+        "indicator": "被害額",
+        "current": 462.827,
+        "currentYear": "令和４年度",
+        "target": 370,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "インドクジャク",
+        "indicator": "被害面積",
+        "current": 17.05,
+        "currentYear": "令和４年度",
+        "target": 13,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カモ類",
+        "indicator": "被害額",
+        "current": 308.23,
+        "currentYear": "令和４年度",
+        "target": 246,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カモ類",
+        "indicator": "被害面積",
+        "current": 37.4,
+        "currentYear": "令和４年度",
+        "target": 29,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "キジバト",
+        "indicator": "被害額",
+        "current": 82.42,
+        "currentYear": "令和４年度",
+        "target": 65,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "キジバト",
+        "indicator": "被害面積",
+        "current": 10,
+        "currentYear": "令和４年度",
+        "target": null,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害額",
+        "current": 6637.391,
+        "currentYear": "令和４年度",
+        "target": 5307,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 290.56,
+        "currentYear": "令和４年度",
+        "target": 221,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "ハシブトガラス",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 4500
+          },
+          {
+            "year": "令和7年度",
+            "heads": 4500
+          },
+          {
+            "year": "令和8年度",
+            "heads": 4500
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 600
+          },
+          {
+            "year": "令和7年度",
+            "heads": 600
+          },
+          {
+            "year": "令和8年度",
+            "heads": 600
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "コウライキジ(成体)",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 1500
+          },
+          {
+            "year": "令和7年度",
+            "heads": 1500
+          },
+          {
+            "year": "令和8年度",
+            "heads": 1500
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "コウライキジ(卵)",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 250
+          },
+          {
+            "year": "令和7年度",
+            "heads": 250
+          },
+          {
+            "year": "令和8年度",
+            "heads": 250
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "インドクジャク(成体)",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和7年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "インドクジャク(卵)",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 250
+          },
+          {
+            "year": "令和7年度",
+            "heads": 250
+          },
+          {
+            "year": "令和8年度",
+            "heads": 250
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "カモ類",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 100
+          },
+          {
+            "year": "令和7年度",
+            "heads": 100
+          },
+          {
+            "year": "令和8年度",
+            "heads": 100
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "キジバト",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 80
+          },
+          {
+            "year": "令和7年度",
+            "heads": 80
+          },
+          {
+            "year": "令和8年度",
+            "heads": 80
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "野生化牛",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 0
+          },
+          {
+            "year": "令和7年度",
+            "heads": 0
+          },
+          {
+            "year": "令和8年度",
+            "heads": 0
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "ハシブトガラス",
+        "note": "市内全域で増加傾向。露地野菜・果樹・家畜飼料への被害や子牛をつつく被害もある",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "市内全域でサトウキビ・パインの被害が多く、採草地や民家周辺にも出没",
+        "page": 3
+      },
+      {
+        "species": "インドクジャク",
+        "note": "休耕田や畜舎付近で多く目撃され、水稲・カボチャ・家畜飼料に被害",
+        "page": 3
+      },
+      {
+        "species": "カモ類",
+        "note": "水稲の幼苗期に被害が集中する",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "広範囲の被害に対し駆除実施者が足りず、高齢化も進んでいる",
+        "page": 4
+      },
+      {
+        "note": "電気柵は下草処理など管理の手間で効果的な設置に至っていない",
+        "page": 4
+      }
+    ],
+    "extractNotes": "市サイト掲載の令和6～8年度計画(令和6年度作成)。被害の現状(p2)は品目別行と合計行(6,637,391円・290.56a)、金額は円→千円換算。軽減目標(p3)は現状値が円・目標値が千円表記で混在しているため、現状値を千円に換算(目標値はそのまま)。キジバトの目標面積は空欄でnull、野生化牛は不明/―で除外。軽減率は全体で20％減。野鼠は対象鳥獣にあるが被害表・捕獲計画に行が無い。捕獲実績(本文p6): 令和4年度 ハシブトガラス3,828羽・イノシシ497頭・コウライキジ867羽・インドクジャク737羽・カモ類59羽。卵の単位は「個」、野生化牛は令和5年5月に全頭捕獲宣言(本文)で捕獲計画は0頭。",
+    "hasDiscrepancy": false,
+    "verified": true,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47208",
+    "muni": "浦添市",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.city.urasoe.lg.jp/ https://www.city.urasoe.lg.jp/sitemap.html https://www.city.urasoe.lg.jp/category/bunya/sangyo/ https://www.city.urasoe.lg.jp/category/bunya/sangyo/noringyo/ https://www.city.urasoe.lg.jp/category/bunya/sangyo/noringyo/index.atom https://www.city.urasoe.lg.jp/category/bunya/sangyo/noringyo/index.rss https://www.city.urasoe.lg.jp/category/bunya/sangyo/noringyo/more@docs_1.html https://www.city.urasoe.lg.jp/category/bunya/sangyo/noringyo/more@docs_4@c_shinsei.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47209",
+    "muni": "名護市",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では名護市は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.city.nago.okinawa.jp/ https://www.city.nago.okinawa.jp/sitemap.html https://www.city.nago.okinawa.jp/category/guide/sangyou/ https://www.city.nago.okinawa.jp/category/guide/sangyou/nouchi/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/ https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/more.p2.html https://www.city.nago.okinawa.jp/soshiki/nourinsuisan/engeitikusan/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47210",
+    "muni": "糸満市",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "豊見城市",
+      "南城市",
+      "八重瀬町",
+      "南風原町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.itoman.lg.jp/uploaded/life/40928_88795_misc.pdf",
+    "sourcePage": "https://www.city.itoman.lg.jp/soshiki/18/40928.html",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": true,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47211",
+    "muni": "沖縄市",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.city.okinawa.okinawa.jp/ https://www.city.okinawa.okinawa.jp/sitemap.html https://www.city.okinawa.okinawa.jp/shiseijouhou/shisaku/index.html https://www.city.okinawa.okinawa.jp/sangyou/shinkou/nourinsuisangyou/index.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00009.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00003.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00004.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00010.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00011.html https://www.city.okinawa.okinawa.jp/k005-001/sangyou/nyusatsukeiyaku/sankashikaku/p00012.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47212",
+    "muni": "豊見城市",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "糸満市",
+      "南城市",
+      "八重瀬町",
+      "南風原町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.yaese.lg.jp/docs/2014030700135/file_contents/R8R10henkou.pdf",
+    "sourcePage": "https://www.town.yaese.lg.jp/docs/2014030700135/",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。豊見城市のサイトでは掲載ページを確認できていないため、構成町の八重瀬町サイト掲載のPDFを出典とした。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": false,
+    "verified": false
+  },
+  {
+    "cityCode": "47213",
+    "muni": "うるま市",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.city.uruma.lg.jp/ https://www.city.uruma.lg.jp/sitemap.html https://www.city.uruma.lg.jp/sangyoushigoto/sangyoushinkou/index.html https://www.city.uruma.lg.jp/1008001000/event/nourinsuisann.html https://www.city.uruma.lg.jp/sangyoushigoto/index.html https://www.city.uruma.lg.jp/sangyoushigoto/sangyoushinkou/nougyouringyou/index.html https://www.city.uruma.lg.jp/sangyoushigoto/sangyoushinkou/nougyouringyou/byougaichuu/index.html https://www.city.uruma.lg.jp/sangyoushigoto/sangyoushinkou/nougyouringyou/keikaku/index.html https://www.city.uruma.lg.jp/sangyoushigoto/sangyoushinkou/nougyouringyou/nenkinhoken/index.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47214",
+    "muni": "宮古島市",
+    "status": "single",
+    "planTitle": "宮古島市鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.miyakojima.lg.jp/soshiki/shityo/nourin/nousei/files/Choujuhigaiboushiplan.pdf",
+    "sourcePage": "https://www.city.miyakojima.lg.jp/soshiki/shityo/nourin/nousei/index.html",
+    "createdFY": "令和 6 年度",
+    "period": "令和 6 年度～令和 8 年度",
+    "targetSpecies": [
+      "イノシシ",
+      "インドクジャク",
+      "ハシブトガラス",
+      "キジバト",
+      "スズメ",
+      "カワウ"
+    ],
+    "damage": {
+      "year": "令和 5 年度",
+      "rows": [
+        {
+          "species": "インドクジャク",
+          "crops": "野菜類（葉野菜）、カボチャ、葉たばこ、ソバ、パインアップル、甘藷",
+          "areaA": 99,
+          "amountK": 748,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "さとうきび、甘藷、野菜類（根菜）",
+          "areaA": 10,
+          "amountK": 24,
+          "page": 2
+        },
+        {
+          "species": "ハシブトガラス",
+          "crops": "果樹類、家畜の配合飼料等、飼料作物、家畜（子牛）",
+          "areaA": null,
+          "amountK": 24,
+          "page": 2
+        },
+        {
+          "species": "キジバト",
+          "crops": "ソバ、家畜の配合飼料等",
+          "areaA": 10,
+          "amountK": 59,
+          "page": 2
+        },
+        {
+          "species": "スズメ",
+          "crops": "家畜の配合飼料",
+          "areaA": null,
+          "amountK": 24,
+          "page": 2
+        },
+        {
+          "species": "カワウ",
+          "crops": "クルマエビ",
+          "areaA": null,
+          "amountK": 80,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "インドクジャク",
+        "indicator": "被害面積",
+        "current": 99,
+        "currentYear": "令和5年度",
+        "target": 79,
+        "targetYear": "令和8年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "インドクジャク",
+        "indicator": "被害金額",
+        "current": 748,
+        "currentYear": "令和5年度",
+        "target": 597,
+        "targetYear": "令和8年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 10,
+        "currentYear": "令和5年度",
+        "target": 0,
+        "targetYear": "令和8年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 24,
+        "currentYear": "令和5年度",
+        "target": 0,
+        "targetYear": "令和8年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ハシブトガラス",
+        "indicator": "被害戸数",
+        "current": 23,
+        "currentYear": "令和5年度",
+        "target": 12,
+        "targetYear": "令和8年度",
+        "unit": "戸",
+        "page": 3
+      },
+      {
+        "scope": "ハシブトガラス",
+        "indicator": "被害金額",
+        "current": 24,
+        "currentYear": "令和5年度",
+        "target": 12,
+        "targetYear": "令和8年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "キジバト",
+        "indicator": "被害面積",
+        "current": 10,
+        "currentYear": "令和5年度",
+        "target": 9,
+        "targetYear": "令和8年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "キジバト",
+        "indicator": "被害金額",
+        "current": 59,
+        "currentYear": "令和5年度",
+        "target": 29,
+        "targetYear": "令和8年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "スズメ",
+        "indicator": "被害戸数",
+        "current": 23,
+        "currentYear": "令和5年度",
+        "target": 12,
+        "targetYear": "令和8年度",
+        "unit": "戸",
+        "page": 3
+      },
+      {
+        "scope": "スズメ",
+        "indicator": "被害金額",
+        "current": 24,
+        "currentYear": "令和5年度",
+        "target": 12,
+        "targetYear": "令和8年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カワウ",
+        "indicator": "被害数",
+        "current": 500,
+        "currentYear": "令和5年度",
+        "target": 250,
+        "targetYear": "令和8年度",
+        "unit": "匹/日",
+        "page": 3
+      },
+      {
+        "scope": "カワウ",
+        "indicator": "被害金額",
+        "current": 80,
+        "currentYear": "令和5年度",
+        "target": 40,
+        "targetYear": "令和8年度",
+        "unit": "千円/日",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "インドクジャク",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 600
+          },
+          {
+            "year": "令和7年度",
+            "heads": 600
+          },
+          {
+            "year": "令和8年度",
+            "heads": 600
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 5
+          },
+          {
+            "year": "令和7年度",
+            "heads": 5
+          },
+          {
+            "year": "令和8年度",
+            "heads": 5
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "ハシブトガラス",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 500
+          },
+          {
+            "year": "令和7年度",
+            "heads": 500
+          },
+          {
+            "year": "令和8年度",
+            "heads": 500
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "キジバト",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 500
+          },
+          {
+            "year": "令和7年度",
+            "heads": 500
+          },
+          {
+            "year": "令和8年度",
+            "heads": 500
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "スズメ",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 500
+          },
+          {
+            "year": "令和7年度",
+            "heads": 500
+          },
+          {
+            "year": "令和8年度",
+            "heads": 500
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カワウ",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 50
+          },
+          {
+            "year": "令和7年度",
+            "heads": 50
+          },
+          {
+            "year": "令和8年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "インドクジャク",
+        "note": "宮古島と伊良部島の森林に生息し、葉野菜・カボチャ・ソバ・葉たばこに被害",
+        "page": 3
+      },
+      {
+        "species": "イノシシ",
+        "note": "宮古島北海岸沿いの森林に生息し、周辺のサトウキビや甘藷に被害",
+        "page": 3
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "市内全域に生息し、牛の飼料の食害や子牛への被害がある",
+        "page": 3
+      },
+      {
+        "species": "カワウ",
+        "note": "冬季(10月～4月頃)に飛来し、クルマエビ養殖に被害",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "警戒心の強いインドクジャクの個体をどう捕獲していくか",
+        "page": 4
+      },
+      {
+        "note": "カラスの捕獲数は増えているが繁殖数の増加に追いついていない",
+        "page": 4
+      }
+    ],
+    "extractNotes": "市農政課ページ掲載の令和6～8年度計画(令和6年度作成)。被害の現状(p2)・軽減目標(p3)の面積はha→a換算(0.99ha→99a等)。ハシブトガラス・スズメの被害数値は面積でなく「23戸」(rowsのareaAはnull、目標は戸数として記載)。カワウは「500匹／日」「80千円／日」と1日当たりの値(amountK 80は千円/日、要確認: 他種の年間金額と単位が異なる)。被害表に合計行なし。品目は複数品目を1行にまとめて記載。軽減率はインドクジャク20%・イノシシ100%・他50%。",
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47215",
+    "muni": "南城市",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "豊見城市",
+      "糸満市",
+      "八重瀬町",
+      "南風原町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.city.nanjo.okinawa.jp/userfiles/files/bousikeikaku_2.pdf",
+    "sourcePage": "https://www.city.nanjo.okinawa.jp/1795652183/",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": true,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47301",
+    "muni": "国頭村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では国頭村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.kunigami.okinawa.jp/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou//page/2/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou//page/3/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou//page/4/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou//page/5/ http://www.vill.kunigami.okinawa.jp/category/i_nougyou/abouthp/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47302",
+    "muni": "大宜味村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では大宜味村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.ogimi.okinawa.jp/ https://www.vill.ogimi.okinawa.jp/sitemap.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/seisaku_keikaku/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/nogyo/326.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/1610.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/akatuti/index.html https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/akatuti/1528.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47303",
+    "muni": "東村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.higashi.okinawa.jp/ https://www.vill.higashi.okinawa.jp/sitemap.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/index.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2326.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2327.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2328.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2329.html https://www.vill.higashi.okinawa.jp/sangyo_shigoto/nogyo_ringyo_suisangyo/2330.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47306",
+    "muni": "今帰仁村",
+    "status": "single",
+    "planTitle": "今帰仁村鳥獣被害防止計画",
+    "sourceUrl": "https://www.nakijin.jp/material/files/group/1/r8522tyiouzyubousikeikaku.pdf",
+    "sourcePage": "https://www.nakijin.jp/pagtop/kakuka/keizaika/3/4466.html",
+    "createdFY": "令和７年度",
+    "period": "令和８年度～令和 10 年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "マングース",
+      "イノシシ"
+    ],
+    "damage": {
+      "year": "令和６年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "柑橘類、野菜類",
+          "areaA": 1,
+          "amountK": 1,
+          "page": 2
+        },
+        {
+          "species": "マングース",
+          "crops": "果樹類、野菜類",
+          "areaA": 1,
+          "amountK": 56.5,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "サトウキビ、甘藷類",
+          "areaA": 43,
+          "amountK": 541,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "シロガシラ",
+        "indicator": "被害金額",
+        "current": 1,
+        "currentYear": "令和６年度",
+        "target": 0.8,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "マングース",
+        "indicator": "被害金額",
+        "current": 56.5,
+        "currentYear": "令和６年度",
+        "target": 45.2,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 541,
+        "currentYear": "令和６年度",
+        "target": 432.8,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 200
+          },
+          {
+            "year": "令和９年度",
+            "heads": 200
+          },
+          {
+            "year": "令和10年度",
+            "heads": 200
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "マングース",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 600
+          },
+          {
+            "year": "令和９年度",
+            "heads": 600
+          },
+          {
+            "year": "令和10年度",
+            "heads": 600
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          },
+          {
+            "year": "令和10年度",
+            "heads": 100
+          }
+        ],
+        "page": 4
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "12月～翌2月に被害がある。被害は少しずつ増えている",
+        "page": 2
+      },
+      {
+        "species": "マングース",
+        "note": "令和6年度に300頭前後を箱わなで捕獲。年間を通して村内全域で被害",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "令和6年度から目撃が相次ぎ、西地区山間部でイモ類やサトウキビに被害",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "狩猟者が少なく担い手の育成と新規免許取得者の確保が課題",
+        "page": 3
+      },
+      {
+        "note": "被害状況を把握し、防護柵の設置計画を検討する必要がある",
+        "page": 3
+      }
+    ],
+    "extractNotes": "村経済課ページ掲載の令和8～10年度計画(令和7年度作成)。被害の現状(p2)の面積は㎡表記→a換算(÷100: 100㎡→1a、4,300㎡→43a)、金額は円→千円換算。合計行なし。軽減目標(p3)は被害金額のみ(円→千円換算)。捕獲計画の単位はシロガシラ羽・マングース/イノシシ頭。",
+    "hasDiscrepancy": false,
+    "verified": false
+  },
+  {
+    "cityCode": "47308",
+    "muni": "本部町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約57ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では本部町は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.town.motobu.okinawa.jp/ https://www.town.motobu.okinawa.jp/sitemap.html https://www.town.motobu.okinawa.jp/soshiki/nousui/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/ https://www.town.motobu.okinawa.jp/soshiki/nougyou/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/doc/2026100200018/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47311",
+    "muni": "恩納村",
+    "status": "single",
+    "planTitle": "恩納村鳥獣被害防止計画",
+    "sourceUrl": "https://www.vill.onna.okinawa.jp/userfiles/files/nourin/higaibousikeikaku06.pdf",
+    "sourcePage": "https://www.vill.onna.okinawa.jp/living/eco/nourin/tyoujuu/",
+    "createdFY": "令和６年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "イノシシ",
+      "シロガシラ",
+      "マングース"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "イノシシ",
+          "crops": "さとうきび",
+          "areaA": 238,
+          "amountK": 1638.958,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "バナナ",
+          "areaA": 5,
+          "amountK": 199.188,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "いも類",
+          "areaA": 2,
+          "amountK": 34.71,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "山芋",
+          "areaA": 2,
+          "amountK": 120,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "パインアップル",
+          "areaA": 1,
+          "amountK": 20.72,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 50,
+          "amountK": 447,
+          "page": 2
+        },
+        {
+          "species": "マングース",
+          "crops": "トウモロコシ",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 2460.576,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 2460.576,
+        "currentYear": "令和５年度",
+        "target": 1968.46,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 2
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "イノシシ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 200
+          },
+          {
+            "year": "令和８年度",
+            "heads": 200
+          },
+          {
+            "year": "令和９年度",
+            "heads": 200
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 100
+          },
+          {
+            "year": "令和９年度",
+            "heads": 100
+          }
+        ],
+        "page": 4
+      },
+      {
+        "species": "マングース",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 30
+          },
+          {
+            "year": "令和８年度",
+            "heads": 30
+          },
+          {
+            "year": "令和９年度",
+            "heads": 30
+          }
+        ],
+        "page": 4
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "イノシシ",
+        "note": "国道バイパス開通で生息地が農地や集落付近へ移り、さとうきびやゴルフ場の被害が急増",
+        "page": 2
+      },
+      {
+        "species": "シロガシラ",
+        "note": "村が推進するレタス栽培で毎年食害・フン害があり、ブロッコリー等にも被害",
+        "page": 2
+      },
+      {
+        "species": "マングース",
+        "note": "被害は軽微だが毎年数件の報告・駆除依頼があり、採卵鶏への被害もみられる",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "実施隊員の高齢化が進み、捕獲体制を保つための後継者確保が必要",
+        "page": 3
+      },
+      {
+        "note": "防護柵やもずく網の維持管理",
+        "page": 3
+      }
+    ],
+    "extractNotes": "村の有害鳥獣対策ページ掲載の令和7～9年度計画(令和6年度作成)。被害の現状(p2)は「面積：ha、金額：円」表記→面積はha→a換算、金額は円→千円換算。合計行は金額のみ(2,460,576、単位表記なし・品目別の円の合計と一致)で面積の合計なし。マングースは「不明」でnull。軽減目標は被害金額のみ(20%減)。捕獲計画の表に単位の記載なし。捕獲実績(本文p4): イノシシ 令和4年度131頭・令和5年度230頭。",
+    "hasDiscrepancy": false,
+    "verified": true,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47313",
+    "muni": "宜野座村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.vill.ginoza.okinawa.jp/ https://www.vill.ginoza.okinawa.jp/sitemap.html https://www.vill.ginoza.okinawa.jp/soshiki/1009/6/index.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/index.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/index.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/562.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/563.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/564.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/565.html https://www.vill.ginoza.okinawa.jp/shigoto-sangyo/nogyo/602.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47314",
+    "muni": "金武町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告では本島北部地区9市町村の共同計画(ハシブトガラス、沖縄本島北部地区野生鳥獣被害対策協議会)もあるとされるが、構成市町村と計画本文は未確認。確認したURL: https://www.town.kin.okinawa.jp/ https://www.town.kin.okinawa.jp/sitemap.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/index.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/1444.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/1971.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/2007.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/2161.html https://www.town.kin.okinawa.jp/soshiki/norinsuisanka/501.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47315",
+    "muni": "伊江村",
+    "status": "single",
+    "planTitle": "伊江村鳥獣被害防止計画",
+    "sourceUrl": "https://www.iejima.org/document/2024060300014/file_contents/iesonhigaiboushikeikaku.pdf",
+    "sourcePage": "https://www.iejima.org/document/2024060300014/",
+    "createdFY": "令和５年度",
+    "period": "令和６年度～令和８年度",
+    "targetSpecies": [
+      "カラス類"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "カラス類",
+          "crops": "落花生",
+          "areaA": 2.3,
+          "amountK": 32.2,
+          "page": 2
+        },
+        {
+          "species": "カラス類",
+          "crops": "子牛(1頭)",
+          "areaA": null,
+          "amountK": 634.38,
+          "page": 2
+        },
+        {
+          "species": "カラス類",
+          "crops": "牛舎内の飼料等",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "カラス類",
+        "indicator": "被害面積（耕種）",
+        "current": 7.6,
+        "currentYear": "令和５年度",
+        "target": 3.8,
+        "targetYear": "令和８年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス類",
+        "indicator": "被害金額（耕種）",
+        "current": 32.2,
+        "currentYear": "令和５年度",
+        "target": 16.1,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス類",
+        "indicator": "被害頭数（畜産）",
+        "current": 1,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和８年度",
+        "unit": "頭",
+        "page": 3
+      },
+      {
+        "scope": "カラス類",
+        "indicator": "被害金額（畜産）",
+        "current": 634.38,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和８年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス類",
+        "points": [
+          {
+            "year": "令和6年度",
+            "heads": 120
+          },
+          {
+            "year": "令和7年度",
+            "heads": 360
+          },
+          {
+            "year": "令和8年度",
+            "heads": 360
+          }
+        ],
+        "page": 5
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス類",
+        "note": "保安林や城山の樹林に生息し、日中は村内全域を飛び回って落花生や生まれて間もない子牛に被害",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "駆除の受託者が1名で、繁殖や本島からの飛来による増加に駆除が追いついていない",
+        "page": 3
+      }
+    ],
+    "extractNotes": "村サイト掲載の最新版(令和5年度作成、令和6～8年度)。被害の現状表は合計行なし、金額は円→千円換算。子牛は「1頭：634,380円」(面積なし)、牛舎内の飼料等は数値なし。要確認: 被害の現状(p2)の落花生は2.3aだが、軽減目標(p3)の被害面積(耕種)の現状値は7.6aで一致しない(値は原文どおり)。捕獲実績(本文p4): R2 124羽・R3 118羽・R4 125羽・R5 112羽(令和6年1月末現在)。",
+    "hasDiscrepancy": false,
+    "verified": true,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47324",
+    "muni": "読谷村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.yomitan.okinawa.jp/ https://www.vill.yomitan.okinawa.jp/sitemap.html https://www.vill.yomitan.okinawa.jp/shigoto_sangyo/index.html https://www.vill.yomitan.okinawa.jp/shigoto_sangyo/norinsuisan/index.html http://www.vill.yomitan.okinawa.jp/shigoto_sangyo/norinsuisan/4721.html http://www.vill.yomitan.okinawa.jp/shigoto_sangyo/norinsuisan/index.html https://www.vill.yomitan.okinawa.jp/shigoto_sangyo/norinsuisan/2640.html https://www.vill.yomitan.okinawa.jp/shigoto_sangyo/norinsuisan/2659.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47325",
+    "muni": "嘉手納町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.town.kadena.okinawa.jp/ https://www.town.kadena.okinawa.jp/sitemap.html https://www.town.kadena.okinawa.jp/life/cat80/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47326",
+    "muni": "北谷町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.chatan.jp/ https://www.chatan.jp/site_map.html https://www.chatan.jp/choseijoho/soshikiichiran/kensetsukeizai/norinsuisan.html https://www.chatan.jp/choseijoho/sangyo/index.html https://www.chatan.jp/choseijoho/sangyo/norinsuisan/byogaichubojo.html https://www.chatan.jp/choseijoho/sangyo/norinsuisan/download/index.html https://www.chatan.jp/choseijoho/sangyo/norinsuisan/download/fa_yousiki.html https://www.chatan.jp/choseijoho/sangyo/norinsuisan/download/gyokoshisetsu.html https://www.chatan.jp/choseijoho/sangyo/norinsuisan/download/gyokoshisetsu.files/mokutekigaisinnseisho.rtf",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47327",
+    "muni": "北中城村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.kitanakagusuku.lg.jp/ https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/index.html https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/nouhuku/4123.html https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/nokatsu/index.html https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/nokatsu/3762.html https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/nokatsu/3785.html https://www.vill.kitanakagusuku.lg.jp/kakuka/nourin/nokatsu/3811.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47328",
+    "muni": "中城村",
+    "status": "single",
+    "planTitle": "中城村鳥獣被害防止計画",
+    "sourceUrl": "https://www.vill.nakagusuku.okinawa.jp/userfiles/files/sangyo/nousei/chikusan/ej602t24zr3h.pdf",
+    "sourcePage": "https://www.vill.nakagusuku.okinawa.jp/sangyo/nourinsuisan/1776995742/",
+    "createdFY": "令和６年度",
+    "period": "令和６年度～令和８年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "カラス"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ・ブロッコリー・カリフラワー",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "トウモロコシ・キャベツ",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": null,
+      "totalAreaA": null,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める11月から営巣・産卵の4月までの被害が大きい。被害はキャベツからブロッコリーに移ってきた",
+        "page": 2
+      }
+    ],
+    "issues": [],
+    "extractNotes": "村サイト掲載の「令和6年度 中城村鳥獣被害防止計画」(全8ページ)はスキャン画像でテキスト層が無いため、数値は読み取らず null とした(要確認: 被害額・面積・軽減目標・捕獲計画は画像のみ)。表紙・p2の画像で計画作成年度・計画期間・対象鳥獣・被害品目のみ確認。",
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47329",
+    "muni": "西原町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.town.nishihara.okinawa.jp/ https://www.town.nishihara.okinawa.jp/sitemap.html https://www.town.nishihara.okinawa.jp/life/5/23/ https://www.town.nishihara.okinawa.jp/life/4/17/85/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47348",
+    "muni": "与那原町",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "豊見城市",
+      "糸満市",
+      "南城市",
+      "八重瀬町",
+      "南風原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.yaese.lg.jp/docs/2014030700135/file_contents/R8R10henkou.pdf",
+    "sourcePage": "https://www.town.yaese.lg.jp/docs/2014030700135/",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。与那原町のサイトでは掲載ページを確認できていないため、構成町の八重瀬町サイト掲載のPDFを出典とした。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": false,
+    "verified": false
+  },
+  {
+    "cityCode": "47350",
+    "muni": "南風原町",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "豊見城市",
+      "糸満市",
+      "南城市",
+      "八重瀬町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.haebaru.lg.jp/uploaded/attachment/16175.pdf",
+    "sourcePage": "https://www.town.haebaru.lg.jp/soshiki/15/20635.html",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": true,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47353",
+    "muni": "渡嘉敷村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。県の評価報告(令和7年度報告、沖縄県サイト)では渡嘉敷村は単独の被害防止計画を作成しているとされるため、サイト未掲載の可能性が高い。確認したURL: https://www.vill.tokashiki.okinawa.jp/ https://www.vill.tokashiki.okinawa.jp/sitemap.html https://www.vill.tokashiki.okinawa.jp/gyoseijoho/kakushukeikaku/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/sangyo/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/2865.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/3/3138.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/index.html https://www.vill.tokashiki.okinawa.jp/kanko_bunka_sangyo/kankojoho/1/index.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47354",
+    "muni": "座間味村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.zamami.okinawa.jp/ https://www.vill.zamami.okinawa.jp/sitemap/ https://www.vill.zamami.okinawa.jp/sonsei/plan/various_keikaku/ https://www.vill.zamami.okinawa.jp/group/a003/ https://www.vill.zamami.okinawa.jp/jigyousha/nougyo/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47355",
+    "muni": "粟国村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.aguni.okinawa.jp/ https://www.vill.aguni.okinawa.jp/sitemap.html https://www.vill.aguni.okinawa.jp/soshiki/index.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47356",
+    "muni": "渡名喜村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約17ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.tonaki.okinawa.jp/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47357",
+    "muni": "南大東村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.minamidaito.okinawa.jp/ https://www.vill.minamidaito.okinawa.jp/soshiki/4/ https://www.vill.minamidaito.okinawa.jp/soshiki/7/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47358",
+    "muni": "北大東村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://vill.kitadaito.okinawa.jp/ https://vill.kitadaito.okinawa.jp/sitemap.html https://vill.kitadaito.okinawa.jp/category/division/keizai/ https://vill.kitadaito.okinawa.jp/sangyo/nougyou.html https://vill.kitadaito.okinawa.jp/sangyo/ https://vill.kitadaito.okinawa.jp/sangyo/gyogyou.html https://vill.kitadaito.okinawa.jp/sangyo/shokou.html https://vill.kitadaito.okinawa.jp/category/division/nougyo/ https://vill.kitadaito.okinawa.jp/soshiki/nougyo/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47359",
+    "muni": "伊平屋村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.iheya.okinawa.jp/ https://www.vill.iheya.okinawa.jp/sitemap.html https://www.vill.iheya.okinawa.jp/soshiki/7/ https://www.vill.iheya.okinawa.jp/site/nougyouiinnkai/ https://www.vill.iheya.okinawa.jp/site/nougyouiinnkai https://www.vill.iheya.okinawa.jp/soshiki/7/2643.html",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47360",
+    "muni": "伊是名村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約55ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.izena.okinawa.jp/ https://www.vill.izena.okinawa.jp/sitemap/ https://www.vill.izena.okinawa.jp/data/1594617479/ https://www.vill.izena.okinawa.jp/soshiki/nourin/ https://www.vill.izena.okinawa.jp/soshiki/nourin/financial_statements/ https://www.vill.izena.okinawa.jp/soshiki/nourin/nougyou/ https://www.vill.izena.okinawa.jp/userfiles/files/nourin/iltupannkoukoku/01nyuuatusyo.rtf https://www.vill.izena.okinawa.jp/userfiles/files/nourin/iltupannkoukoku/02ininnjyou.rtf http://vill.izena.okinawa.jp/soshiki/nourin/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47361",
+    "muni": "久米島町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.town.kumejima.okinawa.jp/ https://www.town.kumejima.okinawa.jp/sitemap.html https://www.town.kumejima.okinawa.jp/categories/soshiki/sangyo/sangyoinfo/ https://www.town.kumejima.okinawa.jp/categories/sangyo/ https://www.town.kumejima.okinawa.jp/categories/sangyo/nogyo/ https://www.town.kumejima.okinawa.jp/categories/sangyo/nougyou/ https://www.town.kumejima.okinawa.jp/categories/sangyo/kaiyoshinsosui/ https://www.town.kumejima.okinawa.jp/categories/sangyo/kensetu/ https://www.town.kumejima.okinawa.jp/categories/sangyo/kobo/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47362",
+    "muni": "八重瀬町",
+    "status": "joint",
+    "jointWith": [
+      "那覇市",
+      "豊見城市",
+      "糸満市",
+      "南城市",
+      "南風原町",
+      "与那原町"
+    ],
+    "planTitle": "沖縄本島南部地区鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.yaese.lg.jp/docs/2014030700135/file_contents/R8R10henkou.pdf",
+    "sourcePage": "https://www.town.yaese.lg.jp/docs/2014030700135/",
+    "createdFY": "令和7年度",
+    "period": "令和8年度～10年度",
+    "targetSpecies": [
+      "シロガシラ",
+      "ハシブトガラス"
+    ],
+    "damage": {
+      "year": "令和6年度",
+      "rows": [
+        {
+          "species": "シロガシラ",
+          "crops": "インゲン",
+          "areaA": 11,
+          "amountK": 1329.9,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "キャベツ",
+          "areaA": 29.8,
+          "amountK": 1555.56,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "トウモロコシ",
+          "areaA": 3.96,
+          "amountK": 170.914,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ナス",
+          "areaA": 1,
+          "amountK": 121.5,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ブロッコリー",
+          "areaA": 8.7,
+          "amountK": 359.136,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "レタス",
+          "areaA": 36,
+          "amountK": 1180.08,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "ジャガイモ",
+          "areaA": 1,
+          "amountK": 48.75,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カボチャ",
+          "areaA": 22.3,
+          "amountK": 1556.54,
+          "page": 2
+        },
+        {
+          "species": "シロガシラ",
+          "crops": "カリフラワー",
+          "areaA": 1,
+          "amountK": 58.48,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 6062.947,
+      "totalAreaA": 114.76,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 6062.947,
+        "currentYear": "令和6年度",
+        "target": 5456.652,
+        "targetYear": "令和10年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 114,
+        "currentYear": "令和6年度",
+        "target": 109,
+        "targetYear": "令和10年度",
+        "unit": "a",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "シロガシラ",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和9年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和10年度",
+            "heads": 1000
+          }
+        ],
+        "page": 6
+      },
+      {
+        "species": "カラス",
+        "points": [
+          {
+            "year": "令和8年度",
+            "heads": 50
+          },
+          {
+            "year": "令和9年度",
+            "heads": 50
+          },
+          {
+            "year": "令和10年度",
+            "heads": 50
+          }
+        ],
+        "page": 6
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "シロガシラ",
+        "note": "群れを作り始める12月～2月の被害が大きい。糸満市・八重瀬町・豊見城市の露地野菜で多い",
+        "page": 2
+      },
+      {
+        "species": "ハシブトガラス",
+        "note": "令和元年にキャベツ等で被害。現在被害は無いが畜産施設周辺で目撃がある",
+        "page": 2
+      }
+    ],
+    "issues": [
+      {
+        "note": "捕獲効率向上のため農家からの情報収集と、わな・網免許による担い手育成が必要",
+        "page": 3
+      },
+      {
+        "note": "収穫残さや集落の生ごみが鳥類を呼び寄せる要因になっている",
+        "page": 3
+      }
+    ],
+    "extractNotes": "沖縄本島南部地区(那覇市・豊見城市(代表)・糸満市・南城市・八重瀬町・南風原町・与那原町)の共同計画(令和7年度作成、令和8～10年度、変更版)。那覇市・糸満市・南城市・南風原町・八重瀬町の各サイト掲載PDFはテキスト上同内容。被害の現状(p2)は「6年度」表記(令和6年度と解した)で、シロガシラの品目別9行と計(114.76a・6,062,947円)。ハシブトガラスの被害数値は表に無い。要確認: 品目別金額を足すと6,380,860円となり計の6,062,947円と一致しない(面積の計114.76aは一致)。値は原文どおり。表は共同計画全体の値で市町村別の行は無い。金額は円→千円換算(÷1000)、軽減目標の面積はha→a換算(1.14ha→114a等)。捕獲計画の表は「カラス」表記(対象鳥獣欄はハシブトガラス)。",
+    "hasDiscrepancy": true,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47375",
+    "muni": "多良間村",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約32ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.vill.tarama.okinawa.jp/ https://www.vill.tarama.okinawa.jp/about/nougyou/ https://www.vill.tarama.okinawa.jp/about/nougyou/nougyou/ https://www.vill.tarama.okinawa.jp/about/nougyou/nougyou_iinkai/ https://www.vill.tarama.okinawa.jp/about/chikusan/chikusangyo/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47381",
+    "muni": "竹富町",
+    "status": "single",
+    "planTitle": "竹富町鳥獣被害防止計画",
+    "sourceUrl": "https://www.town.taketomi.lg.jp/userfiles/files/tyoujuhigaibousikeikakuR8.pdf",
+    "sourcePage": "https://www.town.taketomi.lg.jp/topics/1744776828/",
+    "createdFY": "令和６年度",
+    "period": "令和７年度～令和９年度",
+    "targetSpecies": [
+      "カラス",
+      "イノシシ（イノブタ含む）",
+      "カルガモ",
+      "インドクジャク（成体・卵）",
+      "ノヤギ"
+    ],
+    "damage": {
+      "year": "令和５年度",
+      "rows": [
+        {
+          "species": "カラス",
+          "crops": "パイン",
+          "areaA": 8,
+          "amountK": 7.4,
+          "page": 2
+        },
+        {
+          "species": "カラス",
+          "crops": "家畜飼料",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "サトウキビ",
+          "areaA": 10,
+          "amountK": 128.725,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "パイン",
+          "areaA": 169,
+          "amountK": 6421.168,
+          "page": 2
+        },
+        {
+          "species": "イノシシ",
+          "crops": "稲",
+          "areaA": 480,
+          "amountK": 4909.816,
+          "page": 2
+        },
+        {
+          "species": "ノヤギ",
+          "crops": "サトウキビ・牧草",
+          "areaA": null,
+          "amountK": null,
+          "page": 2
+        }
+      ],
+      "totalAmountK": 11467.109,
+      "totalAreaA": 667,
+      "page": 2
+    },
+    "trend": [],
+    "targets": [
+      {
+        "scope": "イノシシ",
+        "indicator": "被害面積",
+        "current": 659,
+        "currentYear": "令和５年度",
+        "target": 527,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "イノシシ",
+        "indicator": "被害金額",
+        "current": 11459.709,
+        "currentYear": "令和５年度",
+        "target": 9167.767,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害面積",
+        "current": 8,
+        "currentYear": "令和５年度",
+        "target": 6,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "カラス",
+        "indicator": "被害金額",
+        "current": 7.4,
+        "currentYear": "令和５年度",
+        "target": 5.92,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "ノヤギ",
+        "indicator": "被害面積",
+        "current": null,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "ノヤギ",
+        "indicator": "被害金額",
+        "current": null,
+        "currentYear": "令和５年度",
+        "target": 0,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害面積",
+        "current": 667,
+        "currentYear": "令和５年度",
+        "target": 533,
+        "targetYear": "令和９年度",
+        "unit": "a",
+        "page": 3
+      },
+      {
+        "scope": "全体",
+        "indicator": "被害金額",
+        "current": 11467.109,
+        "currentYear": "令和５年度",
+        "target": 9173.687,
+        "targetYear": "令和９年度",
+        "unit": "千円",
+        "page": 3
+      }
+    ],
+    "capturePlan": [
+      {
+        "species": "カラス（成体）",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 900
+          },
+          {
+            "year": "令和８年度",
+            "heads": 1000
+          },
+          {
+            "year": "令和９年度",
+            "heads": 1100
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "カラス（卵）",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 45
+          },
+          {
+            "year": "令和８年度",
+            "heads": 50
+          },
+          {
+            "year": "令和９年度",
+            "heads": 50
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "イノシシ（イノブタ含む）",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 100
+          },
+          {
+            "year": "令和８年度",
+            "heads": 110
+          },
+          {
+            "year": "令和９年度",
+            "heads": 120
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "ノヤギ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 50
+          },
+          {
+            "year": "令和８年度",
+            "heads": 60
+          },
+          {
+            "year": "令和９年度",
+            "heads": 60
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "カルガモ",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 40
+          },
+          {
+            "year": "令和８年度",
+            "heads": 40
+          },
+          {
+            "year": "令和９年度",
+            "heads": 40
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "インドクジャク（成体）",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 500
+          },
+          {
+            "year": "令和８年度",
+            "heads": 500
+          },
+          {
+            "year": "令和９年度",
+            "heads": 500
+          }
+        ],
+        "page": 7
+      },
+      {
+        "species": "インドクジャク（卵）",
+        "points": [
+          {
+            "year": "令和７年度",
+            "heads": 250
+          },
+          {
+            "year": "令和８年度",
+            "heads": 250
+          },
+          {
+            "year": "令和９年度",
+            "heads": 250
+          }
+        ],
+        "page": 7
+      }
+    ],
+    "trendNotes": [
+      {
+        "species": "カラス",
+        "note": "パインや家畜飼料の食害が年間を通してあり、牛舎では牛をつつく行動もみられる",
+        "page": 2
+      },
+      {
+        "species": "イノシシ",
+        "note": "西表島で通年発生。パイン・サトウキビの被害が大きいが、柵を入れた地域では軽減",
+        "page": 2
+      },
+      {
+        "species": "ノヤギ",
+        "note": "逃げた家畜が野生化。波照間島の空港周辺で増え、サトウキビや牧草に食害",
+        "page": 3
+      }
+    ],
+    "issues": [
+      {
+        "note": "農家からの報告が少なく被害全体の把握が難しい",
+        "page": 3
+      },
+      {
+        "note": "イノシシ柵の老朽化や大雨での破損があり、見回り・修繕の体制に課題",
+        "page": 4
+      }
+    ],
+    "extractNotes": "町サイト掲載PDF(ファイル名R8、表紙は令和6年度作成・計画期間令和7～9年度)。金額は円→千円換算。被害の現状の「不明」はnull。カラス・イノシシの種別小計行(8a/7,400円、659a/11,459,709円)は品目行と重複するためrowsには入れていない。合計行(667a・11,467,109円)を total に採用。カルガモ・インドクジャクは被害の現状表に行が無い。捕獲実績(本文p6): 令和5年度 カラス913羽・イノシシ132頭・イノブタ45頭・インドクジャク(卵含む)73羽。カラス・インドクジャクの卵の単位は「個」。",
+    "hasDiscrepancy": true,
+    "verified": true,
+    "checkedAt": "2026-12-22"
+  },
+  {
+    "cityCode": "47382",
+    "muni": "与那国町",
+    "status": "not_found",
+    "planTitle": null,
+    "sourceUrl": null,
+    "sourcePage": null,
+    "createdFY": null,
+    "period": null,
+    "targetSpecies": [],
+    "damage": null,
+    "extractNotes": "検索未実施。WebSearchを使わず、公式サイトのトップ・サイトマップ・農林/産業系の課ページや計画一覧を巡回(約56ページ)したが、鳥獣被害防止計画の掲載を確認できなかった。確認したURL: https://www.town.yonaguni.okinawa.jp/ https://www.town.yonaguni.okinawa.jp/sitemap.html https://www.town.yonaguni.okinawa.jp/category/bunya/chosei/shisaku/ https://www.town.yonaguni.okinawa.jp/category/bunya/sangyo/ https://www.town.yonaguni.okinawa.jp/category/bunya/sangyo/nogyo/ https://www.town.yonaguni.okinawa.jp/category/bunya/sangyo/nyusatsu/ https://www.town.yonaguni.okinawa.jp/category/bunya/sangyo/shokogyo/",
+    "trend": [],
+    "targets": [],
+    "capturePlan": [],
+    "trendNotes": [],
+    "issues": [],
+    "hasDiscrepancy": false,
+    "verified": false,
+    "checkedAt": "2026-12-22"
+  }
+]
