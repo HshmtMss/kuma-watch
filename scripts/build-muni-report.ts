@@ -33,6 +33,16 @@ import {
 } from "../src/lib/sighting-analytics";
 import { withNormalizedMuni } from "../src/lib/analytics-muni";
 import { injurySources } from "../src/lib/contact-risk";
+import { getDamagePlan } from "../src/lib/damage-plans";
+import { wildlifeDsUrl } from "../src/lib/company-links";
+import {
+  findCityCode,
+  planSummaryHtml,
+  planVsDataHtml,
+  neighborPlansHtml,
+  distributionHtml,
+  nextStepHtml,
+} from "./muni-report-plan";
 import { recurrence, concentration } from "../src/lib/recurrence";
 import {
   placeRisk,
@@ -51,6 +61,8 @@ for (const a of process.argv.slice(2)) {
 }
 const PREF = args.get("pref") ?? "";
 const MUNI = args.get("muni") ?? "";
+// 環境省の分布調査を集計した JSON (任意)。あれば第3部に「生息域の広がり」を足す。
+const DIST = args.get("dist");
 const OUT_DIR = args.get("out") ?? join(process.cwd(), ".cache", "muni-reports");
 if (!PREF || !MUNI) {
   console.error("使い方: npx tsx scripts/build-muni-report.ts --pref=秋田県 --muni=秋田市 [--out=DIR]");
@@ -254,8 +266,14 @@ function rankTable(
 
 const MONTH_LABELS = ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"];
 
+// ─── 鳥獣被害防止計画 (あれば野生動物対策の地域分析レポートにする) ───
+const plan = getDamagePlan(findCityCode(PREF, MUNI));
+const planCtx = plan ? { plan, pref: PREF, muni: MUNI, esc, num, barChart } : null;
+
 // ─── HTML ───
-const title = `${MUNI}のクマ出没分析レポート`;
+const title = plan
+  ? `${MUNI}の野生動物対策 地域分析レポート`
+  : `${MUNI}のクマ出没分析レポート`;
 const html = `<title>${esc(MUNI)}クマ出没レポート</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
@@ -320,26 +338,39 @@ const html = `<title>${esc(MUNI)}クマ出没レポート</title>
   .actions{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px 20px 18px;margin:20px 0}
   .actions ol{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:.7em}
   .actions li{font-size:14.5px;line-height:1.85}
+  h3{font-size:15px;font-weight:700;margin:26px 0 4px}
+  h2.part{border-top:2px solid var(--rule);margin-top:64px}
+  table.rank thead th,table.rank thead td{font-size:12px;color:var(--sub);font-weight:500;padding-bottom:4px}
+  table.rank small{color:var(--sub);font-size:11.5px;margin-left:2px}
+  ul{padding-left:1.3em}
+  li small{color:var(--sub);font-size:11.5px}
   footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--rule);font-size:12px;color:var(--sub);line-height:1.9}
   a{color:var(--accent)}
 </style>
 <div class="wrap">
 
 <div class="cover">
-  <p class="eyebrow">${esc(PREF)} ${esc(MUNI)}｜クマ出没データ分析</p>
-  <h1>${esc(MUNI)}のクマ出没分析レポート</h1>
-  <p class="meta">対象期間 ${esc(firstDate)} 〜 ${esc(lastDate)}／記録 ${num(muni.length)} 件／作成日 ${esc(today)}<br>作成: くまウォッチ</p>
+  <p class="eyebrow">${esc(PREF)} ${esc(MUNI)}｜${plan ? "野生動物対策 地域分析" : "クマ出没データ分析"}</p>
+  <h1>${esc(title)}</h1>
+  <p class="meta">${plan ? `鳥獣被害防止計画（${esc(plan.period ?? "")}）／` : ""}クマ出没記録 ${num(muni.length)} 件（${esc(firstDate)} 〜 ${esc(lastDate)}）／作成日 ${esc(today)}<br>作成: くまウォッチ（獣医師開発のクマ警戒レベルマップ）</p>
 </div>
+${
+  planCtx
+    ? `<div class="note" style="margin-top:22px"><b>このレポートについて</b>：${esc(MUNI)}が公表している鳥獣被害防止計画と、くまウォッチが収集した公開の出没記録だけを使って作成しました。第1部で計画の要点を整理し、第2部でクマの出没を地区・時期まで分析し、第3部で計画書の記述とデータを照らし合わせます。最後に、${esc(MUNI)}の記録をお預かりした場合に分かることをまとめています。</div>
+${planSummaryHtml(planCtx)}
+<h2 class="part"><span class="n">第2部</span>クマ出没の分析</h2>
+<p class="lead">ここからは、くまウォッチが収集した出没記録 ${num(muni.length)} 件の分析です。</p>`
+    : ""
+}
 
 <h2><span class="n">01</span>${esc(MUNI)}の位置づけ</h2>
 <p class="lead">${esc(PREF)}内での相対的な位置と、直近の動きです。</p>
 <div class="kpis">
   <div class="kpi"><b>${num(profile.total12mo)} 件</b><span>直近 12 か月の出没</span></div>
-  <div class="kpi"><b>${profile.rank > 0 ? `県内 ${profile.rank} 位` : "—"}</b><span>出没のあった ${num(profile.muniCount)} 市町村中</span></div>
   <div class="kpi"><b>${profile.vsAvg !== null ? `${profile.vsAvg} 倍` : "—"}</b><span>県内 1 市町村あたり平均（${profile.prefAvg12mo} 件）比</span></div>
   <div class="kpi"><b>${profile.share}%</b><span>県内の出没に占める割合</span></div>
 </div>
-<p>直近 30 日（${esc(profile.recentLabel)}）は <b>${num(profile.recent)} 件</b>、その前の 30 日（${esc(profile.prevLabel)}）は <b>${num(profile.prev)} 件</b>${profile.ratio !== null ? `で、${profile.ratio} 倍です。` : "です。"}</p>
+<p>直近 30 日（${esc(profile.recentLabel)}）は <b>${num(profile.recent)} 件</b>、その前の 30 日（${esc(profile.prevLabel)}）は <b>${num(profile.prev)} 件</b>${profile.ratio !== null && profile.ratio > 0 ? `で、${profile.ratio} 倍です。` : "です。"}</p>
 
 <h2><span class="n">02</span>年間のリズム — いつ多いか</h2>
 <p class="lead">直近 3 年の月別合計です。何月に備えるかを決めるための図で、年ごとの多い少ないではありません。</p>
@@ -504,13 +535,22 @@ ${rankTable(
   </ol>
 </div>
 
+${
+  planCtx
+    ? planVsDataHtml(planCtx, muni) +
+      neighborPlansHtml(planCtx) +
+      distributionHtml(planCtx, DIST) +
+      nextStepHtml(planCtx)
+    : ""
+}
+
 <h2><span class="n">注記</span>データについて</h2>
 <p>本レポートは、各自治体・警察・報道の公表情報から収集した出没記録 ${num(muni.length)} 件（${esc(firstDate)}〜${esc(lastDate)}）を集計したものです。件数は「クマの生息数」ではなく「通報・記録された数」であり、公表方法の変更によっても増減します。場所・行動・誘引物の分類は記録本文の語句判定によるため、分類できない記録が一定数あります。各項目の母数は本文中に明記しています。</p>
 <p>一次情報は各自治体の公式発表をご確認ください。本レポートの数値と異なる場合は、公式情報を優先してください。</p>
 
 <footer>
   ${esc(title)}／作成 ${esc(today)}／くまウォッチ https://kuma-watch.jp<br>
-  本レポートに関するお問い合わせ・記載内容の訂正のご依頼は https://kuma-watch.jp/for-gov から承ります。
+  本レポートに関するお問い合わせ・記載内容の訂正のご依頼は <a href="${esc(wildlifeDsUrl("kumawatch", "muni-report"))}">野生動物対策のデータサイエンス</a> から承ります。
 </footer>
 </div>`;
 

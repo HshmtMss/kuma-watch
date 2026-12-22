@@ -65,7 +65,10 @@ export default function DamagePlanPanel({
     ? plan.targets.filter((t) => AGG.test(t.scope))
     : plan.targets;
 
-  const hasBearRow = (d?.rows ?? []).some((r) => r.species.includes("クマ"));
+  // 「ツキノワグマ」は濁音、「アナグマ」はクマではない。
+  const hasBearRow = (d?.rows ?? []).some(
+    (r) => /クマ|グマ|熊/.test(r.species) && !/アナグマ/.test(r.species),
+  );
 
   return (
     <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-6">
