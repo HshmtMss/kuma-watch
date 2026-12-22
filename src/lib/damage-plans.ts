@@ -21,6 +21,9 @@ import akita from "@/data/damage-plans/05.json";
 import yamagata from "@/data/damage-plans/06.json";
 import fukushima from "@/data/damage-plans/07.json";
 import niigata from "@/data/damage-plans/15.json";
+import toyama from "@/data/damage-plans/16.json";
+import ishikawa from "@/data/damage-plans/17.json";
+import fukui from "@/data/damage-plans/18.json";
 import tottori from "@/data/damage-plans/31.json";
 import { DISTRIBUTION_ROWS } from "@/data/damage-plans/distribution";
 import DISTRIBUTION_SOURCES from "@/data/damage-plans/distribution/sources.json";
@@ -97,6 +100,9 @@ const ALL: DamagePlan[] = [
   ...(yamagata as DamagePlan[]),
   ...(fukushima as DamagePlan[]),
   ...(niigata as DamagePlan[]),
+  ...(toyama as DamagePlan[]),
+  ...(ishikawa as DamagePlan[]),
+  ...(fukui as DamagePlan[]),
   ...(tottori as DamagePlan[]),
 ];
 
@@ -258,18 +264,19 @@ export function getDamagePlanByName(pref: string, muni: string): DamagePlan | nu
  */
 export function isAreaWideJoint(plan: DamagePlan): boolean {
   if (plan.status !== "joint" || !plan.sourceUrl) return false;
-  const key = JSON.stringify(plan.damage?.rows ?? []);
-  return ALL.some(
-    (p) =>
-      p.cityCode !== plan.cityCode &&
-      p.sourceUrl === plan.sourceUrl &&
-      JSON.stringify(p.damage?.rows ?? []) === key,
-  );
+  // 同じ共同計画でも、構成市町村がそれぞれ自分のサイトに別ファイルで載せていることがある
+  // (例: 嶺南6市町)。ファイルではなく、被害の表の中身が同じかで判断する。
+  const rowKey = (p: DamagePlan) =>
+    JSON.stringify((p.damage?.rows ?? []).map((r) => [r.species, r.amountK, r.areaA]));
+  if ((plan.damage?.rows ?? []).length === 0) return false;
+  const key = rowKey(plan);
+  return ALL.some((p) => p.cityCode !== plan.cityCode && p.status === "joint" && rowKey(p) === key);
 }
 
 /** 地域全体の値の時に添える言い方 (例: 「むつ市・大間町など 5 市町村の共同計画全体」)。 */
 export function areaWideLabel(plan: DamagePlan): string {
   const members = [plan.muni, ...(plan.jointWith ?? [])];
+  if (members.length <= 2) return `${members.join("・")}の共同計画全体`;
   return `${members.slice(0, 2).join("・")}など ${members.length} 市町村の共同計画全体`;
 }
 
