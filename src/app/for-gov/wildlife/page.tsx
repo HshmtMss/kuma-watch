@@ -87,7 +87,7 @@ function CompareFigure() {
     <table className="mt-4 w-full table-fixed border-collapse text-sm">
       <thead>
         <tr className="text-[11px] leading-tight">
-          <th className="pb-2 text-left font-semibold text-slate-500">分析できること</th>
+          <th className="pb-2 pl-2 text-left font-semibold text-slate-500">分析できること</th>
           <th className="w-[4.5rem] pb-2 font-semibold text-slate-500">
             いまの
             <br />
@@ -102,20 +102,20 @@ function CompareFigure() {
       </thead>
       {COMPARE.map((g, gi) => (
         <tbody key={g.group}>
-          <tr>
+          <tr className="border-t border-slate-200">
             <th
               colSpan={2}
-              className="pt-3 pb-1 text-left text-[11px] font-bold tracking-wide text-sky-800"
+              className="bg-slate-50 py-1.5 pl-2 text-left text-xs font-bold tracking-wide text-sky-800"
             >
               {g.group}
             </th>
-            <td className="bg-sky-50" />
+            <td className="bg-sky-100/70" />
           </tr>
           {g.rows.map((r, i) => {
             const last = gi === COMPARE.length - 1 && i === g.rows.length - 1;
             return (
               <tr key={r.q} className="border-t border-slate-200">
-                <td className="py-2.5 pr-2 leading-snug text-slate-800">{r.q}</td>
+                <td className="py-2.5 pr-2 pl-2 leading-snug text-slate-800">{r.q}</td>
                 <td className="py-2.5">{r.free ? yes : no}</td>
                 <td className={`bg-sky-50 py-2.5 ${last ? "rounded-b-lg" : ""}`}>{yes}</td>
               </tr>
