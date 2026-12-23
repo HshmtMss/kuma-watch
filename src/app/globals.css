@@ -112,6 +112,17 @@ body[data-map-onscreen] .map-cta-sticky {
   letter-spacing: 0.01em;
 }
 
+/* 自治体向けページ (/for-gov/wildlife) の見出し。住民向けの黄色い下線ではなく、
+   左の紺の線 (Tailwind 側) で区切る。.article-body h2 より強い指定で下線と余白を打ち消す。 */
+.article-body h2.gov-h {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: inherit;
+}
+
 /* 旧: 見出し先頭に "#" を表示していたが、絵文字/記号ロゴを廃した新トーンに
    合わせて撤去。h2 は下線(amber border-bottom)で十分に区別できる。 */
 

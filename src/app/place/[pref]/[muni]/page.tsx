@@ -165,8 +165,8 @@ function formatDate(d: string | null): string {
   });
 }
 
-// 「最新の出没」を相対表現で添える。1 か月以上前は null（鮮度の演出をしない）。
-// "○○市 クマ"（何があった？）というニュース意図の検索に冒頭で応えるため。
+// 最近の出没事案の日付に相対表現を添える。1 か月以上前は null（鮮度の演出をしない）。
+// "○○市 クマ"（何があった？）というニュース意図の検索に地図直下で応えるため。
 function daysAgoLabel(dateStr: string): string | null {
   const t = Date.parse(dateStr);
   if (!Number.isFinite(t)) return null;
@@ -497,9 +497,6 @@ export default async function MuniPage({ params }: Props) {
   const within1Year = (r: PlaceRecord) =>
     Boolean(r.date) && r.date >= cutoff365 && r.date <= today;
   const recentIncidents = mapRecords.filter(within1Year).slice(0, 15);
-  // 最新事案の相対日数 (冒頭ハイライト用)。
-  const latestRel =
-    recentIncidents.length > 0 ? daysAgoLabel(recentIncidents[0].date) : null;
 
   // 地図プロット用 — 表示対象は「過去 1 年以内のデータ」のみ。
   // そのうち MiniSightingsMap 側で直近 90 日を赤、それ以外（91 日〜1 年）を
@@ -676,57 +673,6 @@ export default async function MuniPage({ params }: Props) {
         </div>
       )}
 
-      {/* 最新の出没事案ハイライト — 「○○市 クマ」で来たニュース意図の検索に
-          冒頭で即応する。最新事案の日付・地区・内容を 1 件だけ目立たせ、
-          詳細リストへアンカーで誘導。古い事案 (1か月超) でも日付は出すが
-          相対表現 (latestRel) は鮮度がある時だけ添える。 */}
-      {recentIncidents.length > 0 && (
-        <div className="not-prose mb-6 rounded-2xl border border-amber-200 bg-amber-50/60 p-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center rounded-full bg-amber-600 px-2 py-0.5 text-[11px] font-bold text-white">
-              最新の出没
-            </span>
-            <span className="text-sm font-semibold text-stone-900">
-              {formatDate(recentIncidents[0].date)}
-            </span>
-            {latestRel && (
-              <span className="text-xs font-medium text-amber-700">
-                {latestRel}
-              </span>
-            )}
-            <span className="text-xs text-stone-500">
-              {muni}
-              {recentIncidents[0].sectionName
-                ? `・${recentIncidents[0].sectionName}`
-                : ""}
-            </span>
-          </div>
-          {recentIncidents[0].comment && (
-            <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-stone-700">
-              {recentIncidents[0].comment}
-            </p>
-          )}
-          {recentIncidents.length > 1 && (
-            <a
-              href="#recent-incidents"
-              className="mt-2 inline-block text-xs font-medium text-amber-800 hover:underline"
-            >
-              直近の出没事案をすべて見る →
-            </a>
-          )}
-        </div>
-      )}
-
-      {/* 通知購読 (ファーストビュー) — この街の状況を見た直後が最も登録動機が
-          高い。地名+マップのスパイク流入は一度見て離脱しがちなので、末尾フッター
-          だけでなく冒頭にも通知導線を置き、その場で登録できるようにする。
-          フッターの NotifyBlock とは surface (place_hero / place_footer) で計測を分ける。 */}
-      <NotifyBlock
-        target={{ kind: "muni", pref, city: muni }}
-        surface="place_hero"
-        pushReleased={isPushReleased()}
-      />
-
       {/* かつてここに「過去1年 / 過去90日 / 最新目撃」の 3 枚スタッツカードがあったが、
           過去90日・最新目撃は上の RiskBanner（と最新事案ハイライト）が既に前面に出し、
           過去1年も下の「クマ出没の傾向」本文で述べているため、ファーストビューで件数が
@@ -761,6 +707,93 @@ export default async function MuniPage({ params }: Props) {
         </p>
       )}
 
+      {/* 通知購読 — 2026-12-23 地図の直後へ移した (地図より前に枠が4つ続いていたため)。
+          この街の状況を見た直後が最も登録動機が高い。地名+マップのスパイク流入は一度見て離脱しがちなので、末尾フッター
+          だけでなく冒頭にも通知導線を置き、その場で登録できるようにする。
+          フッターの NotifyBlock とは surface (place_hero / place_footer) で計測を分ける。 */}
+      <NotifyBlock
+        target={{ kind: "muni", pref, city: muni }}
+        surface="place_hero"
+        pushReleased={isPushReleased()}
+      />
+
+      {/* 最近の出没事案 — 地図のすぐ下。最初の 5 件だけ見せ、残りは折りたたむ
+          (折りたたみでも HTML に残るので、日付・地区名の長尾 SEO は維持)。
+          2026-12-23 冒頭の「最新の出没」カードはこの一覧と重複するので撤去した。 */}
+      {recentIncidents.length > 0 && (
+        <>
+          <h2 id="recent-incidents">最近の出没事案</h2>
+          <ul className="not-prose space-y-2">
+            {recentIncidents.slice(0, 5).map((r, i) => (
+              <li
+                key={`${r.date}-${i}`}
+                className="rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm"
+              >
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="font-semibold text-stone-900">
+                    {formatDate(r.date)}
+                  </span>
+                  {daysAgoLabel(r.date) && (
+                    <span className="text-xs font-medium text-amber-700">
+                      {daysAgoLabel(r.date)}
+                    </span>
+                  )}
+                  {r.sectionName && (
+                    <span className="text-xs text-stone-500">
+                      {r.sectionName}
+                    </span>
+                  )}
+                </div>
+                {r.comment && (
+                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-stone-600">
+                    {r.comment}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+          {recentIncidents.length > 5 && (
+            <details className="group not-prose mt-2">
+              <summary className="cursor-pointer list-none rounded-lg px-1 py-2 text-sm font-semibold text-amber-800 hover:underline">
+                <span className="group-open:hidden">残り {recentIncidents.length - 5} 件を見る ▾</span>
+                <span className="hidden group-open:inline">閉じる ▴</span>
+              </summary>
+              <ul className="space-y-2">
+                {recentIncidents.slice(5).map((r, i) => (
+                  <li
+                    key={`${r.date}-more-${i}`}
+                    className="rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm"
+                  >
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <span className="font-semibold text-stone-900">
+                        {formatDate(r.date)}
+                      </span>
+                      {r.sectionName && (
+                        <span className="text-xs text-stone-500">
+                          {r.sectionName}
+                        </span>
+                      )}
+                    </div>
+                    {r.comment && (
+                      <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-stone-600">
+                        {r.comment}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+          <p className="not-prose mt-2 text-xs text-stone-500">
+            最新の事案は{" "}
+            <Link href="/research" className="underline hover:text-stone-900">
+              日次レポート
+            </Link>
+            でも詳細を解説しています。
+          </p>
+        </>
+      )}
+
       {/* 概要と詳細の境界。次セクション (h2) の上余白で十分なので区切り線は
           置かない。以前は <hr> を挟んでいたが「凡例の下に薄い線が残っていて
           見苦しい」との指摘で除去。 */}
@@ -782,12 +815,6 @@ export default async function MuniPage({ params }: Props) {
           speciesLabel={seasonalAdvice.speciesLabel}
         />
       )}
-
-      {/* クマ対策グッズ（Amazon 検索リンク・アフィリエイト、フラグ裏）。対策の補助 */}
-      <BearGearAffiliate className="mt-4" scene="home" />
-
-      {/* この地域を応援（その市町村のふるさと納税へ送客、フラグ裏）。地域支援の導線 */}
-      <OenCard pref={pref} city={muni} className="mt-4" />
 
       {/* 詳しく見る — 分析系(傾向・月別・県内での位置づけ)を折りたたみ、
           来訪目的の核(最近の事案・公式情報)は下に見える形で残す。折りたたみでも
@@ -913,45 +940,6 @@ export default async function MuniPage({ params }: Props) {
       )}
         </div>
       </details>
-
-      {/* 最近の出没事案 — 具体的な日付・地区の文字列が長尾 SEO に効く。
-          コメントが空なら sectionName を表示、それも無ければ省略。 */}
-      {recentIncidents.length > 0 && (
-        <>
-          <h2 id="recent-incidents">最近の出没事案</h2>
-          <ul className="not-prose space-y-2">
-            {recentIncidents.map((r, i) => (
-              <li
-                key={`${r.date}-${i}`}
-                className="rounded-lg border border-stone-200 bg-white px-3 py-2.5 text-sm"
-              >
-                <div className="flex flex-wrap items-baseline gap-2">
-                  <span className="font-semibold text-stone-900">
-                    {formatDate(r.date)}
-                  </span>
-                  {r.sectionName && (
-                    <span className="text-xs text-stone-500">
-                      {r.sectionName}
-                    </span>
-                  )}
-                </div>
-                {r.comment && (
-                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-stone-600">
-                    {r.comment}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
-          <p className="not-prose mt-2 text-xs text-stone-500">
-            最新の事案は{" "}
-            <Link href="/research" className="underline hover:text-stone-900">
-              日次レポート
-            </Link>
-            でも詳細を解説しています。
-          </p>
-        </>
-      )}
 
       {/* 詳しく見る(2) — 県内の他事案・地区別も折りたたみ。SEO本文は HTML に残る。 */}
       <details className="group mt-2 mb-6 rounded-xl border border-stone-200 open:pb-1">
@@ -1097,29 +1085,6 @@ export default async function MuniPage({ params }: Props) {
           planHref={damagePlan ? govWildlifeHref(pref, muni) : undefined}
         />
       )}
-
-      <h2>登山・キャンプの注意点</h2>
-      <p>
-        クマは早朝・夕方・夜間に活動が活発になりやすく、雨上がりや霧の日、
-        山菜・果実・木の実が多い秋口は遭遇リスクが高まります。
-        出発前に下記をご確認ください:
-      </p>
-      <ul>
-        <li>
-          クマ鈴・ホイッスルなど音の出るものを携帯する (
-          <Link href="/articles/bear-bell">クマ鈴は本当に効果がある?</Link>)
-        </li>
-        <li>単独行動を避け、複数人で行動する</li>
-        <li>食料・ゴミは密閉して携行・持ち帰る</li>
-        <li>
-          クマ撃退スプレーを携行し、使い方を確認しておく (
-          <Link href="/articles/bear-spray">スプレーの選び方と使い方</Link>)
-        </li>
-        <li>
-          遭遇したときの距離別の対処を覚える (
-          <Link href="/articles/encounter">クマに遭遇したらどうする</Link>)
-        </li>
-      </ul>
 
       {/* 国の最新発表は一般来訪者向けの内容ではないため市町村ページには出さない
           (政府発表は /gov-announcements 側に集約)。 */}
@@ -1267,22 +1232,28 @@ export default async function MuniPage({ params }: Props) {
         </>
       )}
 
+      {/* 対策グッズ (PR) と地域応援 (ふるさと納税)。2026-12-23 本文の途中から
+          回遊ゾーンへ移した (出没情報を分断していたため)。 */}
+      {/* クマ対策グッズ（Amazon 検索リンク・アフィリエイト、フラグ裏）。対策の補助 */}
+      <BearGearAffiliate className="mt-8" scene="home" />
+
+      {/* この地域を応援（その市町村のふるさと納税へ送客、フラグ裏）。地域支援の導線 */}
+      <OenCard pref={pref} city={muni} className="mt-4" />
+
+
       {siblings.length > 0 && (
         <>
           <h2>{pref} の他の市町村</h2>
-          {/* 他の市町村ナビ — list-none + pl-0 でマーカーと左余白を排除。
-              カードは h2 オレンジ下線と同じ幅まで広げる。 */}
-          <ul className="not-prose grid list-none grid-cols-1 gap-2 pl-0 sm:grid-cols-2">
+          {/* 他の市町村ナビ — 2026-12-23 縦1列のカードが長すぎたので、折り返す小さな札に。 */}
+          <ul className="not-prose flex list-none flex-wrap gap-2 pl-0">
             {siblings.map((s) => (
               <li key={s.cityName}>
                 <Link
                   href={`/place/${encodeURIComponent(pref)}/${encodeURIComponent(s.cityName)}`}
-                  className="flex items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm text-gray-800 hover:border-amber-400 hover:bg-amber-50"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3 py-1.5 text-sm text-stone-800 hover:border-amber-400 hover:bg-amber-50"
                 >
-                  <span className="truncate font-medium">{s.cityName}</span>
-                  <span className="shrink-0 tabular-nums text-xs text-gray-400">
-                    {s.count}
-                  </span>
+                  {s.cityName}
+                  <span className="tabular-nums text-xs text-stone-400">{s.count}</span>
                 </Link>
               </li>
             ))}

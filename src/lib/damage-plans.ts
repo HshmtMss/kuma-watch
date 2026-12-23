@@ -268,6 +268,21 @@ export function speciesTotals(plan: DamagePlan): { species: string; amountK: num
     .sort((a, b) => b.amountK - a.amountK);
 }
 
+/**
+ * 「多いのは〇〇」と言える動物だけの被害額 (多い順)。
+ * 「複合」「不明」「合算」「その他」は動物の名前ではなく、シカ・イノシシ・サル・クマのうち
+ * 2 種以上を 1 行にまとめた行もどの動物が多いのか分からないので外す。
+ * 詳しい表 (動物ごとの被害額) には原本どおり全行を出す。
+ */
+export function namedSpeciesTotals(plan: DamagePlan): { species: string; amountK: number }[] {
+  const big = [/シカ|ジカ/, /イノシシ/, /サル|ザル/, /クマ|グマ/];
+  return speciesTotals(plan).filter((t) => {
+    const n = t.species.normalize("NFKC");
+    if (/複合|不明|区別|合算|その他/.test(n)) return false;
+    return big.filter((re) => re.test(n)).length < 2;
+  });
+}
+
 /** 「ツキノワグマ」は濁音、「アナグマ」はクマではない。 */
 export function isBearSpecies(s: string): boolean {
   return /クマ|グマ|熊/.test(s) && !/アナグマ/.test(s);

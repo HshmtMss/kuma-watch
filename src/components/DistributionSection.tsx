@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { GovSection } from "@/components/DamagePlanPanel";
 import type { Distribution } from "@/lib/damage-plans";
 
 /**
@@ -24,9 +25,8 @@ export default function DistributionSection({
   const rows = Object.entries(dist.bySpecies).filter(([, pts]) => pts.length > 0);
   if (!rows.length) return null;
   return (
-    <section className="not-prose my-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-6">
-      <h2 className="m-0 text-lg font-bold text-stone-900">生息域の広がり</h2>
-      <p className="mt-2 text-[15px] leading-relaxed text-stone-700">
+    <GovSection id="distribution" title="生息域の広がり">
+      <p className="m-0 text-[15px] leading-relaxed text-slate-700">
         環境省の調査をもとに、{muni}にかかる約 5km 四方の区画（{total} 区画）のうち、
         生息が確認された区画の数を調査年ごとに数えました。
       </p>
@@ -35,44 +35,48 @@ export default function DistributionSection({
           const last = pts[pts.length - 1];
           return (
             <li key={sp}>
-              <p className="m-0 text-sm font-bold text-stone-800">{sp}</p>
+              <p className="m-0 text-sm font-bold text-slate-800">{sp}</p>
               <div className="mt-1.5 flex flex-wrap items-end gap-3">
                 {pts.map((p) => (
                   <div key={p.year} className="w-16 text-center">
-                    <div className="mx-auto flex h-16 w-8 items-end rounded bg-stone-100">
+                    <div className="mx-auto flex h-16 w-8 items-end rounded bg-slate-100">
                       <div
-                        className="w-8 rounded bg-emerald-600"
+                        className="w-8 rounded bg-sky-700"
                         style={{ height: `${Math.max(4, (p.presentCells5km / total) * 100)}%` }}
                       />
                     </div>
-                    <p className="m-0 mt-1 text-xs tabular-nums text-stone-700">
+                    <p className="m-0 mt-1 text-xs tabular-nums text-slate-700">
                       {p.presentCells5km}/{total}
                     </p>
-                    <p className="m-0 text-[11px] text-stone-500">{p.year}年</p>
+                    <p className="m-0 text-[11px] text-slate-500">{p.year}年</p>
                   </div>
                 ))}
-                <p className="m-0 mb-5 text-sm text-stone-700">
+                <p className="m-0 mb-5 text-sm text-slate-700">
                   {last.year}年は市内の約 {Math.round((last.presentCells5km / total) * 100)}%
                 </p>
               </div>
-              {NOTES[sp] && <p className="m-0 mt-1 text-xs text-stone-500">{NOTES[sp]}</p>}
+              {NOTES[sp] && <p className="m-0 mt-1 text-xs text-slate-500">{NOTES[sp]}</p>}
               {dist.maps[sp] && (
                 <Image
                   src={dist.maps[sp]}
                   alt={`${sp}の生息が確認された区画（最も古い調査と最新の調査）`}
                   width={1320}
                   height={429}
-                  className="mt-3 h-auto w-full rounded-lg border border-stone-100"
+                  className="mt-3 h-auto w-full rounded-lg border border-slate-100"
                 />
               )}
             </li>
           );
         })}
       </ul>
-      <p className="mt-4 text-xs leading-relaxed text-stone-500">
+      <p className="mt-4 mb-0 text-xs leading-relaxed text-slate-500">
         区画の数は分布の広がりの目安で、個体数や密度ではありません。「情報がない」区画は
         「いない」という意味ではありません。調査回によって調べ方が異なり、市境付近では
-        1 区画程度ずれることがあります。出典：
+        1 区画程度ずれることがあります。
+      </p>
+      <details className="mt-2 text-xs leading-relaxed text-slate-500">
+        <summary className="cursor-pointer font-semibold text-slate-600">出典</summary>
+        <p className="mt-1 mb-0">
         {dist.sources.map((s, i) => (
           <span key={s.url}>
             {i > 0 && "、"}
@@ -81,7 +85,8 @@ export default function DistributionSection({
             </a>
           </span>
         ))}
-      </p>
-    </section>
+        </p>
+      </details>
+    </GovSection>
   );
 }
