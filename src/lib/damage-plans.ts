@@ -288,12 +288,6 @@ export function isBearSpecies(s: string): boolean {
   return /クマ|グマ|熊/.test(s) && !/アナグマ/.test(s);
 }
 
-/** 公開している見本レポート (問い合わせの参考に見せる)。 */
-export const SAMPLE_REPORT = {
-  href: "/reports/sample-31201.html",
-  muni: "鳥取市",
-};
-
 /** 同じ都道府県で、中心から maxKm 以内の市町村の計画 (近い順。順位ではない)。 */
 export function neighborPlans(
   cityCode: string,

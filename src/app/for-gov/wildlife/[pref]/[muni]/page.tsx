@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   return {
     title: `${muni}の野生動物の被害と対策計画`,
-    description: `${pref}${muni}が公表している鳥獣被害防止計画の要点（被害額・目標・傾向）と、生息域の広がり、近隣市町村の計画をまとめています。`,
+    description: `${pref}${muni}が公表している鳥獣被害防止計画に沿って、被害額・目標・傾向の要点と、クマの出没記録・生息域の広がりなど既存のデータを合わせた無料の分析です。`,
     alternates: { canonical: `https://kuma-watch.jp${govWildlifeHref(pref, muni)}` },
   };
 }
@@ -85,7 +85,10 @@ export default async function WildlifePage({ params }: Props) {
       eyebrow={
         <div className="mb-3 flex flex-wrap items-center gap-2 text-sm">
           <span className="rounded-full bg-slate-900 px-2.5 py-0.5 text-xs font-bold text-white">
-            自治体・農業関係の方へ
+            自治体の方へ
+          </span>
+          <span className="rounded-full border border-slate-300 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+            無料分析
           </span>
           <span className="text-slate-500">
             {pref} {muni}

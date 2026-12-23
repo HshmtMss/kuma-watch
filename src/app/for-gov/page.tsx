@@ -252,10 +252,10 @@ export default function ForGovPage() {
             <div className="head">
               <p className="label">市町村別の分析</p>
               <h2>
-                <Wbr text="あなたの市町村の｜被害と対策計画" />
+                <Wbr text="市町村別の｜野生動物被害の｜無料分析" />
               </h2>
               <p>
-                <Wbr text={`各市町村が公表している｜鳥獣被害防止計画を読み、｜被害額・目標・傾向の要点を｜${verifiedPlanMunis().length}市町村分｜まとめました。｜数字はすべて｜原本と照合しています。`} />
+                <Wbr text={`各市町村の｜鳥獣被害防止計画に沿って、｜既存のデータを合わせた｜無料の分析を｜${verifiedPlanMunis().length}市町村分｜公開しています。｜連携いただければ、｜より詳しい｜地域特化型分析が｜できます。`} />
               </p>
             </div>
             <div>

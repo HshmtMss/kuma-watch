@@ -12,7 +12,6 @@ import {
   isBearSpecies,
   isPlanExpired,
   namedSpeciesTotals,
-  SAMPLE_REPORT,
   type DamagePlan,
 } from "@/lib/damage-plans";
 
@@ -110,9 +109,7 @@ export default function DamagePlanPanel({
   return (
     <div className="not-prose">
       <p className="text-[15px] leading-relaxed text-slate-700">
-        {muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」
-        {plan.period ? `（計画期間 ${plan.period}）` : ""}
-        の要点を、原本の数字のまま整理しました。
+        {muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」{plan.period ? `（計画期間 ${plan.period}）` : ""}の要点を原本の数字のまま整理し、くまウォッチが持つ既存のデータ（クマの出没記録・生息域の広がり）を合わせた無料の分析です。
       </p>
       {notes.length > 0 && (
         <p className="mt-2 text-sm leading-relaxed text-slate-600">{notes.join("")}</p>
@@ -263,8 +260,7 @@ export default function DamagePlanPanel({
           </dl>
           {hasBearRow && bearCount365d > 0 && (
             <p className="mt-4 text-sm text-slate-600">
-              クマについては、{muni}の出没データ（直近 1 年 {bearCount365d.toLocaleString()} 件）も
-              あわせてご覧ください。
+              クマについては、{muni}の出没データ（直近 1 年 {bearCount365d.toLocaleString()} 件）もあわせてご覧ください。
             </p>
           )}
         </GovSection>
@@ -286,8 +282,7 @@ export default function DamagePlanPanel({
             {plan.planTitle ?? `${muni}鳥獣被害防止計画`}
             {plan.createdFY ? `（${plan.createdFY}作成）` : ""}
           </a>
-          。金額は千円単位の原本を万円に換算しています。
-          {plan.hasDiscrepancy
+          。金額は千円単位の原本を万円に換算しています。{plan.hasDiscrepancy
             ? "計画書の中で表によって数値が異なる箇所は、それぞれの表の値をそのまま載せています。"
             : ""}
           {plan.checkedAt ? `原本との照合 ${plan.checkedAt}。` : ""}
@@ -340,46 +335,39 @@ function SummaryTile({
   );
 }
 
-/** 相談の案内 (見本レポート + 相談先)。冒頭は compact、末尾は大きく。 */
+/**
+ * この分析の位置づけと相談先。冒頭は compact (何をもとにした分析か)、末尾は大きく (相談)。
+ * 公開データだけの無料分析であり、自治体と連携すればより詳しい地域特化型分析ができる、
+ * という関係をはっきり書く。見本レポートは「完成形」と誤解されるので出さない。
+ */
 export function GovConsultBox({ muni, compact }: { muni: string; compact?: boolean }) {
   if (compact) {
     return (
       <p className="mt-4 rounded-xl bg-slate-100 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
-        この計画をもとに、被害や出没が集中する地区・時期の分析を{muni}向けにお作りできます。
-        <a
-          href={SAMPLE_REPORT.href}
-          target="_blank"
-          rel="noopener"
-          className="ml-1 font-semibold text-sky-800 underline underline-offset-2"
-        >
-          見本（{SAMPLE_REPORT.muni}）を見る
+        公開されている計画書と既存のデータだけでまとめた無料の分析です。{muni}と連携できれば、より具体的で詳しい「地域特化型分析」ができます。
+        <a href="#consult" className="ml-1 font-semibold text-sky-800 underline underline-offset-2">
+          詳しくはこちら
         </a>
       </p>
     );
   }
   return (
-    <section className="mt-8 rounded-2xl bg-slate-900 p-5 text-white sm:p-6">
+    <section id="consult" className="mt-8 scroll-mt-4 rounded-2xl bg-slate-900 p-5 text-white sm:p-6">
       <h2 className="gov-h m-0 text-lg font-bold text-white">{muni}のご担当者の方へ</h2>
       <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-200">
-        この計画とクマの出没データをもとに、被害や出没が集中している地区・時期の分析を、
-        {muni}向けのレポートとしてお作りできます。獣医師とデータ分析のチームが対応します。
+        このページは、リサーチコーディネート株式会社の「野生動物対策のデータサイエンス」事業の一環として、公開されている鳥獣被害防止計画と既存のデータから無料でまとめたものです。
       </p>
-      <div className="mt-4 flex flex-wrap gap-3">
+      <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-200">
+        {muni}と連携し、地区ごとの被害・捕獲・出没の記録などをお預かりできれば、地区や時期まで踏み込んだ、より具体的で詳しい「地域特化型分析」ができます。獣医師とデータ分析のチームが対応します。
+      </p>
+      <div className="mt-4">
         <a
           href={wildlifeDsUrl("kumawatch", "damage-plan")}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center rounded-full bg-white px-5 py-2 text-sm font-bold text-slate-900 hover:bg-sky-50"
         >
-          地域の分析について相談する ↗
-        </a>
-        <a
-          href={SAMPLE_REPORT.href}
-          target="_blank"
-          rel="noopener"
-          className="inline-flex items-center rounded-full border border-slate-500 px-5 py-2 text-sm font-semibold text-white hover:bg-slate-800"
-        >
-          レポートの見本（{SAMPLE_REPORT.muni}）
+          地域特化型分析について相談する ↗
         </a>
       </div>
     </section>
