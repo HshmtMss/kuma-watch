@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
 import DamagePlanPanel, { GovConsultBox, GovSection } from "@/components/DamagePlanPanel";
 import DistributionSection from "@/components/DistributionSection";
-import { getPlaceCell } from "@/lib/place-index";
+import GovBearSection from "@/components/GovBearSection";
+import { getPlaceCell, getRecordsForPlace } from "@/lib/place-index";
+import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
 import {
   formatAmountK,
   getDamagePlanByName,
@@ -15,6 +17,7 @@ import {
   verifiedPlanMunis,
 } from "@/lib/damage-plans";
 import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
+import { jstDaysAgo } from "@/lib/jst-date";
 
 /**
  * 市町村ごとの「野生動物の被害と対策計画」ページ (自治体の担当者・関係者向け)。
@@ -69,11 +72,16 @@ export default async function WildlifePage({ params }: Props) {
   if (!plan) notFound();
 
   const cell = await getPlaceCell(pref, muni);
+  const bearRecords = await getRecordsForPlace(pref, muni, Number.MAX_SAFE_INTEGER);
+  const master = JAPAN_MUNICIPALITIES.find((x) => x.cityCode === plan.cityCode);
+  const bearFrom = jstDaysAgo(365 * 3);
+  const hasBear = bearRecords.some((r) => r.date && r.date >= bearFrom);
   const dist = getDistribution(plan.cityCode);
   const neighbors = neighborPlans(plan.cityCode);
   const muniHref = `/place/${encodeURIComponent(pref)}/${encodeURIComponent(muni)}`;
 
   const extraToc = [
+    ...(hasBear ? [{ id: "bear", label: "クマの出没" }] : []),
     ...(dist && Object.values(dist.bySpecies).some((pts) => pts.length > 0)
       ? [{ id: "distribution", label: "生息域" }]
       : []),
@@ -112,6 +120,17 @@ export default async function WildlifePage({ params }: Props) {
         bearCount365d={cell?.count365d ?? 0}
         extraToc={extraToc}
       />
+
+      {hasBear && (
+        <GovBearSection
+          muni={muni}
+          records={bearRecords}
+          centerLat={cell?.latCentroid ?? master?.lat ?? 0}
+          centerLon={cell?.lonCentroid ?? master?.lon ?? 0}
+          boundaryUrl={master ? `/data/boundaries/${master.cityCode.slice(0, 2)}.json` : undefined}
+          boundaryCode={master?.cityCode}
+        />
+      )}
 
       {dist && <DistributionSection dist={dist} muni={muni} />}
 

@@ -74,7 +74,8 @@ export default function DamagePlanPanel({
   // 目標は「全体・獣類・鳥類」のようなまとめの行があればそれだけを出す
   // (動物ごとに並べると長く、表どうしの細かい食い違いも目立つため)。
   const AGG = /全体|合計|獣類|鳥類/;
-  const shownTargets = plan.targets.some((t) => AGG.test(t.scope))
+  // 「鳥類」だけは動物の 1 行として出てくる計画もあるので、まとめの行がある判定には使わない。
+  const shownTargets = plan.targets.some((t) => /全体|合計|獣類/.test(t.scope))
     ? plan.targets.filter((t) => AGG.test(t.scope))
     : plan.targets;
 
@@ -97,6 +98,8 @@ export default function DamagePlanPanel({
       ? "この計画の期間は終わっていますが、新しい計画が公開されていないため、公開されている最新版を載せています。"
       : "",
   ].filter(Boolean);
+
+  const points = planPoints(plan, top?.species ?? null);
 
   const toc = [
     rows.length > 0 && { id: "damage", label: "動物ごとの被害" },
@@ -137,6 +140,21 @@ export default function DamagePlanPanel({
           <SummaryTile label="計画期間" value={plan.period ?? "記載なし"} small />
         )}
       </dl>
+
+      {points.length >= 2 && (
+        <section className="mt-4 rounded-xl border-l-4 border-sky-800 bg-white px-4 py-3">
+          <h2 className="gov-h m-0 text-base font-bold text-slate-900">この計画のポイント</h2>
+          <ul className="mt-2 space-y-2 text-sm leading-relaxed text-slate-700">
+            {points.map((pt, i) => (
+              <li key={i}>
+                <span className="mr-1.5 font-bold text-slate-900">{pt.label}</span>
+                {pt.text}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-2 mb-0 text-[11px] text-slate-400">計画書の記載から抜き出しています。</p>
+        </section>
+      )}
 
       <GovConsultBox muni={muni} compact />
 
@@ -372,6 +390,46 @@ export function GovConsultBox({ muni, compact }: { muni: string; compact?: boole
       </div>
     </section>
   );
+}
+
+/** 動物名から「（林業）」などの補足を外した呼び名。 */
+function baseSpecies(s: string): string {
+  return s.replace(/[（(].*?[）)]/g, "").trim();
+}
+
+/** 人の暮らし・安全に関わる記述 (ポイントで優先して拾う)。 */
+const SAFETY = /人身|市街地|住宅|民家|人家|集落|生活被害|交通事故|通学|恐れ/;
+
+/**
+ * 「この計画のポイント」: 計画書の記載 (被害の傾向・課題) から最大 3 つを抜き出す。
+ * 新しい文や数字は作らず、選ぶだけ。選び方は機械的に決める:
+ *   1. 被害額が最も大きい動物の傾向
+ *   2. 人の暮らし・安全に関わる傾向 (なければ残りの傾向の先頭)
+ *   3. 計画書に書かれた課題の先頭
+ */
+function planPoints(plan: DamagePlan, topSpecies: string | null): { label: string; text: string }[] {
+  const out: { label: string; text: string }[] = [];
+  const used = new Set<number>();
+  const notes = plan.trendNotes;
+  if (topSpecies) {
+    const b = baseSpecies(topSpecies).normalize("NFKC");
+    const i = notes.findIndex((n) => {
+      const ns = baseSpecies(n.species).normalize("NFKC");
+      return ns.includes(b) || b.includes(ns);
+    });
+    if (i >= 0) {
+      used.add(i);
+      out.push({ label: `被害額が最も大きい${baseSpecies(topSpecies)}：`, text: notes[i].note });
+    }
+  }
+  let j = notes.findIndex((n, k) => !used.has(k) && SAFETY.test(n.note));
+  if (j < 0) j = notes.findIndex((_, k) => !used.has(k));
+  if (j >= 0) {
+    used.add(j);
+    out.push({ label: `${notes[j].species}：`, text: notes[j].note });
+  }
+  if (plan.issues[0]) out.push({ label: "課題：", text: plan.issues[0].note });
+  return out;
 }
 
 function fmtTarget(v: number | null, unit: string): string {
