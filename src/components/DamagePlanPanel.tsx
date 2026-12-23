@@ -109,7 +109,7 @@ export default function DamagePlanPanel({
   return (
     <div className="not-prose">
       <p className="text-[15px] leading-relaxed text-slate-700">
-        {muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」{plan.period ? `（計画期間 ${plan.period}）` : ""}の要点を原本の数字のまま整理し、くまウォッチが持つ既存のデータ（クマの出没記録・生息域の広がり）を合わせた無料の分析です。
+        このページでは、{muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」{plan.period ? `（計画期間 ${plan.period}）` : ""}をもとに、被害の状況と対策の目標を原本の数字のまま整理し、クマの出没記録や生息域のデータを重ね合わせて、無料で分析しております。
       </p>
       {notes.length > 0 && (
         <p className="mt-2 text-sm leading-relaxed text-slate-600">{notes.join("")}</p>
@@ -344,7 +344,7 @@ export function GovConsultBox({ muni, compact }: { muni: string; compact?: boole
   if (compact) {
     return (
       <p className="mt-4 rounded-xl bg-slate-100 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
-        公開されている計画書と既存のデータだけでまとめた無料の分析です。{muni}と連携できれば、より具体的で詳しい「地域特化型分析」ができます。
+        公表されている計画書と既存のデータのみでまとめた分析です。自治体との連携により、より具体的な「地域特化型分析」や、クマ以外の野生動物の分析もご提供いたします。
         <a href="#consult" className="ml-1 font-semibold text-sky-800 underline underline-offset-2">
           詳しくはこちら
         </a>
@@ -355,10 +355,10 @@ export function GovConsultBox({ muni, compact }: { muni: string; compact?: boole
     <section id="consult" className="mt-8 scroll-mt-4 rounded-2xl bg-slate-900 p-5 text-white sm:p-6">
       <h2 className="gov-h m-0 text-lg font-bold text-white">{muni}のご担当者の方へ</h2>
       <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-200">
-        このページは、リサーチコーディネート株式会社の「野生動物対策のデータサイエンス」事業の一環として、公開されている鳥獣被害防止計画と既存のデータから無料でまとめたものです。
+        野生動物対策に、データサイエンスを導入しませんか。このページは、リサーチコーディネート株式会社「野生動物対策のデータサイエンス」事業の一環として、公表されている鳥獣被害防止計画と既存のデータから無料でまとめたものです。
       </p>
       <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-200">
-        {muni}と連携し、地区ごとの被害・捕獲・出没の記録などをお預かりできれば、地区や時期まで踏み込んだ、より具体的で詳しい「地域特化型分析」ができます。獣医師とデータ分析のチームが対応します。
+        地区ごとの被害・捕獲・出没の記録などをご提供いただければ、被害や出没が集中する地区や時期まで踏み込んだ「地域特化型分析」をご提供いたします。データを取得できれば、シカ・イノシシ・サルなど、クマ以外の野生動物の対策にも活用いただけます。獣医師とデータ分析の専門チームがご支援いたします。
       </p>
       <div className="mt-4">
         <a

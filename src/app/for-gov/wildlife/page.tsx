@@ -17,11 +17,27 @@ import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
  * 会社サイトからもリンクされる。見本レポートは完成形と誤解されるので出さない。
  */
 export const metadata: Metadata = {
-  title: "市町村別 野生動物被害の無料分析｜自治体の方へ",
+  title: "野生動物対策にデータサイエンスを｜市町村別の無料分析｜自治体の方へ",
   description:
     "各市町村が公表している鳥獣被害防止計画に沿って、被害額・目標・傾向の要点と、クマの出没記録・生息域の広がりなど既存のデータを合わせた無料の分析です。自治体と連携した、より詳しい地域特化型分析のご相談も受け付けています。",
   alternates: { canonical: "https://kuma-watch.jp/for-gov/wildlife" },
 };
+
+/** 無料分析 → 連携による地域特化型分析 → クマ以外の野生動物へ。 */
+const STEPS = [
+  {
+    title: "まずは無料分析をご覧ください",
+    body: "公表されている計画書と、くまウォッチが持つクマのデータだけでまとめた分析です。地区ごとの細かな状況までは、まだ分かりません。",
+  },
+  {
+    title: "連携により、地域に特化した詳しい分析へ",
+    body: "地区ごとの被害・捕獲・出没の記録などをご提供いただくことで、被害や出没が集中する地区や時期まで踏み込んだ、より具体的な「地域特化型分析」をご提供いたします。",
+  },
+  {
+    title: "クマ以外の野生動物にも",
+    body: "現在の分析で出没や生息域のデータを重ねているのはクマのみですが、連携によってデータを取得できれば、シカ・イノシシ・サルなど、クマ以外の野生動物の対策にもデータサイエンスを活用いただけます。",
+  },
+];
 
 export default function GovWildlifeIndexPage() {
   if (!isDamagePlanReleased()) notFound();
@@ -43,22 +59,34 @@ export default function GovWildlifeIndexPage() {
           </span>
         </p>
       }
-      title="市町村別 野生動物被害の無料分析"
-      lead={`各市町村が公表している鳥獣被害防止計画に沿って、被害額・目標・傾向の要点を整理し、くまウォッチが持つ既存のデータ（クマの出没記録・生息域の広がり）を合わせて分析しました。いまは${munis.length}市町村分です。計画書の数字はすべて原本と照合しています。`}
+      title="野生動物対策に、データサイエンスを導入しませんか"
+      lead={`くまウォッチでは、各市町村が公表している鳥獣被害防止計画をもとに被害の状況と対策の目標を整理し、クマの出没記録や生息域のデータを重ね合わせた分析を、市町村ごとに無料で公開しております（現在${munis.length}市町村）。計画書の数字は、すべて原本と照合しております。`}
     >
       <section className="not-prose rounded-2xl border border-slate-200 bg-white p-5">
-        <h2 className="gov-h m-0 text-base font-bold text-slate-900">この分析について</h2>
-        <ul className="mt-3 space-y-2 pl-5 text-sm leading-relaxed text-slate-700 [list-style:disc]">
-          <li>
-            リサーチコーディネート株式会社の「野生動物対策のデータサイエンス」事業の一環として、自治体の方に見ていただくために無料で公開しています。
-          </li>
-          <li>
-            使っているのは、公開されている計画書と既存のデータだけです。地区ごとの細かい状況までは分かりません。
-          </li>
-          <li>
-            自治体と連携し、地区ごとの被害・捕獲・出没の記録などをお預かりできれば、地区や時期まで踏み込んだ、より具体的で詳しい「地域特化型分析」ができます。
-          </li>
-        </ul>
+        <h2 className="gov-h m-0 text-base font-bold text-slate-900">
+          自治体との連携による「地域特化型分析」
+        </h2>
+        <ol className="mt-4 space-y-4">
+          {STEPS.map((st, i) => (
+            <li key={st.title} className="flex gap-3">
+              <span
+                aria-hidden
+                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-bold ${
+                  i === 0 ? "border border-slate-300 text-slate-600" : "bg-sky-800 text-white"
+                }`}
+              >
+                {i + 1}
+              </span>
+              <div>
+                <p className="m-0 text-[15px] font-bold text-slate-900">{st.title}</p>
+                <p className="m-0 mt-1 text-sm leading-relaxed text-slate-700">{st.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 mb-0 text-[13px] leading-relaxed text-slate-500">
+          本取り組みは、リサーチコーディネート株式会社「野生動物対策のデータサイエンス」事業の一環です。獣医師とデータ分析の専門チームが、分析から対策の実行までご支援いたします。
+        </p>
         <a
           href={wildlifeDsUrl("kumawatch", "gov-wildlife")}
           target="_blank"
@@ -73,7 +101,7 @@ export default function GovWildlifeIndexPage() {
         都道府県から探す
       </h2>
       <p className="not-prose mb-3 text-sm leading-relaxed text-slate-600">
-        ご自分の自治体だけでなく、近隣や他の地域の自治体の分析もご覧ください。
+        ご自身の自治体はもちろん、近隣や他地域の自治体の分析も、ぜひご覧ください。
       </p>
       <div className="not-prose divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
         {[...byPref.entries()].map(([pref, list]) => (
@@ -104,7 +132,7 @@ export default function GovWildlifeIndexPage() {
           ご自分の自治体が見つからない場合
         </h2>
         <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-700">
-          計画書がインターネット上で公開されていない、または原本を確認できていない市町村は、まだ載せていません。計画書をお送りいただければ、同じ形の分析をお作りします。お気軽にご連絡ください。
+          計画書がインターネット上で公開されていない市町村や、原本を確認できていない市町村は、まだ掲載しておりません。計画書をご提供いただければ、同じ形式で分析いたします。お気軽にお問い合わせください。
         </p>
         <a
           href={wildlifeDsUrl("kumawatch", "gov-wildlife-missing")}
@@ -112,7 +140,7 @@ export default function GovWildlifeIndexPage() {
           rel="noopener noreferrer"
           className="mt-3 inline-flex items-center rounded-full border border-slate-900 bg-white px-5 py-2 text-sm font-bold text-slate-900 hover:bg-slate-50"
         >
-          連絡する ↗
+          お問い合わせ ↗
         </a>
       </section>
     </PageShell>
