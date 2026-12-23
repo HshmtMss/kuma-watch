@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Check, Minus } from "lucide-react";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
 import { wildlifeDsUrl } from "@/lib/company-links";
@@ -39,64 +40,51 @@ const STEPS = [
   },
 ];
 
-/** 右の模式図の濃淡 (実データではない。固定の並び)。 */
-const SHADES = [
-  0, 1, 0, 0, 2, 1,
-  1, 3, 2, 0, 1, 0,
-  0, 2, 4, 3, 1, 0,
-  0, 1, 3, 2, 0, 1,
-  1, 0, 1, 0, 0, 2,
+/** 無料分析と、連携後の地域特化型分析で「分かること」の比較 (○/－ の表)。 */
+const COMPARE: { q: string; free: boolean }[] = [
+  { q: "市町村全体の被害額と、計画の目標", free: true },
+  { q: "クマがいつ・どこに出ているか", free: true },
+  { q: "シカ・イノシシ・サルなどが、どこで被害を出しているか", free: false },
+  { q: "被害が集中している地区と、侵入経路", free: false },
+  { q: "柵やわなの効果（設置の前後でどう変わったか）", free: false },
+  { q: "次の計画で、実績から検証できる目標値", free: false },
 ];
-const SHADE_FILL = ["#f1f5f9", "#bae6fd", "#7dd3fc", "#0284c7", "#075985"];
-const MONTH_BARS = [1, 1, 2, 3, 4, 6, 8, 7, 6, 9, 5, 2];
 
-/** 「いまの無料分析」と「連携後の地域特化型分析」で見えるものの違い (模式図)。 */
 function CompareFigure() {
+  const yes = (
+    <Check size={18} strokeWidth={3} className="mx-auto text-sky-800" aria-label="分かる" />
+  );
+  const no = <Minus size={16} className="mx-auto text-slate-300" aria-label="分からない" />;
   return (
-    <figure className="m-0 mt-4">
-      <div className="grid grid-cols-2 gap-2">
-        <div className="rounded-xl border border-slate-200 p-3">
-          <p className="m-0 text-xs font-bold text-slate-500">いまの無料分析</p>
-          <svg viewBox="0 0 120 80" className="mt-2 w-full" aria-hidden>
-            <rect x="4" y="4" width="112" height="44" rx="6" fill="#cbd5e1" />
-            <text x="60" y="30" textAnchor="middle" fontSize="9" fill="#334155">市町村全体</text>
-            {MONTH_BARS.map((v, i) => (
-              <rect key={i} x={6 + i * 9.2} y={76 - v * 2.6} width="7" height={v * 2.6} rx="1" fill="#94a3b8" />
-            ))}
-          </svg>
-          <ul className="mt-2 mb-0 space-y-1 pl-4 text-[12px] leading-snug text-slate-700 [list-style:disc]">
-            <li>市町村全体の被害額</li>
-            <li>クマの月別件数と出没地点</li>
-          </ul>
-        </div>
-        <div className="rounded-xl border-2 border-sky-800 p-3">
-          <p className="m-0 flex items-center justify-between text-xs font-bold text-sky-800">
-            連携後の地域特化型分析
-          </p>
-          <svg viewBox="0 0 120 80" className="mt-2 w-full" aria-hidden>
-            {SHADES.map((v, i) => (
-              <rect
-                key={i}
-                x={4 + (i % 6) * 19}
-                y={4 + Math.floor(i / 6) * 15}
-                width="18"
-                height="14"
-                rx="2"
-                fill={SHADE_FILL[v]}
-              />
-            ))}
-          </svg>
-          <ul className="mt-2 mb-0 space-y-1 pl-4 text-[12px] leading-snug text-slate-700 [list-style:disc]">
-            <li>地区ごとの被害・出没の濃淡</li>
-            <li>時期と場所の組み合わせ</li>
-            <li>シカ・イノシシ・サルなども</li>
-          </ul>
-        </div>
-      </div>
-      <figcaption className="mt-1.5 text-right text-[11px] text-slate-400">
-        図はイメージです（実際のデータではありません）
-      </figcaption>
-    </figure>
+    <table className="mt-4 w-full table-fixed border-collapse text-sm">
+      <thead>
+        <tr className="text-[11px] leading-tight">
+          <th className="pb-2 text-left font-semibold text-slate-500">分かること</th>
+          <th className="w-[4.5rem] pb-2 font-semibold text-slate-500">いまの
+            <br />
+            無料分析
+          </th>
+          <th className="w-[4.5rem] rounded-t-lg bg-sky-800 px-1 pt-1.5 pb-2 font-bold text-white">
+            地域特化型
+            <br />
+            分析
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        {COMPARE.map((r, i) => (
+          <tr key={r.q} className="border-t border-slate-200">
+            <td className="py-2.5 pr-2 leading-snug text-slate-800">{r.q}</td>
+            <td className="py-2.5">{r.free ? yes : no}</td>
+            <td
+              className={`bg-sky-50 py-2.5 ${i === COMPARE.length - 1 ? "rounded-b-lg" : ""}`}
+            >
+              {yes}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   );
 }
 
