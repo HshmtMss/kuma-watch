@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "市町村別 野生動物の被害と対策計画｜自治体の方へ",
   description:
     "各市町村が公表している鳥獣被害防止計画の要点（被害額・目標・傾向）と、生息域の広がり、近隣市町村の計画を市町村ごとにまとめています。自治体・農業関係の方向けです。",
-  robots: { index: false, follow: true },
+  alternates: { canonical: "https://kuma-watch.jp/for-gov/wildlife" },
 };
 
 export default function GovWildlifeIndexPage() {

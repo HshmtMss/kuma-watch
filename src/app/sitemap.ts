@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { ARTICLES, CATEGORIES, getAllTags, tagToSlug, TAG_MIN_INDEX } from "@/lib/articles-meta";
 import { getAllPrefSummaries, getStaticPlaceKeys } from "@/lib/place-index";
+import { govWildlifeHref, verifiedPlanMunis } from "@/lib/damage-plans";
+import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 import {
   RESEARCH_ENTRIES,
   researchRegionsWithCount,
@@ -34,6 +36,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/policy`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
     { url: `${SITE_URL}/data`, lastModified: now, changeFrequency: "daily", priority: 0.7 },
     { url: `${SITE_URL}/for-gov`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    ...(isDamagePlanReleased()
+      ? [
+          { url: `${SITE_URL}/for-gov/wildlife`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.6 },
+          ...verifiedPlanMunis().map(({ pref, muni }) => ({
+            url: `${SITE_URL}${govWildlifeHref(pref, muni)}`,
+            lastModified: now,
+            changeFrequency: "monthly" as const,
+            priority: 0.4,
+          })),
+        ]
+      : []),
     { url: `${SITE_URL}/for-vendors`, lastModified: now, changeFrequency: "weekly", priority: 0.6 },
     { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/search`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },

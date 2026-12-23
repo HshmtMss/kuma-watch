@@ -23,7 +23,7 @@ import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
  * 自治体向けの中身 (計画の要点・生息域・近隣の計画) はすべてこちらに置く。
  * 一覧は /for-gov/wildlife。旧 URL /place/{県}/{市}/wildlife は next.config で 308。
  * 計画書を取り込み、原本と照合済みの市町村だけ生成する。
- * 公開前の確認期間は noindex。フラグが OFF なら 404。
+ * 2026-12-23 から検索に出す (「〇〇市 鳥獣被害」で担当者が直接来られるように)。フラグが OFF なら 404。
  */
 export const dynamicParams = false;
 
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${muni}の野生動物の被害と対策計画`,
     description: `${pref}${muni}が公表している鳥獣被害防止計画の要点（被害額・目標・傾向）と、生息域の広がり、近隣市町村の計画をまとめています。`,
-    robots: { index: false, follow: true },
+    alternates: { canonical: `https://kuma-watch.jp${govWildlifeHref(pref, muni)}` },
   };
 }
 

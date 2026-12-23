@@ -13,6 +13,8 @@ import {
   formatExhibitionDates,
 } from "@/data/exhibitions";
 import { jstToday } from "@/lib/jst-date";
+import { verifiedPlanMunis } from "@/lib/damage-plans";
+import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 
 const SITE_URL = "https://kuma-watch.jp";
 const LAB_URL = "https://www.research-coordinate.co.jp/animal#wildlife";
@@ -196,6 +198,9 @@ export default function ForGovPage() {
             </a>
           </div>
           <nav aria-label="ページ内">
+            <Link className="t" href="/for-gov/wildlife">
+              市町村別の計画
+            </Link>
             <a className="t" href="#support">
               支援の流れ
             </a>
@@ -240,6 +245,26 @@ export default function ForGovPage() {
       </div>
 
       <main className="wrap">
+        {/* 市町村別「野生動物の被害と対策計画」(/for-gov/wildlife) への入り口。
+            担当者がまず自分の市町村を見られるよう、ページの最初の節に置く。 */}
+        {isDamagePlanReleased() && (
+          <section id="plans">
+            <div className="head">
+              <p className="label">市町村別の分析</p>
+              <h2>
+                <Wbr text="あなたの市町村の｜被害と対策計画" />
+              </h2>
+              <p>
+                <Wbr text={`各市町村が公表している｜鳥獣被害防止計画を読み、｜被害額・目標・傾向の要点を｜${verifiedPlanMunis().length}市町村分｜まとめました。｜数字はすべて｜原本と照合しています。`} />
+              </p>
+            </div>
+            <div>
+              <Link className="btn" href="/for-gov/wildlife">
+                市町村を選ぶ →
+              </Link>
+            </div>
+          </section>
+        )}
         <section id="troubles">
           <div className="head">
             <p className="label">こんなとき</p>

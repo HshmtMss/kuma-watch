@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { isPushReleased } from "@/lib/push-flag";
+import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 
 /**
  * 「このサイトについて / 免責事項 / プライバシー / クレジット」の補足リンク群。
@@ -30,6 +31,17 @@ export default function LegalLinks() {
         データの透明性
       </Link>
       <span className="text-gray-300" aria-hidden>·</span>
+      {isDamagePlanReleased() && (
+        <>
+          <Link
+            href="/for-gov/wildlife"
+            className="inline-block py-1 hover:text-gray-900 hover:underline"
+          >
+            自治体の方へ
+          </Link>
+          <span className="text-gray-300" aria-hidden>·</span>
+        </>
+      )}
       <Link
         href="/for-vendors"
         className="inline-block py-1 hover:text-gray-900 hover:underline"
