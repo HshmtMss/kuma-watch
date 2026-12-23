@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 import { Globe } from "lucide-react";
 import { isLearnHubReleased } from "@/lib/learn-flag";
 import { wildlifeDsUrl } from "@/lib/company-links";
+import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 
 /**
  * 全ページ共通ヘッダーナビ。探し方を「探す」▼に一本化:
@@ -13,7 +14,7 @@ import { wildlifeDsUrl } from "@/lib/company-links";
  *  - 「学ぶ」: ドロップダウンにせず /learn の1ページへ直接。身を守る・記事・研究・
  *    政府の発表をそのページにまとめた(2026-12 整理。出没ニュースは「探す」だけ、
  *    旧 /learn/safety・/learn/know・/learn/latest は next.config で転送。キーワード検索は 🔍 から)
- *  - 「法人」▼ (塗りつぶし CTA): 自治体・観光協会 / 製品掲載 (事業者)
+ *  - 「法人」▼ (塗りつぶし CTA): 自治体の方へ (市町村別の計画) / データサイエンス / 製品掲載 (事業者)
  *  - 地図(トップ)へはロゴで1タップ。モバイルは 🔍 アイコンで検索ハブへクイックアクセス。
  *
  * ドロップダウンは <details> を使い、クリック (タップ) で開閉。
@@ -78,6 +79,15 @@ const LEARN_LINKS: NavLink[] = LEARN_HUB
     ];
 
 const BUSINESS_LINKS: NavLink[] = [
+  ...(isDamagePlanReleased()
+    ? [
+        {
+          href: "/for-gov/wildlife",
+          label: "自治体の方へ",
+          desc: "市町村別の野生動物の被害と対策計画",
+        },
+      ]
+    : []),
   {
     href: wildlifeDsUrl("kumawatch", "header"),
     label: "野生動物対策のデータサイエンス",
