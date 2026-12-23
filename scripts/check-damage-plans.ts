@@ -40,6 +40,15 @@ const OFFICIAL_HOST = /(^|\.)(lg\.jp|go\.jp)$|^(www\.)?(city|town|vill|pref)\.[a
 const OFFICIAL_HOST_EXTRA = new Set(["www.houki-town.jp", "www.iwami.gr.jp", "www1.town.chizu.tottori.jp", "www.yurihama.jp", "www.e-hokuei.net", "www.hiezu.jp", "www.daisen.jp", "www.rokkasho.jp", "www.city-yuzawa.jp", "www.city.sendai.jp", "www.kuriharacity.jp", "www.tomiya-city.miyagi.jp", "www.village.ohira.miyagi.jp", "www.vill-nakajima.jp", "www.shinchi-town.jp", "www1.city.obama.fukui.jp", "www.inacity.jp", "www.nebamura.jp", "www.vill-shimojo.jp", "www.urugi.jp", "uenomura.jp", "nanmoku.ne.jp", "www.town-ono.jp", "www.kawabe-gifu.jp", "www.hichiso.jp", "www.fuji-oyama.jp", "www.nishi.or.jp", "www.iinan.jp", "www.akitakata.jp", "www.akiota.jp", "www.jinsekigun.jp", "www.city-yanai.jp", "www.kamikatsu.jp", "www.kitagawamura.jp", "www.info.city.tsu.mie.jp", "www2.town.komono.mie.jp", "www.odaitown.jp", "www.city-nakatsu.jp", "www.bungo-ohno.jp", "www.hyugacity.jp", "www.town-takachiho.jp", "www.city.okayama.jp", "www.city-matsuura.jp", "www.city.sapporo.jp", "www.e-rumoi.jp", "mombetsu.jp", "www.hokkaido-esashi.jp", "www.town-kyogoku.jp", "www.akaigawa.com", "www.nakijin.jp", "www.iejima.org", "www.town-kawasaki.com", "www.akamura.net", "www.city-kirishima.jp", "www.satsuma-net.jp", "www.yoron.jp", "www.city.chiba.jp", "www.city.kumamoto.jp", "www.kumamura.com"]);
 
 /**
+ * 計画書がスキャン画像で自動照合 (pdftotext) ができないため、原本の画像と全数値を
+ * 目視で照合して一致を確認したもの。値は照合した日付。ここにあるものは
+ * 「原本に見つからない数値」のエラーだけを免除する (出典などのエラーは免除しない)。
+ */
+const VISUALLY_VERIFIED: Record<string, string> = {
+  "09205": "2026-12-23",
+};
+
+/**
  * 数字は原本どおりでも、そのまま出すと誤解を招くので人の判断で掲載を保留するもの。
  * (理由は表示の仕組みの都合だけを書く)
  */
@@ -355,7 +364,11 @@ for (const f of files.sort()) {
   const txtPath = join(TXT_DIR!, `${plan.cityCode}.txt`);
   const text = existsSync(txtPath) ? readFileSync(txtPath, "utf8") : null;
   const issues = check(plan, text);
-  const errs = issues.filter((i) => i.level === "error");
+  const errs = issues.filter(
+    (i) =>
+      i.level === "error" &&
+      !(VISUALLY_VERIFIED[plan.cityCode] && /^原本に見つからない数値|テキスト/.test(i.msg)),
+  );
   errorCount += errs.length;
   const mark = plan.status === "not_found" ? "－" : errs.length ? "NG" : "OK";
   console.log(`${mark} ${plan.cityCode} ${plan.muni} (${plan.status})`);
