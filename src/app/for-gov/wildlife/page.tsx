@@ -40,28 +40,56 @@ const STEPS = [
   },
 ];
 
-/** 無料分析と、連携後の地域特化型分析で「分かること」の比較 (○/－ の表)。 */
-const COMPARE: { q: string; free: boolean }[] = [
-  { q: "市町村全体の被害額と、計画の目標", free: true },
-  { q: "シカ・イノシシ・クマの生息域の広がり（環境省の調査）", free: true },
-  { q: "クマがいつ・どこに出ているか", free: true },
-  { q: "シカ・イノシシ・サルなどが、いつ・どこで被害を出しているか", free: false },
-  { q: "被害が集中している地区と、侵入経路", free: false },
-  { q: "柵やわなの効果（設置の前後でどう変わったか）", free: false },
-  { q: "次の計画で、実績から検証できる目標値", free: false },
+/**
+ * 無料分析と、連携後の地域特化型分析で「分析できること」の比較 (✓/－ の表)。
+ * 分析の流れ (現状を知る → 原因を探る → 対策を考える → 効果を確かめる) で区切る。
+ */
+const COMPARE: { group: string; rows: { q: string; free: boolean }[] }[] = [
+  {
+    group: "現状を知る",
+    rows: [
+      { q: "市町村全体の被害額と、計画の目標", free: true },
+      { q: "シカ・イノシシ・クマの生息域の広がり", free: true },
+      { q: "クマの出没の時期と場所", free: true },
+      { q: "動物ごとの被害・出没を、地区単位で地図に", free: false },
+    ],
+  },
+  {
+    group: "原因を探る",
+    rows: [
+      { q: "被害が集中する地区と、動物の侵入経路", free: false },
+      { q: "放任果樹・耕作放棄地など、出没を招く要因との関係", free: false },
+    ],
+  },
+  {
+    group: "対策を考える",
+    rows: [
+      { q: "出没や被害が起きやすい時期・場所の予測", free: false },
+      { q: "注意喚起や見回りを優先する地区・時期", free: false },
+      { q: "少ない人数で捕れる、わなの配置", free: false },
+    ],
+  },
+  {
+    group: "効果を確かめる",
+    rows: [
+      { q: "柵・わな・緩衝帯の効果（設置の前後の比較）", free: false },
+      { q: "計画の目標の進み具合と、次の計画の目標値", free: false },
+    ],
+  },
 ];
 
 function CompareFigure() {
   const yes = (
-    <Check size={18} strokeWidth={3} className="mx-auto text-sky-800" aria-label="分かる" />
+    <Check size={18} strokeWidth={3} className="mx-auto text-sky-800" aria-label="分析できる" />
   );
-  const no = <Minus size={16} className="mx-auto text-slate-300" aria-label="分からない" />;
+  const no = <Minus size={16} className="mx-auto text-slate-300" aria-label="分析できない" />;
   return (
     <table className="mt-4 w-full table-fixed border-collapse text-sm">
       <thead>
         <tr className="text-[11px] leading-tight">
-          <th className="pb-2 text-left font-semibold text-slate-500">分かること</th>
-          <th className="w-[4.5rem] pb-2 font-semibold text-slate-500">いまの
+          <th className="pb-2 text-left font-semibold text-slate-500">分析できること</th>
+          <th className="w-[4.5rem] pb-2 font-semibold text-slate-500">
+            いまの
             <br />
             無料分析
           </th>
@@ -72,19 +100,29 @@ function CompareFigure() {
           </th>
         </tr>
       </thead>
-      <tbody>
-        {COMPARE.map((r, i) => (
-          <tr key={r.q} className="border-t border-slate-200">
-            <td className="py-2.5 pr-2 leading-snug text-slate-800">{r.q}</td>
-            <td className="py-2.5">{r.free ? yes : no}</td>
-            <td
-              className={`bg-sky-50 py-2.5 ${i === COMPARE.length - 1 ? "rounded-b-lg" : ""}`}
+      {COMPARE.map((g, gi) => (
+        <tbody key={g.group}>
+          <tr>
+            <th
+              colSpan={2}
+              className="pt-3 pb-1 text-left text-[11px] font-bold tracking-wide text-sky-800"
             >
-              {yes}
-            </td>
+              {g.group}
+            </th>
+            <td className="bg-sky-50" />
           </tr>
-        ))}
-      </tbody>
+          {g.rows.map((r, i) => {
+            const last = gi === COMPARE.length - 1 && i === g.rows.length - 1;
+            return (
+              <tr key={r.q} className="border-t border-slate-200">
+                <td className="py-2.5 pr-2 leading-snug text-slate-800">{r.q}</td>
+                <td className="py-2.5">{r.free ? yes : no}</td>
+                <td className={`bg-sky-50 py-2.5 ${last ? "rounded-b-lg" : ""}`}>{yes}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      ))}
     </table>
   );
 }
