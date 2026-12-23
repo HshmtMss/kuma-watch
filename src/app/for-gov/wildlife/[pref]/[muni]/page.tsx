@@ -9,6 +9,7 @@ import {
   formatAmountK,
   getDamagePlanByName,
   getDistribution,
+  govWildlifeHref,
   neighborPlans,
   speciesTotals,
   verifiedPlanMunis,
@@ -19,7 +20,8 @@ import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
  * 市町村ごとの「野生動物の被害と対策計画」ページ (自治体の担当者・関係者向け)。
  *
  * 市町村ページ (/place/{県}/{市}) は住民がクマの出没を確かめる場所なので、
- * 計画の要点・生息域・近隣の計画といった厚い中身はこちらに分ける。
+ * 自治体向けの中身 (計画の要点・生息域・近隣の計画) はすべてこちらに置く。
+ * 一覧は /for-gov/wildlife。旧 URL /place/{県}/{市}/wildlife は next.config で 308。
  * 計画書を取り込み、原本と照合済みの市町村だけ生成する。
  * 公開前の確認期間は noindex。フラグが OFF なら 404。
  */
@@ -77,9 +79,12 @@ export default async function WildlifePage({ params }: Props) {
       title={`${muni}の野生動物の被害と対策計画`}
       lead={`${muni}が公表している鳥獣被害防止計画の要点と、生息域の広がり、近隣の市町村の計画をまとめました。自治体・農業関係の方向けのページです。`}
     >
-      <p className="not-prose text-sm">
-        <Link href={muniHref} className="text-emerald-800 underline underline-offset-2">
-          ← {muni}のクマ出没情報に戻る
+      <p className="not-prose flex flex-wrap gap-x-4 gap-y-1 text-sm">
+        <Link href="/for-gov/wildlife" className="text-emerald-800 underline underline-offset-2">
+          ← 市町村の一覧
+        </Link>
+        <Link href={muniHref} className="text-stone-600 underline underline-offset-2">
+          {muni}のクマ出没情報
         </Link>
       </p>
 
@@ -102,7 +107,7 @@ export default async function WildlifePage({ params }: Props) {
                   <div className="flex items-baseline justify-between gap-2">
                     {nm ? (
                       <Link
-                        href={`/place/${encodeURIComponent(nm.pref)}/${encodeURIComponent(nm.muni)}/wildlife`}
+                        href={govWildlifeHref(nm.pref, nm.muni)}
                         className="font-semibold text-emerald-800 underline underline-offset-2"
                       >
                         {n.muni}

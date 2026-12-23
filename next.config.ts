@@ -51,6 +51,9 @@ const nextConfig: NextConfig = {
       { source: "/learn/know", destination: "/articles", permanent: true },
       { source: "/learn/latest", destination: "/learn", permanent: true },
       { source: "/learn/safety", destination: "/learn", permanent: true },
+      // 2026-12-23 自治体向けの「野生動物の被害と対策計画」を一般向けの市町村ページの下から
+      // 自治体向けの場所 (/for-gov/wildlife) へ移した。
+      { source: "/place/:pref/:muni/wildlife", destination: "/for-gov/wildlife/:pref/:muni", permanent: true },
     ];
   },
   async headers() {

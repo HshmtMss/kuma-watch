@@ -36,8 +36,7 @@ import NotifyBlock from "@/components/NotifyBlock";
 import BearGearAffiliate from "@/components/BearGearAffiliate";
 import GovContactCta from "@/components/GovContactCta";
 import { isGovCtaReleased } from "@/lib/gov-cta-flag";
-import DamagePlanTeaser from "@/components/DamagePlanTeaser";
-import { getDamagePlan, getDamagePlanByName } from "@/lib/damage-plans";
+import { getDamagePlanByName, govWildlifeHref } from "@/lib/damage-plans";
 import { isDamagePlanReleased } from "@/lib/damage-plan-flag";
 import OenCard from "@/components/OenCard";
 import { isPushReleased } from "@/lib/push-flag";
@@ -262,12 +261,9 @@ export default async function MuniPage({ params }: Props) {
 
   const cellFromIndex = await getPlaceCell(pref, muni);
 
-  // 鳥獣被害防止計画の短い案内 (原本と照合済みのものだけ)。詳しい中身は
-  // 自治体向けの別ページ (/wildlife) に置く。そこで担当者向けの案内をするので、
-  // この市町村ページでは GovContactCta を重ねて出さない。
-  const damagePlan = isDamagePlanReleased()
-    ? (getDamagePlan(masterEntry?.cityCode) ?? getDamagePlanByName(pref, muni))
-    : null;
+  // 鳥獣被害防止計画 (原本と照合済みのものだけ)。このページは住民向けなので中身は出さず、
+  // 担当者向けの案内から自治体向けのページ (/for-gov/wildlife/{県}/{市}) へつなぐだけ。
+  const damagePlan = isDamagePlanReleased() ? getDamagePlanByName(pref, muni) : null;
 
   // データ取得対象の city 一覧。政令市の親は配下の区を合算する。
   const dataCities = seirei ? seirei.wards : [muni];
@@ -1040,12 +1036,6 @@ export default async function MuniPage({ params }: Props) {
         </div>
       </details>
 
-      {/* 農作物の被害が多い動物 — 住民・農家向けの短い案内。計画の要点・生息域・
-          近隣の計画は /place/{県}/{市}/wildlife (自治体向け) へ。フラグで段階公開。 */}
-      {damagePlan && (
-        <DamagePlanTeaser plan={damagePlan} pref={pref} muni={muni} />
-      )}
-
       {/* 自治体公式情報 — Claude エージェントが収集した自治体公式 HP /
           クマ情報ページへのリンク。 muni-official-links.ts に未収録の自治体は
           ブロック自体を非表示にする (false 表示より「項目自体なし」が誠実)。 */}
@@ -1101,8 +1091,11 @@ export default async function MuniPage({ params }: Props) {
       {/* 自治体ご担当者の方へ (法人ページ /for-gov への導線)。公式情報の直後に置き、
           「うちの情報は合っているか」という担当者の関心の流れに乗せる。
           住民向けの内容ではないので控えめな体裁にし、フラグで段階公開する。 */}
-      {isGovCtaReleased() && !damagePlan && (
-        <GovContactCta pref={pref} muni={muni} />
+      {isGovCtaReleased() && (
+        <GovContactCta
+          muni={muni}
+          planHref={damagePlan ? govWildlifeHref(pref, muni) : undefined}
+        />
       )}
 
       <h2>登山・キャンプの注意点</h2>

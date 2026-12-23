@@ -321,6 +321,11 @@ export function verifiedPlanMunis(): { pref: string; muni: string; cityCode: str
   });
 }
 
+/** 自治体向けの市町村ページ (計画の要点・生息域・近隣の計画) の URL。 */
+export function govWildlifeHref(pref: string, muni: string): string {
+  return `/for-gov/wildlife/${encodeURIComponent(pref)}/${encodeURIComponent(muni)}`;
+}
+
 /** 県名・市町村名 (ページの URL 上の表記) から、表示してよい計画を引く。 */
 export function getDamagePlanByName(pref: string, muni: string): DamagePlan | null {
   const hit = verifiedPlanMunis().find((m) => m.pref === pref && m.muni === muni);
