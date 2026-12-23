@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   return {
     title: `${muni}の野生動物の被害と対策計画`,
-    description: `${pref}${muni}が公表している鳥獣被害防止計画に沿って、被害額・目標・傾向の要点と、クマの出没記録・生息域の広がりなど既存のデータを合わせた無料の分析です。`,
+    description: `${pref}${muni}が公表している鳥獣被害防止計画に沿って、被害額・目標・傾向の要点と、シカ・イノシシ・クマの生息域の広がりやクマの出没記録など既存のデータを合わせた無料の分析です。`,
     alternates: { canonical: `https://kuma-watch.jp${govWildlifeHref(pref, muni)}` },
   };
 }

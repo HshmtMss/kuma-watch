@@ -112,7 +112,7 @@ export default function DamagePlanPanel({
   return (
     <div className="not-prose">
       <p className="text-[15px] leading-relaxed text-slate-700">
-        このページでは、{muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」{plan.period ? `（計画期間 ${plan.period}）` : ""}をもとに、被害の状況と対策の目標を原本の数字のまま整理し、クマの出没記録や生息域のデータを重ね合わせて、無料で分析しております。
+        このページでは、{muni}が公表している「{plan.planTitle ?? "鳥獣被害防止計画"}」{plan.period ? `（計画期間 ${plan.period}）` : ""}をもとに、被害の状況と対策の目標を原本の数字のまま整理し、シカ・イノシシ・クマの生息域の広がりと、クマの出没記録を重ね合わせて、無料で分析しております。
       </p>
       {notes.length > 0 && (
         <p className="mt-2 text-sm leading-relaxed text-slate-600">{notes.join("")}</p>
