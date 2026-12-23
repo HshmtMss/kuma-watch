@@ -43,7 +43,9 @@ export default function GovBearSection({
     if (m >= 1 && m <= 12) months[m - 1].n++;
   }
   const max = Math.max(...months.map((x) => x.n));
-  const fromLabel = `${Number(from.slice(0, 4))}年${Number(from.slice(5, 7))}月`;
+  // 記録の集め始めは市町村ごとに違う (多くは 2025 年から)。期間は実際の最古の記録で書く。
+  const oldest = inRange[inRange.length - 1].date;
+  const fromLabel = `${Number(oldest.slice(0, 4))}年${Number(oldest.slice(5, 7))}月`;
 
   const mapRecords = inRange
     .filter((r) => r.date >= from1y && !isApproximateLocation(r))
@@ -57,7 +59,7 @@ export default function GovBearSection({
 
       <h3 className="gov-h3">何月に多いか</h3>
       <p className="mt-1 mb-0 text-xs text-slate-500">
-        {fromLabel}以降の直近{YEARS}年の記録 {inRange.length.toLocaleString()} 件を、月ごとに合計した件数です。
+        {fromLabel}以降の記録 {inRange.length.toLocaleString()} 件を、月ごとに合計した件数です（最長で直近{YEARS}年）。
       </p>
       <div
         className="mt-3 grid h-36 grid-cols-12 items-end gap-1"
@@ -100,7 +102,7 @@ export default function GovBearSection({
       )}
 
       <p className="mt-4 mb-0 rounded-lg bg-slate-50 px-3 py-2 text-xs leading-relaxed text-slate-600">
-        出没記録は、自治体・県の公開情報や報道から集めたもので、すべての出没を網羅するものではありません。{muni}の記録をご提供いただければ、地区別・時間帯別などのより詳しい分析や、シカ・イノシシ・サルなどクマ以外の野生動物の分析も可能です。
+        出没記録は、自治体・県の公開情報や報道から集めたもので、すべての出没を網羅するものではありません。記録の集め始めは地域によって異なるため、年ごとの増減の比較には使っていません。
       </p>
     </GovSection>
   );

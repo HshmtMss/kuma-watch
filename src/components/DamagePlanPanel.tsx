@@ -233,36 +233,40 @@ export default function DamagePlanPanel({
 
       {shownTargets.length > 0 && (
         <GovSection id="targets" title="計画で掲げている目標">
-          <table className="w-full table-fixed border-collapse text-sm">
-            <thead>
-              <tr className="border-b border-slate-200 text-left text-xs text-slate-500">
-                <th className="w-[38%] py-1.5 pr-2 font-medium">対象・指標</th>
-                <th className="py-1.5 pr-2 text-right font-medium">現状</th>
-                <th className="py-1.5 text-right font-medium">目標</th>
-              </tr>
-            </thead>
-            <tbody>
-              {shownTargets.map((t, i) => (
-                <tr key={i} className="border-b border-slate-100">
-                  <td className="py-2 pr-2 text-slate-800">
-                    {t.scope}・{t.indicator}
-                  </td>
-                  <td className="py-2 pr-2 text-right tabular-nums text-slate-700">
-                    {fmtTarget(t.current, t.unit)}
-                    {t.currentYear && (
-                      <span className="block text-[11px] text-slate-400">{t.currentYear}</span>
-                    )}
-                  </td>
-                  <td className="py-2 text-right tabular-nums text-slate-700">
-                    {fmtTarget(t.target, t.unit)}
-                    {t.targetYear && (
-                      <span className="block text-[11px] text-slate-400">{t.targetYear}</span>
-                    )}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <p className="m-0 text-xs text-slate-500">
+            計画書の「被害の軽減目標」を、現状と目標の棒で並べました（数字は計画書のとおり。被害金額の目標がある場合は金額を示します）。
+          </p>
+          <ul className="mt-3 space-y-4">
+            {groupTargets(shownTargets).map(([scope, list]) => (
+              <li key={scope}>
+                <p className="m-0 text-sm font-bold text-slate-900">{scope}</p>
+                {pickMoney(list).map((t, i) => {
+                  const max = Math.max(t.current ?? 0, t.target ?? 0);
+                  const w = (v: number | null) => (max > 0 && v != null ? `${Math.max(2, (v / max) * 100)}%` : "0");
+                  return (
+                    <div key={i} className="mt-1.5">
+                      <p className="m-0 text-xs text-slate-500">{t.indicator}</p>
+                      {[
+                        { k: "現状", v: t.current, y: t.currentYear, c: "bg-slate-300" },
+                        { k: "目標", v: t.target, y: t.targetYear, c: "bg-sky-700" },
+                      ].map((b) => (
+                        <div key={b.k} className="mt-1 flex items-center gap-2 text-xs">
+                          <span className="w-8 shrink-0 text-slate-500">{b.k}</span>
+                          <div className="h-3 flex-1 rounded bg-slate-50">
+                            <div className={`h-3 rounded ${b.c}`} style={{ width: w(b.v) }} />
+                          </div>
+                          <span className="w-28 shrink-0 text-right tabular-nums text-slate-700">
+                            {fmtTarget(b.v, t.unit)}
+                            {b.y && <span className="ml-1 text-[10px] text-slate-400">{b.y}</span>}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  );
+                })}
+              </li>
+            ))}
+          </ul>
         </GovSection>
       )}
 
@@ -430,6 +434,23 @@ function planPoints(plan: DamagePlan, topSpecies: string | null): { label: strin
   }
   if (plan.issues[0]) out.push({ label: "課題：", text: plan.issues[0].note });
   return out;
+}
+
+/** 同じ対象に被害金額の目標があれば金額だけ (面積と両方並べると長くなるため)。 */
+function pickMoney(list: DamagePlan["targets"]): DamagePlan["targets"] {
+  const money = list.filter((t) => t.unit === "千円");
+  return money.length > 0 ? money : list;
+}
+
+/** 目標を対象 (動物・全体など) ごとにまとめる。並びは計画書の順。 */
+function groupTargets(ts: DamagePlan["targets"]): [string, DamagePlan["targets"]][] {
+  const m = new Map<string, DamagePlan["targets"]>();
+  for (const t of ts) {
+    const list = m.get(t.scope) ?? [];
+    list.push(t);
+    m.set(t.scope, list);
+  }
+  return [...m.entries()];
 }
 
 function fmtTarget(v: number | null, unit: string): string {

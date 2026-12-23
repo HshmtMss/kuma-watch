@@ -5,6 +5,7 @@ import PageShell from "@/components/PageShell";
 import DamagePlanPanel, { GovConsultBox, GovSection } from "@/components/DamagePlanPanel";
 import DistributionSection from "@/components/DistributionSection";
 import GovBearSection from "@/components/GovBearSection";
+import GovDataSection from "@/components/GovDataSection";
 import { getPlaceCell, getRecordsForPlace } from "@/lib/place-index";
 import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
 import {
@@ -86,6 +87,7 @@ export default async function WildlifePage({ params }: Props) {
       ? [{ id: "distribution", label: "生息域" }]
       : []),
     ...(neighbors.length > 0 ? [{ id: "neighbors", label: "近隣の計画" }] : []),
+    { id: "possible", label: "データがあれば" },
   ];
 
   return (
@@ -179,7 +181,11 @@ export default async function WildlifePage({ params }: Props) {
       )}
 
       <div className="not-prose">
-        <GovConsultBox muni={muni} />
+        <div className="not-prose">
+        <GovDataSection plan={plan} muni={muni} />
+      </div>
+
+      <GovConsultBox muni={muni} />
       </div>
     </PageShell>
   );

@@ -39,6 +39,67 @@ const STEPS = [
   },
 ];
 
+/** 右の模式図の濃淡 (実データではない。固定の並び)。 */
+const SHADES = [
+  0, 1, 0, 0, 2, 1,
+  1, 3, 2, 0, 1, 0,
+  0, 2, 4, 3, 1, 0,
+  0, 1, 3, 2, 0, 1,
+  1, 0, 1, 0, 0, 2,
+];
+const SHADE_FILL = ["#f1f5f9", "#bae6fd", "#7dd3fc", "#0284c7", "#075985"];
+const MONTH_BARS = [1, 1, 2, 3, 4, 6, 8, 7, 6, 9, 5, 2];
+
+/** 「いまの無料分析」と「連携後の地域特化型分析」で見えるものの違い (模式図)。 */
+function CompareFigure() {
+  return (
+    <figure className="m-0 mt-4">
+      <div className="grid grid-cols-2 gap-2">
+        <div className="rounded-xl border border-slate-200 p-3">
+          <p className="m-0 text-xs font-bold text-slate-500">いまの無料分析</p>
+          <svg viewBox="0 0 120 80" className="mt-2 w-full" aria-hidden>
+            <rect x="4" y="4" width="112" height="44" rx="6" fill="#cbd5e1" />
+            <text x="60" y="30" textAnchor="middle" fontSize="9" fill="#334155">市町村全体</text>
+            {MONTH_BARS.map((v, i) => (
+              <rect key={i} x={6 + i * 9.2} y={76 - v * 2.6} width="7" height={v * 2.6} rx="1" fill="#94a3b8" />
+            ))}
+          </svg>
+          <ul className="mt-2 mb-0 space-y-1 pl-4 text-[12px] leading-snug text-slate-700 [list-style:disc]">
+            <li>市町村全体の被害額</li>
+            <li>クマの月別件数と出没地点</li>
+          </ul>
+        </div>
+        <div className="rounded-xl border-2 border-sky-800 p-3">
+          <p className="m-0 flex items-center justify-between text-xs font-bold text-sky-800">
+            連携後の地域特化型分析
+          </p>
+          <svg viewBox="0 0 120 80" className="mt-2 w-full" aria-hidden>
+            {SHADES.map((v, i) => (
+              <rect
+                key={i}
+                x={4 + (i % 6) * 19}
+                y={4 + Math.floor(i / 6) * 15}
+                width="18"
+                height="14"
+                rx="2"
+                fill={SHADE_FILL[v]}
+              />
+            ))}
+          </svg>
+          <ul className="mt-2 mb-0 space-y-1 pl-4 text-[12px] leading-snug text-slate-700 [list-style:disc]">
+            <li>地区ごとの被害・出没の濃淡</li>
+            <li>時期と場所の組み合わせ</li>
+            <li>シカ・イノシシ・サルなども</li>
+          </ul>
+        </div>
+      </div>
+      <figcaption className="mt-1.5 text-right text-[11px] text-slate-400">
+        図はイメージです（実際のデータではありません）
+      </figcaption>
+    </figure>
+  );
+}
+
 export default function GovWildlifeIndexPage() {
   if (!isDamagePlanReleased()) notFound();
 
@@ -66,7 +127,8 @@ export default function GovWildlifeIndexPage() {
         <h2 className="gov-h m-0 text-base font-bold text-slate-900">
           自治体との連携による「地域特化型分析」
         </h2>
-        <ol className="mt-4 space-y-4">
+        <CompareFigure />
+        <ol className="mt-5 space-y-4">
           {STEPS.map((st, i) => (
             <li key={st.title} className="flex gap-3">
               <span
