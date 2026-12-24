@@ -155,7 +155,7 @@ export default function GovWildlifeIndexPage() {
         <p className="mb-2 text-sm font-bold text-slate-800">ご自身の自治体の分析を探す</p>
         <DirectorySearch
           items={munis.map((m) => ({ label: m.muni, sub: m.pref, href: govWildlifeHref(m.pref, m.muni) }))}
-          placeholder="市町村名を入力（例：鹿沼市）"
+          placeholder="市町村名を入力してください"
           limit={15}
         />
       </div>
