@@ -159,7 +159,7 @@ export default function DamagePlanPanel({
       <GovConsultBox muni={muni} compact />
 
       {toc.length > 1 && (
-        <nav aria-label="このページの目次" className="mt-6 flex flex-wrap gap-2">
+        <nav aria-label="このページの目次" className="mt-6 flex flex-wrap gap-2 print:hidden">
           {toc.map((t) => (
             <a
               key={t.id}
@@ -367,14 +367,14 @@ export function GovConsultBox({ muni, compact }: { muni: string; compact?: boole
     return (
       <p className="mt-4 rounded-xl bg-slate-100 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
         公表されている計画書と既存のデータのみでまとめた分析です。自治体との連携により、より具体的な「地域特化型分析」や、クマ以外の野生動物の分析もご提供いたします。
-        <a href="#consult" className="ml-1 font-semibold text-sky-800 underline underline-offset-2">
+        <a href="#consult" className="ml-1 font-semibold print:hidden text-sky-800 underline underline-offset-2">
           詳しくはこちら
         </a>
       </p>
     );
   }
   return (
-    <section id="consult" className="mt-8 scroll-mt-4 rounded-2xl bg-slate-900 p-5 text-white sm:p-6">
+    <section id="consult" className="mt-8 scroll-mt-4 break-inside-avoid rounded-2xl bg-slate-900 p-5 text-white sm:p-6">
       <h2 className="gov-h m-0 text-lg font-bold text-white">{muni}のご担当者の方へ</h2>
       <p className="mt-2 mb-0 text-sm leading-relaxed text-slate-200">
         野生動物対策に、データサイエンスを導入しませんか。このページは、リサーチコーディネート株式会社「野生動物対策のデータサイエンス」事業の一環として、公表されている鳥獣被害防止計画と既存のデータから無料でまとめたものです。
@@ -391,6 +391,9 @@ export function GovConsultBox({ muni, compact }: { muni: string; compact?: boole
         >
           地域特化型分析について相談する ↗
         </a>
+        <p className="mt-3 mb-0 hidden text-xs text-slate-300 print:block">
+          ご相談: https://www.research-coordinate.co.jp/animal
+        </p>
       </div>
     </section>
   );

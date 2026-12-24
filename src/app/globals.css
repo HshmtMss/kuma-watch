@@ -272,6 +272,21 @@ body[data-map-onscreen] .map-cta-sticky {
   .print-section {
     break-inside: avoid;
   }
+  /* 自治体向け市町村ページ: サイトの枠（ヘッダー・フッター・常設ボタン）を外し、
+     中身だけを紙に出す。課内回覧・PDF保存用。 */
+  body:has(.gov-print) > *:not(:has(.gov-print)),
+  body:has(.gov-print) header,
+  body:has(.gov-print) footer {
+    display: none !important;
+  }
+  body:has(.gov-print) main {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+  body:has(.gov-print) table,
+  body:has(.gov-print) figure {
+    break-inside: avoid;
+  }
 }
 
 /* 地図の距離目盛り (KumaMap)。ボタン列の直下に控えめに出す。 */

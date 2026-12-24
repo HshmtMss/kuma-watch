@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, Minus } from "lucide-react";
 import { notFound } from "next/navigation";
+import DirectorySearch from "@/components/DirectorySearch";
 import PageShell from "@/components/PageShell";
 import { wildlifeDsUrl } from "@/lib/company-links";
 import { govWildlifeHref, verifiedPlanMunis } from "@/lib/damage-plans";
@@ -150,6 +151,15 @@ export default function GovWildlifeIndexPage() {
       title="野生動物対策に、データサイエンスを導入しませんか"
       lead={`くまウォッチでは、各市町村が公表している鳥獣被害防止計画をもとに被害の状況と対策の目標を整理し、シカ・イノシシ・クマの生息域の広がりと、クマの出没記録を重ね合わせた分析を、市町村ごとに無料で公開しております（現在${munis.length}市町村）。計画書の数字は、すべて原本と照合しております。`}
     >
+      <div className="not-prose -mt-3 mb-6">
+        <p className="mb-2 text-sm font-bold text-slate-800">ご自身の自治体の分析を探す</p>
+        <DirectorySearch
+          items={munis.map((m) => ({ label: m.muni, sub: m.pref, href: govWildlifeHref(m.pref, m.muni) }))}
+          placeholder="市町村名を入力（例：鹿沼市）"
+          limit={15}
+        />
+      </div>
+
       <section className="not-prose rounded-2xl border border-slate-200 bg-white p-5">
         <h2 className="gov-h m-0 text-base font-bold text-slate-900">
           自治体との連携による「地域特化型分析」

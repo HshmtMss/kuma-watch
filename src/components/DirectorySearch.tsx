@@ -78,7 +78,7 @@ export default function DirectorySearch({
             enterKeyHint="search"
             autoComplete="off"
             aria-label={placeholder}
-            className="w-full rounded-xl border border-stone-300 bg-white py-3 pl-11 pr-10 text-base text-stone-900 shadow-sm focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-200"
+            className="w-full rounded-xl border border-stone-300 bg-white py-3 pl-11 pr-10 text-base text-stone-900 shadow-sm focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-200 [&::-webkit-search-cancel-button]:appearance-none"
           />
           {q && (
             <button

@@ -290,7 +290,7 @@ export default function MiniSightingsMap({
       <button
         type="button"
         onClick={() => setIsFull((v) => !v)}
-        className="absolute right-2 top-2 z-[1000] flex items-center gap-1 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-stone-700 shadow ring-1 ring-stone-200 backdrop-blur hover:bg-white"
+        className="absolute right-2 top-2 z-[1000] flex items-center gap-1 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-stone-700 shadow ring-1 ring-stone-200 backdrop-blur hover:bg-white print:hidden"
         aria-label={
           isFull
             ? en

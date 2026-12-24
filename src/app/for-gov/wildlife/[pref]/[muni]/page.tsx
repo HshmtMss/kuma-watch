@@ -6,6 +6,7 @@ import DamagePlanPanel, { GovConsultBox, GovSection } from "@/components/DamageP
 import DistributionSection from "@/components/DistributionSection";
 import GovBearSection from "@/components/GovBearSection";
 import GovDataSection from "@/components/GovDataSection";
+import PrintButton from "@/components/PrintButton";
 import { getPlaceCell, getRecordsForPlace } from "@/lib/place-index";
 import { JAPAN_MUNICIPALITIES } from "@/data/japan-municipalities";
 import {
@@ -107,13 +108,19 @@ export default async function WildlifePage({ params }: Props) {
       }
       title={`${muni}の野生動物の被害と対策計画`}
     >
-      <p className="not-prose mb-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+      <div className="gov-print not-prose mb-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm print:hidden">
         <Link href="/for-gov/wildlife" className="text-sky-800 underline underline-offset-2">
           ← 市町村の一覧
         </Link>
         <Link href={muniHref} className="text-slate-600 underline underline-offset-2">
           {muni}のクマ出没情報
         </Link>
+        <span className="ml-auto">
+          <PrintButton />
+        </span>
+      </div>
+      <p className="not-prose mb-4 hidden text-xs text-slate-500 print:block">
+        くまウォッチ（獣医師開発のクマ警戒レベルマップ）　https://kuma-watch.jp/for-gov/wildlife/{pref}/{muni}
       </p>
 
       <DamagePlanPanel
